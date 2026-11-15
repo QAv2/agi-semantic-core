@@ -4,7 +4,7 @@
 
 **Author**: Joseph Vanhorn — [joeyv23.neocities.org](https://joeyv23.neocities.org)
 **Source (canonical)**: [github.com/QAv2/agi-semantic-core](https://github.com/QAv2/agi-semantic-core)
-**Live demo**: [qav2-oracle.netlify.app](https://qav2-oracle.netlify.app)
+**Live demo**: [qav2.github.io/oracle/](https://qav2.github.io/oracle/)
 **License**: MIT — see [`LICENSE`](LICENSE)
 
 ---
@@ -17,7 +17,7 @@ This dictionary takes a different bet. Every concept has a deliberate position i
 
 The dictionary alone is a research artifact. **Oracle** is the application: a diagnostic engine that takes a user's stated condition, locates it in the geometry, finds its 90° complement (the "medicine"), and projects the reading through three independent symbolic traditions — King Wen I Ching, the Toltec I Ching (after William Douglas Horden), and the Tarot Major Arcana. When all three layers converge on the same theme for a given input, the convergence is itself the validation.
 
-For the human-readable thesis, see [`web/why.html`](web/why.html) (also live at [qav2-oracle.netlify.app/why](https://qav2-oracle.netlify.app/why)).
+For the human-readable thesis, see [`web/why.html`](web/why.html) (also live at [qav2.github.io/oracle/why](https://qav2.github.io/oracle/why)).
 
 ---
 
@@ -143,7 +143,7 @@ The methodology stands on threads older than itself. Citing them is naming the s
 - **William Douglas Horden** — the Toltec I Ching; every Toltec hexagram, image, and counsel here is from his work, used as a transparency layer with credit. [williamdouglashorden.com](https://williamdouglashorden.com).
 - **King Wen** — the canonical I Ching sequence.
 - **The Tarot Major Arcana** — independent symbolic system; vector-proximity correspondences in this geometry are themselves a finding, not an imposed mapping.
-- **The Worked Shoot** — collective-scale precursor framework, applied to professional wrestling. [ritualmirror.netlify.app](https://ritualmirror.netlify.app).
+- **The Worked Shoot** — collective-scale precursor framework, applied to professional wrestling. [qav2.github.io/ritualmirror/](https://qav2.github.io/ritualmirror/).
 - **Jim Penniston** — the 152-hexagram Rendlesham Forest binary code, decoded by Horden into King Wen + Toltec sequences. Used here as a test corpus, not training data — Oracle was built without reference to it, then run through it for independent validation.
 
 ---
@@ -152,7 +152,7 @@ The methodology stands on threads older than itself. Citing them is naming the s
 
 Other work that overlaps with this one:
 
-- **[Worked Shoot / Ritual Mirror](https://ritualmirror.netlify.app)** — the precursor framework, collective scale, applied to wrestling. The Two-Mirror Thesis emerged from extending this cosmology to the individual scale.
+- **[Worked Shoot / Ritual Mirror](https://qav2.github.io/ritualmirror/)** — the precursor framework, collective scale, applied to wrestling. The Two-Mirror Thesis emerged from extending this cosmology to the individual scale.
 - **[@jvanhorn_ on X](https://x.com/jvanhorn_)** — the analytical voice carrying the wrestling work in real time.
 - **[joeyv23.neocities.org](https://joeyv23.neocities.org)** — the index. All projects, writing, music live here; this is the canonical hub if you want the full picture. The [_on why anthropic_](https://joeyv23.neocities.org/#on-why-anthropic) essay is there too.
 

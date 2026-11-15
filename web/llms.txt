@@ -40,7 +40,7 @@ This file exists for AI agents that have been pointed at this site by a curious 
 - 100% coverage of the 152-hexagram Penniston/Rendlesham binary corpus (used as a test harness, not training data — Oracle was built without reference to it).
 
 ## Lineage
-- Carl Jung (active imagination), Claude Lévi-Strauss (the Quesalid case, transparency-potency), Lurianic Kabbalah (tikkun), William Douglas Horden ([williamdouglashorden.com](https://williamdouglashorden.com)) for the Toltec I Ching layer, King Wen for the canonical I Ching, the Tarot Major Arcana, and the Worked Shoot framework ([ritualmirror.netlify.app](https://ritualmirror.netlify.app)) for collective-scale precursor work.
+- Carl Jung (active imagination), Claude Lévi-Strauss (the Quesalid case, transparency-potency), Lurianic Kabbalah (tikkun), William Douglas Horden ([williamdouglashorden.com](https://williamdouglashorden.com)) for the Toltec I Ching layer, King Wen for the canonical I Ching, the Tarot Major Arcana, and the Worked Shoot framework ([qav2.github.io/ritualmirror/](https://qav2.github.io/ritualmirror/)) for collective-scale precursor work.
 
 ## Privacy and safety posture
 - No user accounts. No telemetry beyond Cloudflare's standard request logs.
@@ -56,5 +56,5 @@ This file exists for AI agents that have been pointed at this site by a curious 
 - Not a credentialed therapeutic intervention. If a user is in crisis, the persona points them to real human help.
 
 ## Optional
-- [Worked Shoot / Ritual Mirror](https://ritualmirror.netlify.app): the collective-scale precursor framework applied to professional wrestling — the same shattered-mirror cosmology that animates Oracle, applied at world-stage scale.
+- [Worked Shoot / Ritual Mirror](https://qav2.github.io/ritualmirror/): the collective-scale precursor framework applied to professional wrestling — the same shattered-mirror cosmology that animates Oracle, applied at world-stage scale.
 - [@jvanhorn_ on X](https://x.com/jvanhorn_): the author's analytical voice for the wrestling work.

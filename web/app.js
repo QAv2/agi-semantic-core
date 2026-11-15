@@ -21,7 +21,7 @@ const SESSION_URL = ORACLE_API_URL.replace(/\/+$/, '') + '/session';
 
 // Cloudflare Turnstile site key — public value, paired with TURNSTILE_SECRET
 // in the worker. Issued by dash.cloudflare.com → Turnstile, scoped to
-// qav2-oracle.netlify.app, Managed mode.
+// qav2.github.io/oracle/, Managed mode.
 const TURNSTILE_SITE_KEY = '0x4AAAAAADD35pS7dnkiQTWs';
 
 const TRIGRAM_SYMBOLS = {

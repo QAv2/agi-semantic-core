@@ -35,7 +35,7 @@ These need to be resolved before submission, not discovered mid-application:
 **MIT** *(`LICENSE` file at repo root, added 2026-04-26)*
 
 ### Project URL
-https://qav2-oracle.netlify.app
+https://qav2.github.io/oracle/
 
 ### Short description (~200 chars)
 
@@ -47,7 +47,7 @@ https://qav2-oracle.netlify.app
 >
 > The Oracle is the application built on top: a user states a condition, the engine locates it geometrically, finds the 90° complement as "medicine," and projects the reading through three independent traditions — King Wen I Ching, the Toltec I Ching (after William Douglas Horden), and the Tarot Major Arcana. The geometric diagnosis runs in the user's browser via Pyodide; an optional Reflective Principle conversation step (Claude, via a Cloudflare Worker) reflects on the diagnosis with the user.
 >
-> The project funds its Claude API usage through the **Compute Coffer pattern** — a public running balance, donations that fund the next stranger's reading rather than the operator, and a graceful fallback to a free Llama tier when the coffer empties so the app never breaks. The pattern is documented at [/coffer.html](https://qav2-oracle.netlify.app/coffer.html) as a reusable model for any LLM-fronted project.
+> The project funds its Claude API usage through the **Compute Coffer pattern** — a public running balance, donations that fund the next stranger's reading rather than the operator, and a graceful fallback to a free Llama tier when the coffer empties so the app never breaks. The pattern is documented at [/coffer.html](https://qav2.github.io/oracle/coffer.html) as a reusable model for any LLM-fronted project.
 
 ---
 
@@ -87,7 +87,7 @@ A: GitHub Sponsors funnels money to the maintainer's bank account, which the mai
 A: OSC's built-in public ledger handles the donation side. The project's frontend will display a real-time feed combining OSC contributions (donation side) with the worker's spend log (Claude API costs). Architecture sketched at [`docs/LEDGER_ARCHITECTURE.md`](./LEDGER_ARCHITECTURE.md).
 
 **Q: Is the project ready for fiscal hosting (i.e., shipped, used, has actual donors)?**
-A: Yes. Live at qav2-oracle.netlify.app since Session 119 (2026-04-25). Currently routing donations through Buy Me a Coffee with manual top-up to a Cloudflare KV balance. OSC is the announced direction; this application is the next step toward making the structural claim true.
+A: Yes. Live at qav2.github.io/oracle/ since Session 119 (2026-04-25). Currently routing donations through Buy Me a Coffee with manual top-up to a Cloudflare KV balance. OSC is the announced direction; this application is the next step toward making the structural claim true.
 
 ---
 
