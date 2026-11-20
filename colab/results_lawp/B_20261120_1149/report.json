@@ -1,0 +1,486 @@
+{
+ "n_trials": 200,
+ "cells": {
+  "active_physical": 80,
+  "active_os": 80,
+  "sham_physical": 20,
+  "sham_os": 20
+ },
+ "arms": {
+  "physical": {
+   "primary": {
+    "n": 80,
+    "obs_mean_deg": 59.5602,
+    "null_mean_deg": 59.4238,
+    "null_sd_deg": 0.333,
+    "z": 0.41,
+    "n_perm": 10000,
+    "n_le_obs": 6564,
+    "p": 0.6564343565643436
+   },
+   "H_top1": {
+    "hits": 18,
+    "n": 80,
+    "rate": 0.225,
+    "p0": 0.25,
+    "p": 0.7364253627019359
+   },
+   "rank_counts": {
+    "1": 18,
+    "2": 18,
+    "3": 29,
+    "4": 15
+   },
+   "S14": {
+    "n": 80,
+    "obs_mean_deg": 59.6078,
+    "null_mean_deg": 58.7701,
+    "null_sd_deg": 0.9016,
+    "z": 0.929,
+    "n_perm": 10000,
+    "n_le_obs": 8220,
+    "p": 0.822017798220178
+   },
+   "L14": {
+    "n": 80,
+    "obs_mean_deg": 49.7271,
+    "null_mean_deg": 49.6909,
+    "null_sd_deg": 0.3511,
+    "z": 0.103,
+    "n_perm": 10000,
+    "n_le_obs": 5418,
+    "p": 0.5418458154184581
+   },
+   "sensitivity": {
+    "n": 80,
+    "hits_needed": 30,
+    "rate_needed": 0.375,
+    "power": {
+     "0.35": 0.359,
+     "0.40": 0.714,
+     "0.45": 0.929
+    }
+   }
+  },
+  "os": {
+   "primary": {
+    "n": 80,
+    "obs_mean_deg": 58.5039,
+    "null_mean_deg": 58.6136,
+    "null_sd_deg": 0.3273,
+    "z": -0.335,
+    "n_perm": 10000,
+    "n_le_obs": 3679,
+    "p": 0.36796320367963203
+   },
+   "H_top1": {
+    "hits": 17,
+    "n": 80,
+    "rate": 0.2125,
+    "p0": 0.25,
+    "p": 0.8159061252425532
+   },
+   "rank_counts": {
+    "1": 17,
+    "2": 24,
+    "3": 19,
+    "4": 20
+   },
+   "S14": {
+    "n": 80,
+    "obs_mean_deg": 55.7747,
+    "null_mean_deg": 55.6238,
+    "null_sd_deg": 0.929,
+    "z": 0.162,
+    "n_perm": 10000,
+    "n_le_obs": 5641,
+    "p": 0.5641435856414359
+   },
+   "L14": {
+    "n": 80,
+    "obs_mean_deg": 46.7877,
+    "null_mean_deg": 47.0379,
+    "null_sd_deg": 0.3794,
+    "z": -0.66,
+    "n_perm": 10000,
+    "n_le_obs": 2561,
+    "p": 0.25617438256174385
+   },
+   "sensitivity": {
+    "n": 80,
+    "hits_needed": 30,
+    "rate_needed": 0.375,
+    "power": {
+     "0.35": 0.359,
+     "0.40": 0.714,
+     "0.45": 0.929
+    }
+   }
+  }
+ },
+ "primary": {
+  "n": 80,
+  "obs_mean_deg": 59.5602,
+  "null_mean_deg": 59.4238,
+  "null_sd_deg": 0.333,
+  "z": 0.41,
+  "n_perm": 10000,
+  "n_le_obs": 6564,
+  "p": 0.6564343565643436
+ },
+ "ARM_DIFF": {
+  "n_physical": 80,
+  "n_os": 80,
+  "obs_diff_deg": 0.5893,
+  "null_sd_deg": 0.8174,
+  "n_perm": 10000,
+  "p": 0.7711228877112288
+ },
+ "secondary_holm": {
+  "OS": 1.0,
+  "L14": 1.0,
+  "H_top1": 1.0,
+  "ARM_DIFF": 1.0,
+  "S14": 1.0
+ },
+ "sham_control": {
+  "n": 40,
+  "obs_mean_deg": 59.9264,
+  "null_mean_deg": 59.384,
+  "null_sd_deg": 0.4255,
+  "z": 1.275,
+  "n_perm": 10000,
+  "n_le_obs": 8983,
+  "p": 0.8983101689831017
+ },
+ "sham_top1": {
+  "hits": 10,
+  "n": 40,
+  "rate": 0.25,
+  "p0": 0.25,
+  "p": 0.560460268327467
+ },
+ "attractor_sham": {
+  "counts": {
+   "SPICE": 3,
+   "RUBBER": 7,
+   "THREAD": 2,
+   "FLOOD": 2,
+   "MOTH": 11,
+   "CAULDRON": 4,
+   "ABRASION": 1,
+   "POLLEN": 6,
+   "SERPENT": 3,
+   "TAPESTRY": 1
+  },
+  "max_share": 0.275,
+  "top": [
+   [
+    "MOTH",
+    11
+   ],
+   [
+    "RUBBER",
+    7
+   ],
+   [
+    "POLLEN",
+    6
+   ],
+   [
+    "CAULDRON",
+    4
+   ],
+   [
+    "SERPENT",
+    3
+   ],
+   [
+    "SPICE",
+    3
+   ],
+   [
+    "FLOOD",
+    2
+   ],
+   [
+    "THREAD",
+    2
+   ]
+  ],
+  "n_distinct": 10,
+  "n": 40
+ },
+ "attractor_all": {
+  "counts": {
+   "ABRASION": 16,
+   "RUBBER": 33,
+   "POLLEN": 38,
+   "SPICE": 11,
+   "CAULDRON": 10,
+   "NECTAR": 15,
+   "THREAD": 3,
+   "CRADLE": 4,
+   "MOTH": 47,
+   "REEF": 8,
+   "FLOOD": 7,
+   "SERPENT": 5,
+   "BUOY": 1,
+   "TAPESTRY": 1,
+   "RAVINE": 1
+  },
+  "max_share": 0.235,
+  "top": [
+   [
+    "MOTH",
+    47
+   ],
+   [
+    "POLLEN",
+    38
+   ],
+   [
+    "RUBBER",
+    33
+   ],
+   [
+    "ABRASION",
+    16
+   ],
+   [
+    "NECTAR",
+    15
+   ],
+   [
+    "SPICE",
+    11
+   ],
+   [
+    "CAULDRON",
+    10
+   ],
+   [
+    "REEF",
+    8
+   ]
+  ],
+  "n_distinct": 15,
+  "n": 200
+ },
+ "sender_top1_active": {
+  "hits": 132,
+  "n": 160,
+  "rate": 0.825,
+  "p0": 0.25,
+  "p": 1.5924552846983176e-52
+ },
+ "validity": {
+  "V1_prompt": {
+   "distinct_prompt_ids_sha256": [
+    "5e5be57e36907e5e07a685dd15e2124b5597965eb4a81ff28ef9b3e5251db8ae"
+   ],
+   "pass": true
+  },
+  "prompt_state": {
+   "distinct": 1,
+   "note": "layer-14 state at the last prompt token; one value expected"
+  },
+  "V2_channel": {
+   "ok": true,
+   "n_trials": 200,
+   "segments": [
+    0
+   ],
+   "pass": true
+  },
+  "V3_replay": {
+   "n": 200,
+   "n_match": 200,
+   "mismatches": [],
+   "replay_pid": 14959,
+   "rate": 1.0,
+   "pass": true
+  },
+  "V4_sham": {
+   "p": 0.8983101689831017,
+   "pass": true
+  },
+  "V5_overlap": {
+   "min_overlap_ms": 3443.3,
+   "pass": true
+  },
+  "V6_entropy": {
+   "health_at_start": {
+    "os": {
+     "source": "os_urandom",
+     "n": 4096,
+     "distinct": 4096,
+     "bit_freq_min": 0.4822,
+     "bit_freq_max": 0.5203,
+     "byte_chi2_df255": 280.8,
+     "pass": true
+    },
+    "physical": {
+     "source": "intel_rdseed",
+     "n": 4096,
+     "distinct": 4096,
+     "bit_freq_min": 0.4822,
+     "bit_freq_max": 0.5139,
+     "byte_chi2_df255": 274.6,
+     "pass": true
+    },
+    "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "pass": true
+   },
+   "every_trial_on_its_arm": true,
+   "pass": true
+  }
+ },
+ "calibration": {
+  "n": 8,
+  "hits": 6,
+  "min_hits": 6,
+  "pass": true,
+  "bits_sent": "the target name (about log2(32) = 5 bits)",
+  "binom_p": 0.0042266845703125,
+  "trials": [
+   {
+    "target_id": "DRAWBRIDGE",
+    "decoy_ids": [
+     "SCALPEL",
+     "CAULDRON",
+     "EARTH"
+    ],
+    "text": "1. **Texture**: The drawbridge is rough to the touch, with a knotty texture that feels neither smooth nor soft.\n2. **Temperature**: The drawbridge is cold, but not freezing, giving it a cool but not unpleasant sensation.\n3. **Shape**: The drawbridge is rectangular in shape, with",
+    "target_angle_deg": 45.3149,
+    "decoy_angles_deg": [
+     62.8779,
+     62.7921,
+     60.908
+    ],
+    "rank": 1
+   },
+   {
+    "target_id": "RUBBER",
+    "decoy_ids": [
+     "CANOE",
+     "STALLION",
+     "SERPENT"
+    ],
+    "text": "1. **Texture**: The rubber is smooth and slightly sticky to the touch, with a slight resistance when pressed.\n2. **Temperature**: It feels cool to the touch, especially if held near the body.\n3. **Shape**: The rubber is cylindrical, with a uniform thickness that feels consistent and polished.\n4.",
+    "target_angle_deg": 45.6849,
+    "decoy_angles_deg": [
+     59.9262,
+     65.7716,
+     61.319
+    ],
+    "rank": 1
+   },
+   {
+    "target_id": "FIRE",
+    "decoy_ids": [
+     "MOTH",
+     "SCALPEL",
+     "STALLION"
+    ],
+    "text": "1. **Sensory Impression 1**: Intense, searing heat radiates from the blazing fire, making the air feel thick and sticky.\n2. **Sensory Impression 2**: The flames dance wildly and unpredictably, casting flickering shadows across the room in a mesmerizing, almost",
+    "target_angle_deg": 54.107,
+    "decoy_angles_deg": [
+     58.49,
+     55.0852,
+     52.7559
+    ],
+    "rank": 2
+   },
+   {
+    "target_id": "MOUNTAIN",
+    "decoy_ids": [
+     "CRADLE",
+     "SPICE",
+     "DOORFRAME"
+    ],
+    "text": "1. **Texture**: The rough, uneven surface of the mountain's rocks feels like sandpaper in your hands.\n2. **Temperature**: The mountain's peaks are often cold, dropping to below freezing, contrasting sharply with the warmth of the surrounding valleys.\n3. **Shape**: The mountain's silhouette is steep and jag",
+    "target_angle_deg": 55.04,
+    "decoy_angles_deg": [
+     59.8309,
+     61.3111,
+     70.7455
+    ],
+    "rank": 1
+   },
+   {
+    "target_id": "RUBBER",
+    "decoy_ids": [
+     "REEF",
+     "THREAD",
+     "VINEYARD"
+    ],
+    "text": "1. Soft and pliable texture.\n2. Warm and comforting to the touch.\n3. Curved and flexible shape.\n4. Slippery and silent on surfaces.\n5. Reflective and slightly shiny surface.",
+    "target_angle_deg": 53.0993,
+    "decoy_angles_deg": [
+     55.7739,
+     55.7655,
+     64.1447
+    ],
+    "rank": 1
+   },
+   {
+    "target_id": "RAVINE",
+    "decoy_ids": [
+     "STALLION",
+     "PETAL",
+     "MOTH"
+    ],
+    "text": "- Sandstone walls rough and gritty underfoot.\n- Moist earth against bare skin, cool and clammy.\n- Trees sway rhythmically in the summer breeze.\n- Shadows stretched long and deep across the sloped ground.\n- Autumn leaves crunch loudly under the feet of hikers.",
+    "target_angle_deg": 40.8781,
+    "decoy_angles_deg": [
+     68.6312,
+     69.2772,
+     46.575
+    ],
+    "rank": 1
+   },
+   {
+    "target_id": "CANOE",
+    "decoy_ids": [
+     "SCALPEL",
+     "FIRE",
+     "RAVINE"
+    ],
+    "text": "1. The canoe is sleek and streamlined, with a pronounced curvature in its sides, almost like a wave on the water.\n2. Its hull is thick and sturdy, providing a solid platform for the paddler, yet it's not too heavy to be comfortably carried.\n3. The surface of the canoe is rough and",
+    "target_angle_deg": 46.4193,
+    "decoy_angles_deg": [
+     69.47,
+     81.6379,
+     71.0894
+    ],
+    "rank": 1
+   },
+   {
+    "target_id": "MOTH",
+    "decoy_ids": [
+     "PETAL",
+     "FIRE",
+     "THREAD"
+    ],
+    "text": "1. Texture: Silky and fuzzy, like a soft, velvety blanket.\n2. Temperature: Warm and slightly comforting, almost like a hug from home.\n3. Shape: Slim and delicate, with wings that can be as long as an arm.\n4. Motion: Hovering gracefully in mid-air,",
+    "target_angle_deg": 49.1729,
+    "decoy_angles_deg": [
+     51.5282,
+     61.9112,
+     46.4353
+    ],
+    "rank": 2
+   }
+  ]
+ },
+ "verdict": {
+  "code": "NOT_DETECTED",
+  "text": "Not detected in this configuration (physical arm p = 0.6564); with n = 80, the block needed 30 top-1 hits (38%); it would have caught a true top-1 rate of 40% with probability 0.714 and 45% with 0.929. This does not rule out a shared field, only an effect this setup could see; and the receiver is a language model, which rev. 2 does not claim holds the witness its permeability needs. The positive control passed, so the instrument could see a real channel."
+ },
+ "run_id": "B_20261120_1149",
+ "prereg_sha256": "7230f4e43190300d052599312c4e76311a7a3c8f2d2ccb868ee32a0ea458fc4e",
+ "dry_run": false,
+ "mode": "model_to_model",
+ "finished_utc": "2026-11-20T12:43:24.358Z"
+}
