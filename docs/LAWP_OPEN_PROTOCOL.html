@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang xml:lang>
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Law P open block</title>
+  <style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+  <link href="data:text/css,%3Cstyle%20type%3D%22text%2Fcss%22%3E%0A%3Aroot%20%7B%20color%2Dscheme%3A%20light%3B%20%2D%2Dink%3A%2323241f%3B%20%2D%2Dpaper%3A%23faf8f2%3B%20%2D%2Drule%3A%23d8d2bd%3B%20%2D%2Daccent%3A%238a7f5c%3B%0A%2D%2Dhead%3A%234a4433%3B%20%2D%2Dsub%3A%235d5540%3B%20%2D%2Dcard%3A%23f3efe2%3B%20%2D%2Dok%3A%233f6b3a%3B%20%2D%2Dno%3A%238c3a2b%3B%20%2D%2Dwarn%3A%238a6a1f%3B%20%7D%0Abody%20%7B%20max%2Dwidth%3A%2048em%3B%20margin%3A%203em%20auto%3B%20padding%3A%200%201%2E5em%3B%20font%2Dfamily%3A%20Georgia%2C%20%27Times%20New%20Roman%27%2C%20serif%3B%0Afont%2Dsize%3A%201%2E05em%3B%20line%2Dheight%3A%201%2E65%3B%20color%3A%20var%28%2D%2Dink%29%3B%20background%3A%20var%28%2D%2Dpaper%29%3B%20%7D%0Aheader%23title%2Dblock%2Dheader%20%7B%20margin%2Dbottom%3A%202em%3B%20%7D%0Ah1%2Etitle%20%7B%20font%2Dsize%3A%201%2E9em%3B%20border%2Dbottom%3A%203px%20double%20var%28%2D%2Daccent%29%3B%20padding%2Dbottom%3A%20%2E35em%3B%20margin%2Dbottom%3A%20%2E2em%3B%20letter%2Dspacing%3A%20%2E01em%3B%20%7D%0Ap%2Esubtitle%20%7B%20font%2Dstyle%3A%20italic%3B%20color%3A%20var%28%2D%2Dsub%29%3B%20margin%2Dtop%3A%20%2E3em%3B%20font%2Dsize%3A%201%2E08em%3B%20%7D%0Ap%2Edate%20%7B%20color%3A%20%236f6852%3B%20font%2Dsize%3A%20%2E92em%3B%20margin%2Dtop%3A%20%2E2em%3B%20%7D%0Ah2%20%7B%20font%2Dsize%3A%201%2E3em%3B%20margin%2Dtop%3A%202%2E4em%3B%20color%3A%20var%28%2D%2Dhead%29%3B%20border%2Dbottom%3A%201px%20solid%20var%28%2D%2Drule%29%3B%20padding%2Dbottom%3A%20%2E2em%3B%20%7D%0Ah3%20%7B%20font%2Dsize%3A%201%2E12em%3B%20margin%2Dtop%3A%202em%3B%20color%3A%20var%28%2D%2Dsub%29%3B%20%7D%0Astrong%20%7B%20color%3A%20%231a1b16%3B%20%7D%0Aem%20%7B%20color%3A%20%233d3a2e%3B%20%7D%0Aa%20%7B%20color%3A%20%235b4d1f%3B%20%7D%0Ablockquote%20%7B%20border%2Dleft%3A%203px%20solid%20%23b5ab88%3B%20margin%2Dleft%3A%200%3B%20padding%2Dleft%3A%201%2E2em%3B%20color%3A%20%2355503e%3B%20%7D%0Acode%20%7B%20background%3A%20%23efece0%3B%20padding%3A%20%2E08em%20%2E3em%3B%20border%2Dradius%3A%203px%3B%20font%2Dsize%3A%20%2E9em%3B%20%7D%0Apre%20%7B%20background%3A%20%23efece0%3B%20padding%3A%20%2E8em%201em%3B%20border%2Dradius%3A%204px%3B%20overflow%2Dx%3A%20auto%3B%20font%2Dsize%3A%20%2E85em%3B%20line%2Dheight%3A%201%2E45%3B%20%7D%0Apre%20code%20%7B%20background%3A%20none%3B%20padding%3A%200%3B%20%7D%0Ahr%20%7B%20border%3A%20none%3B%20border%2Dtop%3A%201px%20solid%20var%28%2D%2Drule%29%3B%20margin%3A%202%2E5em%200%3B%20%7D%0Aul%2C%20ol%20%7B%20padding%2Dleft%3A%201%2E4em%3B%20%7D%20li%20%7B%20margin%3A%20%2E4em%200%3B%20%7D%20p%20%7B%20margin%3A%20%2E9em%200%3B%20%7D%0Anav%23TOC%20%7B%20background%3A%20var%28%2D%2Dcard%29%3B%20border%3A%201px%20solid%20var%28%2D%2Drule%29%3B%20border%2Dradius%3A%204px%3B%20padding%3A%20%2E6em%201%2E2em%3B%20font%2Dsize%3A%20%2E93em%3B%20%7D%0Anav%23TOC%20ul%20%7B%20list%2Dstyle%3A%20none%3B%20padding%2Dleft%3A%20%2E8em%3B%20%7D%20nav%23TOC%20%3E%20ul%20%7B%20padding%2Dleft%3A%200%3B%20%7D%20nav%23TOC%20li%20%7B%20margin%3A%20%2E15em%200%3B%20%7D%0A%2Etable%2Dwrap%2C%20table%20%7B%20overflow%2Dx%3A%20auto%3B%20%7D%0Atable%20%7B%20border%2Dcollapse%3A%20collapse%3B%20width%3A%20100%25%3B%20margin%3A%201%2E1em%200%3B%20font%2Dsize%3A%20%2E9em%3B%20display%3A%20block%3B%20%7D%0Athead%20th%20%7B%20background%3A%20%23ebe5d2%3B%20color%3A%20var%28%2D%2Dhead%29%3B%20text%2Dalign%3A%20left%3B%20%7D%0Ath%2C%20td%20%7B%20border%3A%201px%20solid%20var%28%2D%2Drule%29%3B%20padding%3A%20%2E4em%20%2E6em%3B%20vertical%2Dalign%3A%20top%3B%20%7D%0Atbody%20tr%3Anth%2Dchild%28even%29%20%7B%20background%3A%20%23f5f2e8%3B%20%7D%0A%2Eanswer%20%7B%20background%3A%20%23f1ecdc%3B%20border%3A%201px%20solid%20%23cfc5a3%3B%20border%2Dleft%3A%205px%20solid%20var%28%2D%2Daccent%29%3B%20border%2Dradius%3A%204px%3B%20padding%3A%20%2E3em%201%2E3em%3B%20margin%3A%201%2E5em%200%3B%20%7D%0A%2Eanswer%20h2%20%7B%20margin%2Dtop%3A%20%2E8em%3B%20border%3A%20none%3B%20%7D%0A%2Ecard%20%7B%20background%3A%20var%28%2D%2Dcard%29%3B%20border%3A%201px%20solid%20var%28%2D%2Drule%29%3B%20border%2Dradius%3A%205px%3B%20padding%3A%20%2E2em%201%2E3em%20%2E6em%3B%20margin%3A%201%2E6em%200%3B%20%7D%0A%2Ecard%20h3%20%7B%20margin%2Dtop%3A%201em%3B%20%7D%0A%2Eprobe%20%7B%20border%3A%201px%20dashed%20%23b5ab88%3B%20border%2Dradius%3A%204px%3B%20padding%3A%20%2E1em%201%2E2em%3B%20margin%3A%201%2E4em%200%3B%20background%3A%20%23fbfaf5%3B%20%7D%0A%2Erec%20%7B%20background%3A%20%23eef2e6%3B%20border%3A%201px%20solid%20%23b9c7a4%3B%20border%2Dleft%3A%205px%20solid%20var%28%2D%2Dok%29%3B%20border%2Dradius%3A%204px%3B%20padding%3A%20%2E2em%201%2E3em%3B%20margin%3A%201%2E4em%200%3B%20%7D%0Aspan%2Etag%20%7B%20font%2Dfamily%3A%20%27Helvetica%20Neue%27%2C%20Arial%2C%20sans%2Dserif%3B%20font%2Dsize%3A%20%2E72em%3B%20letter%2Dspacing%3A%20%2E04em%3B%20text%2Dtransform%3A%20uppercase%3B%0Aborder%2Dradius%3A%203px%3B%20padding%3A%20%2E08em%20%2E4em%3B%20vertical%2Dalign%3A%20%2E12em%3B%20white%2Dspace%3A%20nowrap%3B%20border%3A%201px%20solid%3B%20%7D%0Aspan%2Ev%20%7B%20color%3A%20var%28%2D%2Dok%29%3B%20border%2Dcolor%3A%20%239db594%3B%20background%3A%20%23eef4ea%3B%20%7D%0Aspan%2Em%20%7B%20color%3A%20var%28%2D%2Dwarn%29%3B%20border%2Dcolor%3A%20%23d6c28e%3B%20background%3A%20%23faf4e2%3B%20%7D%0Aspan%2Eu%20%7B%20color%3A%20var%28%2D%2Dno%29%3B%20border%2Dcolor%3A%20%23d2a497%3B%20background%3A%20%23f8ece8%3B%20%7D%0Afigure%20%7B%20margin%3A%201%2E6em%200%3B%20%7D%20figcaption%20%7B%20font%2Dsize%3A%20%2E9em%3B%20color%3A%20var%28%2D%2Dsub%29%3B%20font%2Dstyle%3A%20italic%3B%20margin%2Dtop%3A%20%2E4em%3B%20%7D%0Asvg%20text%20%7B%20font%2Dfamily%3A%20Georgia%2C%20%27Times%20New%20Roman%27%2C%20serif%3B%20%7D%0A%2Esmall%20%7B%20font%2Dsize%3A%20%2E9em%3B%20color%3A%20%2355503e%3B%20%7D%0A%40media%20%28max%2Dwidth%3A%20560px%29%20%7B%20body%20%7B%20padding%3A%200%201em%3B%20font%2Dsize%3A%201em%3B%20%7D%20%7D%0Atable%7Bborder%2Dcollapse%3Acollapse%3Bfont%2Dsize%3A%2E92em%3Bmargin%3A1em%200%7Dtd%2Cth%7Bborder%3A1px%20solid%20var%28%2D%2Drule%29%3Bpadding%3A%2E35em%20%2E6em%3Bvertical%2Dalign%3Atop%7Dth%7Bbackground%3Avar%28%2D%2Dcard%29%7Dcode%7Bfont%2Dsize%3A%2E9em%7D%0A%3C%2Fstyle%3E%0A" rel="stylesheet" />
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Law P open block</h1>
+</header>
+<h1 id="law-p-the-open-block-dictionary-free-the-models-own-weights">Law
+P — the Open Block: Dictionary-Free, the Model’s Own Weights</h1>
+<p><strong>Suite</strong> <code>law-p-zero-bit</code> v2.1.0-open ·
+built 2026-11-20 (Opus 5.5, at Joe’s proposal the same day) · notebook
+<code>colab/LAW_P_OPEN_UI.ipynb</code> · companion to
+<code>docs/LAWP_PROTOCOL.md</code>, which still holds for everything
+this page does not change · status: <strong>flown 2026-11-20, Mode B
+registered block <code>openB_20261120_1337</code>: NOT_DETECTED</strong>
+(§8).</p>
+<h2 id="why-this-block">1. Why this block</h2>
+<p>The first registered block, <code>B_20261120_1149</code> (Mode B,
+model to model), came back <strong>NOT_DETECTED</strong>: physical arm p
+= 0.656, top-1 18 of 80 against chance 20, every validity check passing,
+positive control 6 of 8.</p>
+<p>Joe’s proposal: <em>“we just tried using the dictionary I built,
+that’s potentially an additional factor we didn’t take a baseline for. …
+let the llm have freedom of its own weight to go wherever it might on
+its own without having to navigate the extra layers of our
+dictionary.”</em></p>
+<p>In that block the receiver never saw the dictionary. It wrote from
+its own weights, one live random number per token. The dictionary came
+in at two other points:</p>
+<ol type="1">
+<li><strong>The targets.</strong> The 32 words were picked by maximum
+separation in the dictionary’s 14D space.</li>
+<li><strong>The scorer.</strong> The receiver’s text was read through a
+MiniLM trained on the dictionary.</li>
+</ol>
+<p>A third factor had no baseline either, and it is not the dictionary:
+the prompt boxed the receiver into “5 raw, concrete sensory or geometric
+impressions”. Its outputs piled onto a few concepts (MOTH 47 of 200,
+POLLEN 38, RUBBER 33).</p>
+<p>This block takes all three away. Joe chose the open prompt over the
+two alternatives (no prompt at all, or keeping the sensory prompt to
+isolate the dictionary alone).</p>
+<h2 id="what-changes">2. What changes</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>dictionary block (<code>B_20261120_1149</code>)</th>
+<th>open block</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Receiver prompt</td>
+<td>“Output 5 raw, concrete sensory or geometric impressions (texture,
+temperature, shape, motion, light). No full sentences, no guessing
+objects.”</td>
+<td><strong>“Write whatever comes to mind.”</strong></td>
+</tr>
+<tr class="even">
+<td>Receiver length</td>
+<td>up to 64 tokens</td>
+<td>up to 96 tokens</td>
+</tr>
+<tr class="odd">
+<td>Eligible targets</td>
+<td>dictionary concepts with Brysbaert concreteness ≥ 4.5</td>
+<td><strong>1,454 everyday concrete nouns</strong> from the Brysbaert
+norms alone: single lower-case word, dominant part of speech noun,
+concreteness ≥ 4.5, known by ≥ 95 % of raters, SUBTLEX-US count ≥
+100</td>
+</tr>
+<tr class="even">
+<td>Choosing the 32</td>
+<td>greedy max-min in the dictionary’s 14D space</td>
+<td><strong>k-means into 32 regions of the receiver model’s own layer-14
+space</strong>; the most typical word of each region is a target. Built
+once on the first run, frozen on Drive, hashed into every prereg</td>
+</tr>
+<tr class="odd">
+<td>Sender (Mode B)</td>
+<td>“Hold this concept in mind … {name} ({dictionary description})
+…”</td>
+<td>“Hold this in mind and focus on it deeply: {word}. Write 100 to 150
+tokens about it, whatever it brings to mind.”</td>
+</tr>
+<tr class="even">
+<td>Sender (Mode A)</td>
+<td>the name and its dictionary description on screen</td>
+<td><strong>the word alone</strong></td>
+</tr>
+<tr class="odd">
+<td>Scorer</td>
+<td>dictionary-trained MiniLM, angle between text and “NAME:
+description”</td>
+<td><strong>the receiver model’s own weights</strong>: PMI, below</td>
+</tr>
+<tr class="even">
+<td>Secondaries</td>
+<td>S14 and L14 (both through the dictionary’s 14D space)</td>
+<td>C14: the receiver’s layer-14 state against the word’s own layer-14
+state</td>
+</tr>
+</tbody>
+</table>
+<p>Unchanged: the model (Qwen2.5-1.5B-Instruct, float16, its own OS
+process), the sampler and one live uniform per token, the two entropy
+arms (RDSEED, os.urandom) randomized per trial, the block (160 active,
+80 per arm, plus 40 sham), the pipe audit, the replay audit, V1–V6, the
+crash-safe log, resume, the positive-control bar (≥ 6 of 8), α = .01,
+10,000 permutations. The registered code files (<code>lawp_*.py</code>)
+are byte-identical to the commit that flew the dictionary block; the
+open block adds <code>lawpo_*.py</code> beside them.</p>
+<h2 id="scoring-by-the-models-own-weights">3. Scoring by the model’s own
+weights</h2>
+<p>After the block, the receiver and sender processes are closed and a
+fresh <strong>scorer</strong> process loads the same model. For every
+trial’s text and every pool word it computes</p>
+<blockquote>
+<p>PMI(word, text) = log P(” word” | text + “one word, the text above is
+about:”) − log P(” word” | that frame alone)</p>
+</blockquote>
+<p>summed over the word’s tokens, in nats. The second term removes how
+likely the word is anyway, so common words get no head start.</p>
+<ul>
+<li><strong>Primary:</strong> the physical arm’s active trials.
+Permutation test of the mean PMI between each text and its own target,
+with target labels shuffled across the same texts 10,000 times.
+One-sided; H0 rejected at p &lt; .01.</li>
+<li><strong>Top-1:</strong> the target’s PMI against its three drawn
+decoys (chance 25 %). Exact binomial; the same sensitivity statement as
+the first block (30 of 80 needed; power .71 at a true 40 %, .93 at 45
+%).</li>
+<li><strong>Secondaries,</strong> Holm-adjusted and not decisive:
+<ul>
+<li><strong>OS:</strong> the primary test on the OS arm.</li>
+<li><strong>ARM_DIFF:</strong> the physical arm’s excess PMI against the
+OS arm’s.</li>
+<li><strong>H_top1:</strong> the top-1 binomial above.</li>
+<li><strong>C14:</strong> the own-space angle test.</li>
+</ul></li>
+<li><strong>Controls:</strong> shams scored against a phantom target
+(V4); a top-PMI attractor count; the positive control (the target word
+appended to the receiver prompt, about 5 bits, scored by the same rule);
+in Mode B, the sender’s own text.</li>
+<li><strong>Two configurations.</strong> This is the second registered
+configuration. The block’s own bar stays p &lt; .01, and the report also
+states whether the primary clears the Bonferroni bar for two looks, p
+&lt; .005.</li>
+</ul>
+<h2 id="the-exploratory-re-score">4. The exploratory re-score</h2>
+<p>The open scorer can also read the dictionary block’s 200 texts
+against that block’s own 32 targets. That reading is post hoc: the
+scorer was chosen after that block was seen. It is labelled
+<strong>EXPLORATORY</strong> everywhere and is not evidence for or
+against H1. The notebook runs it only after a registered open block has
+finished, so it cannot shape this block. It writes beside that block
+(<code>exploratory_open_rescore.json</code>) and never touches its
+registered report.</p>
+<h2 id="what-a-result-would-mean">5. What a result would mean</h2>
+<p>The decision rule is the first block’s (<code>LAWP_PROTOCOL.md</code>
+§1).</p>
+<ul>
+<li><strong>NOT_DETECTED again:</strong> two configurations, two nulls.
+The dictionary and the sensory format were not hiding an effect this
+setup could see. The witness caveat still stands: rev. 2 does not grant
+a language model a witness.</li>
+<li><strong>SIGNAL_DETECTED:</strong> the result means the same as
+before, and needs replication first on a second model family. A hit here
+and not in the dictionary block would also say the dictionary or the
+format was in the way.</li>
+</ul>
+<h2 id="run-order">6. Run order</h2>
+<ol type="1">
+<li><strong>Colab Mode B dry run</strong> (<code>MODE=&#39;B&#39;</code>,
+<code>DRY_RUN=True</code>). It builds and freezes the pool, so read the
+32 words. Pass bars: the positive control, V1–V6, and replay.</li>
+<li><strong>Registered Mode B block</strong>
+(<code>DRY_RUN=False</code>, same runtime), then the exploratory
+re-score in cell 7.</li>
+<li><strong>Mode A</strong> (Joe as sender, about 2 hours) on the open
+design, when Joe chooses.</li>
+</ol>
+<h2 id="files">7. Files</h2>
+<ul>
+<li><code>colab/lawpo_logic.py</code> — the open variant’s pure logic:
+eligible words, k-means pool, PMI tests, prereg, analysis</li>
+<li><code>colab/lawpo_worker.py</code> — the open worker: the registered
+Engine with the open prompt, plus a scorer role
+(<code>word_states</code>, <code>pmi</code>)</li>
+<li><code>colab/lawpo_runtime.py</code> — the open Suite, Mode B runner,
+Mode A harness, report, exploratory re-score</li>
+<li><code>colab/lawpo_build_data.py</code> →
+<code>colab/lawp_data/open_eligible.json</code> (sha256
+<code>febcbedc9126…</code>)</li>
+<li><code>colab/build_lawpo_notebook.py</code> →
+<code>colab/LAW_P_OPEN_UI.ipynb</code></li>
+<li><code>colab/test_lawpo_logic.py</code> (pure gates) ·
+<code>colab/test_lawpo_e2e.py</code> (CPU end to end, SmolLM2-135M
+stand-in)</li>
+</ul>
+<h2 id="result-2026-11-20">8. Result (2026-11-20)</h2>
+<p><strong>Registered Mode B block
+<code>openB_20261120_1337</code></strong> (prereg sha256
+<code>a0bbddde288767fe…a99ba004</code>; dry run
+<code>dry_openB_20261120_1331</code> first; flown on code whose seven
+files’ hashes are in the prereg and match the committed files; locked in
+<code>colab/results_lawp/openB_20261120_1337/</code>; an independent
+local re-analysis reproduces every number).</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>physical arm (primary)</th>
+<th>OS arm</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>mean PMI of text with its target vs permutation null</td>
+<td>−3.22 vs −2.91 nats (z = −2.17), <strong>p = 0.986</strong></td>
+<td>−2.94 vs −2.76 (z = −1.19), p = 0.881</td>
+</tr>
+<tr class="even">
+<td>top-1 (target above its 3 decoys; chance 20/80)</td>
+<td>21/80, p = 0.44</td>
+<td>17/80, p = 0.82</td>
+</tr>
+<tr class="odd">
+<td>C14 (own layer-14 space)</td>
+<td>p = 0.96</td>
+<td>p = 0.17</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Verdict: NOT_DETECTED.</strong> Not detected in this
+configuration, at the stated sensitivity: the block needed 30 top-1 hits
+of 80, and would have caught a true 40% rate with probability .71 and
+45% with .93.</li>
+<li><strong>Secondaries:</strong> the physical-vs-OS difference has p =
+0.56. All four Holm-adjusted secondaries come out at 1.0. The block does
+not clear the two-configuration bar p &lt; .005.</li>
+<li><strong>Validity:</strong> V1–V6 pass. Replay matched 200 of 200.
+The minimum sender/receiver overlap was 0.69 s. Sham p = 0.87.</li>
+<li><strong>Controls:</strong> the positive control scored 6 of 8. The
+scorer read the sender’s own text to its target 118 of 160 times.</li>
+<li><strong>The lean.</strong> The texts sat slightly <em>further</em>
+from their targets than chance (z = −2.17; the lower tail would be p =
+.015). The registered test is one-sided, so this is not a finding.
+Across two configurations, two arms and several readings, a deviation
+this size in some direction is what chance produces.</li>
+</ul>
+<p><strong>What the open prompt actually produced.</strong> 119 of 200
+replies (60%) were the instruct model’s assistant reflex, not content: -
+“As an AI language model…” (29) - “Sure, I’m ready to write…” (18) - “I
+will write whatever you…” (10)</p>
+<p>Given room to go anywhere, an instruction-tuned model mostly goes
+back to asking what it should write. The scorer’s top word piled up the
+same way (cappuccino 62, tombstone 58, bullet 46 of 200). On the 31
+content-bearing replies per arm, top-1 was 4 (physical) and 6 (OS). That
+is descriptive and post hoc, and there is nothing in it.</p>
+<p><strong>Exploratory re-score of the dictionary block</strong> (post
+hoc, by this block’s scorer, against that block’s own 32 targets;
+<code>colab/results_lawp/B_20261120_1149/exploratory_open_rescore.json</code>):
+- physical p = 0.48, top-1 18/80 - OS p = 0.62, top-1 21/80 - sham p =
+0.45</p>
+<p>The dictionary scorer was not hiding an effect in those texts.</p>
+<p><strong>Two configurations, two nulls.</strong> The dictionary, the
+sensory format, and the dictionary scorer were not masking an effect
+this setup could see. What the open block could not test is a receiver
+free of instruction tuning: the instruct model’s “freedom” was mostly
+its assistant persona. If this arm gets another effort, the truer form
+of Joe’s “its own weights, wherever it goes” is the
+<strong>base</strong> model (Qwen2.5-1.5B, not -Instruct) continuing
+from a neutral start. The witness caveat stands throughout: rev. 2 does
+not grant a language model the witness its permeability needs.</p>
+</body>
+</html>

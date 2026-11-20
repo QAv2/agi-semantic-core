@@ -1,0 +1,124 @@
+{
+ "label": "EXPLORATORY - post hoc, by a scorer chosen after the block was seen; not a registered test and not evidence for or against H1",
+ "n_trials": 200,
+ "physical": {
+  "pmi_perm": {
+   "n": 80,
+   "obs_mean": -1.006,
+   "null_mean": -1.0186,
+   "null_sd": 0.2155,
+   "z": 0.058,
+   "units": "nats",
+   "n_perm": 10000,
+   "n_ge_obs": 4771,
+   "p": 0.4771522847715228
+  },
+  "top1": {
+   "hits": 18,
+   "n": 80,
+   "rate": 0.225,
+   "p0": 0.25,
+   "p": 0.7364253627019359
+  }
+ },
+ "os": {
+  "pmi_perm": {
+   "n": 80,
+   "obs_mean": -1.0111,
+   "null_mean": -0.9483,
+   "null_sd": 0.2019,
+   "z": -0.311,
+   "units": "nats",
+   "n_perm": 10000,
+   "n_ge_obs": 6236,
+   "p": 0.6236376362363764
+  },
+  "top1": {
+   "hits": 21,
+   "n": 80,
+   "rate": 0.2625,
+   "p0": 0.25,
+   "p": 0.4402936756025031
+  }
+ },
+ "sham": {
+  "n": 40,
+  "obs_mean": -1.2938,
+  "null_mean": -1.3267,
+  "null_sd": 0.3013,
+  "z": 0.109,
+  "units": "nats",
+  "n_perm": 10000,
+  "n_ge_obs": 4539,
+  "p": 0.45395460453954606
+ },
+ "attractor_all": {
+  "counts": {
+   "PETAL": 100,
+   "CAULDRON": 13,
+   "RUBBER": 5,
+   "SERPENT": 9,
+   "CRADLE": 1,
+   "SPICE": 17,
+   "THORN": 23,
+   "TAPESTRY": 4,
+   "SHADOW": 3,
+   "DRAWBRIDGE": 1,
+   "SCAFFOLDING": 2,
+   "BUOY": 2,
+   "MOUNTAIN": 5,
+   "WATER": 4,
+   "CANOE": 1,
+   "SCALPEL": 2,
+   "GONDOLA": 1,
+   "EARTH": 1,
+   "VINEYARD": 1,
+   "RAVINE": 2,
+   "FIRE": 3
+  },
+  "max_share": 0.5,
+  "top": [
+   [
+    "PETAL",
+    100
+   ],
+   [
+    "THORN",
+    23
+   ],
+   [
+    "SPICE",
+    17
+   ],
+   [
+    "CAULDRON",
+    13
+   ],
+   [
+    "SERPENT",
+    9
+   ],
+   [
+    "MOUNTAIN",
+    5
+   ],
+   [
+    "RUBBER",
+    5
+   ],
+   [
+    "TAPESTRY",
+    4
+   ]
+  ],
+  "n_distinct": 21,
+  "n": 200
+ },
+ "block": "B_20261120_1149",
+ "created_utc": "2026-11-20T14:30:27.989Z",
+ "scorer": {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "frame": "\n\nIn one word, the text above is about:",
+  "units": "nats"
+ }
+}

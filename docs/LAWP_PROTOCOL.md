@@ -2,7 +2,7 @@
 
 **Suite** `law-p-zero-bit` v2.0.0 · built 2026-11-20 (Opus 5.5, from Gemini's engineering handoff of the
 same date; reframed and given its two entropy arms the same day at Joe's direction) · notebook
-`colab/LAW_P_EXPERIMENT_UI.ipynb` · status: **built and locally verified; not yet flown.**
+`colab/LAW_P_EXPERIMENT_UI.ipynb` · status: **Mode B registered block flown 2026-11-20 (`B_20261120_1149`, NOT_DETECTED, physical arm p = 0.656; locked in `colab/results_lawp/B_20261120_1149/`); Mode A not yet flown.** The dictionary-free open block that followed it is `docs/LAWP_OPEN_PROTOCOL.md`.
 
 ## 1. The hypothesis
 
