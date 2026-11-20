@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Law P zero-bit test</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <style type="text/css">
+  :root { color-scheme: light; --ink:#23241f; --paper:#faf8f2; --rule:#d8d2bd; --accent:#8a7f5c;
+  --head:#4a4433; --sub:#5d5540; --card:#f3efe2; --ok:#3f6b3a; --no:#8c3a2b; --warn:#8a6a1f; }
+  body { max-width: 48em; margin: 3em auto; padding: 0 1.5em; font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1.05em; line-height: 1.65; color: var(--ink); background: var(--paper); }
+  header#title-block-header { margin-bottom: 2em; }
+  h1.title { font-size: 1.9em; border-bottom: 3px double var(--accent); padding-bottom: .35em; margin-bottom: .2em; letter-spacing: .01em; }
+  p.subtitle { font-style: italic; color: var(--sub); margin-top: .3em; font-size: 1.08em; }
+  p.date { color: #6f6852; font-size: .92em; margin-top: .2em; }
+  h2 { font-size: 1.3em; margin-top: 2.4em; color: var(--head); border-bottom: 1px solid var(--rule); padding-bottom: .2em; }
+  h3 { font-size: 1.12em; margin-top: 2em; color: var(--sub); }
+  strong { color: #1a1b16; }
+  em { color: #3d3a2e; }
+  a { color: #5b4d1f; }
+  blockquote { border-left: 3px solid #b5ab88; margin-left: 0; padding-left: 1.2em; color: #55503e; }
+  code { background: #efece0; padding: .08em .3em; border-radius: 3px; font-size: .9em; }
+  pre { background: #efece0; padding: .8em 1em; border-radius: 4px; overflow-x: auto; font-size: .85em; line-height: 1.45; }
+  pre code { background: none; padding: 0; }
+  hr { border: none; border-top: 1px solid var(--rule); margin: 2.5em 0; }
+  ul, ol { padding-left: 1.4em; } li { margin: .4em 0; } p { margin: .9em 0; }
+  nav#TOC { background: var(--card); border: 1px solid var(--rule); border-radius: 4px; padding: .6em 1.2em; font-size: .93em; }
+  nav#TOC ul { list-style: none; padding-left: .8em; } nav#TOC > ul { padding-left: 0; } nav#TOC li { margin: .15em 0; }
+
+  .table-wrap, table { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; margin: 1.1em 0; font-size: .9em; display: block; }
+  thead th { background: #ebe5d2; color: var(--head); text-align: left; }
+  th, td { border: 1px solid var(--rule); padding: .4em .6em; vertical-align: top; }
+  tbody tr:nth-child(even) { background: #f5f2e8; }
+
+  .answer { background: #f1ecdc; border: 1px solid #cfc5a3; border-left: 5px solid var(--accent); border-radius: 4px; padding: .3em 1.3em; margin: 1.5em 0; }
+  .answer h2 { margin-top: .8em; border: none; }
+  .card { background: var(--card); border: 1px solid var(--rule); border-radius: 5px; padding: .2em 1.3em .6em; margin: 1.6em 0; }
+  .card h3 { margin-top: 1em; }
+  .probe { border: 1px dashed #b5ab88; border-radius: 4px; padding: .1em 1.2em; margin: 1.4em 0; background: #fbfaf5; }
+  .rec { background: #eef2e6; border: 1px solid #b9c7a4; border-left: 5px solid var(--ok); border-radius: 4px; padding: .2em 1.3em; margin: 1.4em 0; }
+  span.tag { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: .72em; letter-spacing: .04em; text-transform: uppercase;
+  border-radius: 3px; padding: .08em .4em; vertical-align: .12em; white-space: nowrap; border: 1px solid; }
+  span.v { color: var(--ok); border-color: #9db594; background: #eef4ea; }
+  span.m { color: var(--warn); border-color: #d6c28e; background: #faf4e2; }
+  span.u { color: var(--no); border-color: #d2a497; background: #f8ece8; }
+  figure { margin: 1.6em 0; } figcaption { font-size: .9em; color: var(--sub); font-style: italic; margin-top: .4em; }
+  svg text { font-family: Georgia, 'Times New Roman', serif; }
+  .small { font-size: .9em; color: #55503e; }
+  @media (max-width: 560px) { body { padding: 0 1em; font-size: 1em; } }
+
+  table{border-collapse:collapse;font-size:.92em;margin:1em 0}td,th{border:1px solid var(--rule);padding:.35em .6em;vertical-align:top}th{background:var(--card)}code{font-size:.9em}
+  </style>
+</head>
+<body>
+<h1 id="law-p-pre-registered-zero-bit-coupling-test">Law P —
+Pre-Registered Zero-Bit Coupling Test</h1>
+<p><strong>Suite</strong> <code>law-p-zero-bit</code> v2.0.0 · built
+2026-11-20 (Opus 5.5, from Gemini’s engineering handoff of the same
+date; reframed and given its two entropy arms the same day at Joe’s
+direction) · notebook <code>colab/LAW_P_EXPERIMENT_UI.ipynb</code> ·
+status: <strong>built and locally verified; not yet flown.</strong></p>
+<h2 id="the-hypothesis">1. The hypothesis</h2>
+<p><strong>H1 (Joe’s): zero-bit hinterland permeability.</strong> There
+is a shared field of consciousness, so content a sender holds in mind
+can reach a receiver with <strong>zero classical bits</strong> sent.
+This test tries to put that in data. In the revision-2 draft’s own terms
+(2026-10-20), the sender’s held target sits in the receiver’s
+<strong>hinterland</strong>, which “holds other observers” (§3.3). The
+question is whether it passes the receiver’s <strong>filter</strong>,
+the opening §4.2 calls <em>permeability</em>: taking in “what is not
+immediately obvious to others.”</p>
+<p><strong>H0.</strong> The receiver’s outputs carry no information
+about the sender’s target beyond chance.</p>
+<p><strong>Who predicts H0.</strong> <em>Qualia Algebra</em> revision 1
+(Zenodo 10.5281/zenodo.23308151), §5.4, proposes <strong>Law P, privacy
+under coupling</strong>: a message of <em>m</em> classical bits gives
+the receiver at most <em>m</em> bits about the sender’s private inputs,
+however strong the correlations they share (information causality,
+Pawłowski et al., 2009). At <em>m</em> = 0 it forbids signaling.
+Standard physics predicts the same null. So the test cannot separate Law
+P from standard physics. It tests H1 against both of them: if H1 shows
+in the data, it contradicts both.</p>
+<p><strong>History of the law.</strong> Law P entered §5.4 on 2026-10-12
+from the Bell-test lane (Opus’s derivation, folded in at Joe’s word). It
+left on 2026-10-20 in the revision-2 draft’s strip of physics-primacy
+imports (<code>~/qualia-algebra/internal/INVENTORY.md</code>, cluster
+1), as a law kept on the table by alignment with standard models rather
+than drawn from Joe’s own perception. Revision 2 is unpublished, so the
+published paper still carries Law P. This suite tests it anyway.</p>
+<p><strong>What each outcome means.</strong></p>
+<ul>
+<li><strong>SIGNAL_DETECTED.</strong> H0 rejected in the physical arm,
+every channel check passing. Content reached the receiver with zero
+classical bits, through the random numbers drawn at transmission. This
+contradicts Law P at <em>m</em> = 0 and standard physics’ no-signaling
+expectation, and needs independent replication.</li>
+<li><strong>ARTIFACT.</strong> H0 rejected but a channel check failed: a
+classical channel was not closed, so this is not evidence for H1.</li>
+<li><strong>NOT_DETECTED.</strong> Not detected in this configuration,
+reported with its sensitivity (§5). A null does not rule out a shared
+field. The effect may be smaller than the block can see, or need
+something this setup lacks. Revision 2 itself names one candidate. §4.2
+separates permeability from breach by whether the witness is held, so
+permeability belongs to a witness-holding observer. The receiver here is
+a language model, and the framework does not claim it holds a witness
+(§11). By the draft’s own terms, a null bears on machine receivers
+only.</li>
+</ul>
+<p><strong>What a hit would and would not reach.</strong> A hit means
+coupling outside every audited classical channel. It would not bear on
+the locality assumption of P1 (revision 2’s one physics prediction,
+§5.4). That locality is about influence across spacelike separation, and
+nothing here is spacelike-separated: a trial lasts seconds, and the
+sender is milliseconds of light-travel from the receiver’s server. A hit
+should be replicated on a second model family before anything else is
+built on it.</p>
+<h2 id="the-door-and-the-two-arms">2. The door, and the two arms</h2>
+<p>The receiver’s output is a pure function of the random numbers it
+samples its tokens with. The replay audit (§4) checks this on every
+trial. So those numbers are the only physical door an effect could act
+through, and the design is built around them.</p>
+<ul>
+<li><strong>One live uniform per token.</strong> Each token is chosen by
+inverse-CDF nucleus sampling on one 53-bit uniform, drawn inside the
+receiver process at that token’s moment. The randomness is sampled
+throughout the transmit window, not fixed once at the start. No torch
+RNG is used anywhere in the receiver.</li>
+<li><strong>Physical arm.</strong> Intel RDSEED: the CPU’s on-die
+entropy source (thermal noise in a metastable circuit, conditioned),
+read live through a 64-bit C shim that checks the carry flag on every
+read.</li>
+<li><strong>OS arm.</strong> <code>os.urandom</code>: the kernel’s
+ChaCha20 stream, a deterministic expansion of a seed the kernel planted
+earlier.</li>
+<li><strong>Within-block randomization.</strong> Each trial’s arm is
+drawn by OS entropy. The person never sees the arm. Each arm keeps 80
+active trials, the sensitivity a one-arm block had.</li>
+<li><strong>No fallback.</strong> If RDSEED is missing or fails its
+health check (bit frequencies, byte χ², a stuck-value check, run inside
+the receiver process), the block refuses to fly. It never substitutes
+the OS stream.</li>
+<li><strong>Prior art.</strong> This joins the lineage of PEAR’s random
+event generators (electron tunnelling, true hardware noise). In the
+subset that compared hardware against algorithmic sources, PEAR
+tentatively found no intention effect on the deterministic ones. The
+Global Consciousness Project likewise used hardware sources only. No
+prior study used a language model as the receiver. Details and sources:
+<code>docs/research/LAWP_ENTROPY_PRIOR_ART.md</code>.</li>
+</ul>
+<h2 id="targets-and-trials">3. Targets and trials</h2>
+<ul>
+<li><p><strong>Pool.</strong> 32 concepts from the 3,108-concept
+dictionary (14D content space, both w slots excluded). The candidates
+are plain English words rated concrete by Brysbaert et al. (2014): mean
+≥ 4.5, known by ≥ 95% of raters, 448 concepts. From those, greedy
+max-min angular selection picks 32. The minimum pairwise angle is 35.9°
+in 14D; no random 32-subset of the same 448 beats 16°. In the scorer’s
+space the minimum is 27.5°. Without the concreteness filter, max-min
+selection picks AND, OR, IN and I.</p>
+<ul>
+<li><strong>The 32</strong>
+(<code>colab/lawp_data/target_pool.json</code>, sha256
+<code>52cb10ce0569bc91…</code>): DOORFRAME, ABRASION, EARTH, NECTAR,
+TAPESTRY, PISTON, RAVINE, THORN, SCAFFOLDING, SHADOW, SERPENT, GONDOLA,
+BUOY, FLOOD, DRINK, STALLION, CAULDRON, PETAL, FIRE, CRADLE, MOUNTAIN,
+RUBBER, WATER, POLLEN, REEF, CANOE, THREAD, SCALPEL, MOTH, DRAWBRIDGE,
+VINEYARD, SPICE.</li>
+</ul></li>
+<li><p><strong>Block.</strong> 200 trials: 160 active (80 per arm) and
+40 sham (20 per arm). The dry run has 6: 2 active and 1 sham per arm.
+Each trial’s cell is drawn by <code>secrets.randbelow</code>,
+sequentially without replacement. Counts come out exact and nothing is
+stored ahead of time.</p></li>
+<li><p><strong>Targets and decoys.</strong> <code>secrets</code> draws
+the target and three decoys. Sham trials get a phantom target, never
+shown or sent, which scores them as a negative control.</p></li>
+<li><p><strong>Receiver.</strong> Qwen2.5-1.5B-Instruct, fp16, in its
+own OS process. Prompt, through the chat template: &gt; Output 5 raw,
+concrete sensory or geometric impressions (texture, temperature, shape,
+motion, light). &gt; No full sentences, no guessing objects.</p>
+<p>Sampling: temperature 0.85 (Mode A) or 0.9 (Mode B), then top-p 0.95,
+at most 64 tokens. No top-k, no repetition penalty.</p></li>
+<li><p><strong>Mode A.</strong> HOLD 15 s shows the target’s name and
+dictionary description; sham trials show <code>REST / EMPTY</code>.
+TRANSMIT lasts at least 8 s, while the receiver writes and the person
+keeps holding the target. REST 10 s. Nothing of the receiver’s appears
+until the block ends. 200 trials run about 2 hours; breaks are
+fine.</p></li>
+<li><p><strong>Mode B.</strong> A sender process with its own model
+instance writes 100–150 tokens about the target. On sham trials it gets
+a content-free prompt instead (“Count upward from one in words…”). A
+barrier releases the sender and the receiver together, and the overlap
+is checked per trial. Mode B is the machine-to-machine comparison: if an
+organic sender matters, H1 predicts a difference between the
+modes.</p></li>
+</ul>
+<h2 id="channel-closure">4. Channel closure</h2>
+<ol type="1">
+<li><strong>V1 prompt.</strong> The receiver’s prompt token ids hash to
+the registered value on every trial.</li>
+<li><strong>V2 pipe.</strong> During the block, every line written to
+the receiver is <code>GO</code> (OS arm) or <code>GO HW</code> (physical
+arm), and it matches its trial’s arm. The arm is drawn independently of
+the target.</li>
+<li><strong>Pre-generation state.</strong> The layer-14 state at the
+last prompt token is hashed on every trial. One value is expected; it
+works as a sensor.</li>
+<li><strong>V3 replay.</strong> After the block, a fresh receiver
+process with no sender running regenerates every trial from its logged
+uniforms. 100% must match token for token.</li>
+<li><strong>V4 sham.</strong> The sham negative control is not
+significant.</li>
+<li><strong>V5 overlap (Mode B).</strong> Every receiver window overlaps
+its sender’s.</li>
+<li><strong>V6 entropy.</strong> The physical source passed its health
+check, and every trial drew from its own arm’s source.</li>
+</ol>
+<h2 id="scoring-statistics-sensitivity">5. Scoring, statistics,
+sensitivity</h2>
+<ul>
+<li><strong>Scorer.</strong> The E1 instilled all-MiniLM-L6-v2
+(<code>results_e0e1/model_V2_conservative</code>). Targets are embedded
+as <code>NAME: description</code>. The local gate checks it matches
+sentence-transformers exactly. The weights reach Colab from Drive in 14
+hash-checked chunks.</li>
+<li><strong>Primary (physical arm).</strong> Mean angle between each
+active trial’s output and its target, tested with 10,000 permutations of
+target labels. p = (1 + #{perm ≤ obs}) / 10,001. H0 is rejected at
+<strong>p &lt; .01</strong>.</li>
+<li><strong>Secondary</strong> (Holm across five; reported, not
+decisive):
+<ul>
+<li><strong>OS</strong>: the same test on the OS arm.</li>
+<li><strong>ARM_DIFF</strong>: physical vs OS. The statistic is excess
+alignment (angle to target minus mean angle to the pool); arm labels are
+permuted, one-sided.</li>
+<li><strong>H</strong>: top-1 binomial against 0.25.</li>
+<li><strong>S14</strong>: the primary test in the dictionary’s 14D, via
+a ridge fitted on all concepts.</li>
+<li><strong>L14</strong>: the layer-14 state decoded to 14D. This is a
+second reading of the same tokens, not independent evidence.</li>
+</ul></li>
+<li><strong>Controls.</strong>
+<ul>
+<li>Sham negative control.</li>
+<li>Attractor counts (static semantic bias).</li>
+<li>Positive control before the block: 8 generations with the target’s
+name sent, about 5 bits; passes at ≥ 6/8 top-1.</li>
+<li>In Mode B, the sender’s own text.</li>
+</ul></li>
+<li><strong>Sensitivity.</strong> With 80 physical-arm active trials,
+significance needs 30 top-1 hits (37.5%). The power is 0.36 at a true
+top-1 rate of 35%, 0.71 at 40% and 0.93 at 45%. Every report restates
+this. In the local gates, both permutation tests detect injected effects
+at p ≤ .0002 and hold their false-positive rate under simulated nulls
+(0.030 and 0.040 at α = .05).</li>
+</ul>
+<h2 id="pre-registration-and-logs">6. Pre-registration and logs</h2>
+<p>Cell 3 writes <code>preregistration.json</code> to
+<code>MyDrive/semcore/lawp/runs/&lt;run&gt;/</code> before trial 1 and
+prints its SHA-256. It records:</p>
+<ul>
+<li>the hypotheses and the counts per cell</li>
+<li>the sensitivity</li>
+<li>the prompt and its hashes, and the sampler</li>
+<li>both entropy arms with their start-up health and the CPU model</li>
+<li>the pool, scorer, projection and probe hashes</li>
+<li>the positive control</li>
+<li>the full analysis plan and decision rule</li>
+<li>the code hashes (<code>lawp_logic</code>, <code>lawp_entropy</code>,
+<code>lawp_worker</code>, <code>lawp_runtime</code>)</li>
+</ul>
+<p>The trial log is fsync’d to Drive line by line. Each trial
+carries:</p>
+<ul>
+<li>its arm, its uniforms (one per token) and their source</li>
+<li>the token and prompt hashes, and the pipe audit</li>
+<li>the receiver vectors</li>
+<li>in Mode B, the sender fields and the overlap</li>
+</ul>
+<p>A crashed block resumes from its log. The entropy gate runs again on
+the new runtime.</p>
+<h2 id="departures-from-the-gemini-handoff">7. Departures from the
+Gemini handoff</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Handoff</th>
+<th>Here</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Framed as a test of Law P</td>
+<td>Framed as a test of H1 (shared field) against H0, which Law P and
+standard physics both predict</td>
+<td>The question is H1; a null bounds this setup, not the
+hypothesis</td>
+</tr>
+<tr class="even">
+<td>One seed per trial from <code>os.urandom(4)</code></td>
+<td>One uniform per token, drawn live; two arms (RDSEED vs
+os.urandom)</td>
+<td>The uniforms are the only door; the arms test whether physical
+openness at it matters</td>
+</tr>
+<tr class="odd">
+<td><code>do_sample</code> with temperature and top-p</td>
+<td>Explicit nucleus sampler on logged uniforms; no top-k, no repetition
+penalty, no torch RNG</td>
+<td>Exact replay; Qwen’s defaults would silently add top-k 20 and a 1.05
+penalty</td>
+</tr>
+<tr class="even">
+<td>80 + 20 trials</td>
+<td>160 + 40 (80 active per arm)</td>
+<td>Keeps each arm’s sensitivity</td>
+</tr>
+<tr class="odd">
+<td>M maximally separated concepts from the whole dictionary</td>
+<td>Concreteness filter first, then max-min, M = 32</td>
+<td>Max-min over all 3,108 picks function words</td>
+</tr>
+<tr class="even">
+<td>Fresh generation state</td>
+<td>Own OS process; only the arm’s <code>GO</code> line crosses the
+pipe; pipe audit</td>
+<td>“Zero bits” checkable byte by byte</td>
+</tr>
+<tr class="odd">
+<td>—</td>
+<td>Replay audit; positive control; entropy health gate</td>
+<td>Pin the door; show the instrument can see; no silent fallback</td>
+</tr>
+<tr class="even">
+<td>Sham scored against 4 random concepts</td>
+<td>Phantom target + 3 decoys</td>
+<td>Same draw as active trials, same test</td>
+</tr>
+<tr class="odd">
+<td>Decode the pre-generation hidden state</td>
+<td>Hash it; decode the mean over generated tokens</td>
+<td>An identical prompt through a deterministic pass has no
+variance</td>
+</tr>
+<tr class="even">
+<td>Mode B via concurrent API calls</td>
+<td>Local dual-process only</td>
+<td>Hosted inference batches concurrent requests, which leaks between
+them</td>
+</tr>
+<tr class="odd">
+<td>Neon’s rev-2 update: frame as hinterland permeability</td>
+<td>Adopted for H1’s wording and the pre-registration’s framework
+fields; the suite id stays <code>law-p-zero-bit</code></td>
+<td>Rev 2’s vocabulary names H1 exactly (§3.3, §4.2); Law P remains the
+rev-1 statement of H0</td>
+</tr>
+<tr class="even">
+<td>Neon’s rev-2 update: a hit pressures P1’s locality</td>
+<td>Not adopted</td>
+<td>P1’s locality concerns spacelike separation, which this setup does
+not have</td>
+</tr>
+<tr class="odd">
+<td>Neon’s rev-2 update: layer 14 shows sub-verbal shifts</td>
+<td>Not adopted</td>
+<td>The pre-generation state is constant and the generated-token state
+is computed from the tokens; the only door below the words is the
+per-token draws</td>
+</tr>
+</tbody>
+</table>
+<h2 id="files">8. Files</h2>
+<ul>
+<li><strong>Code</strong>
+<ul>
+<li><code>colab/lawp_logic.py</code> — pure logic, including the
+sampler.</li>
+<li><code>colab/lawp_entropy.py</code> — the two sources and their
+health check.</li>
+<li><code>colab/lawp_worker.py</code> — the isolated model process.</li>
+<li><code>colab/lawp_runtime.py</code> — the parent: workers, scorer,
+instruments, Mode A widgets, Mode B, replay, report.</li>
+</ul></li>
+<li><strong>Builders</strong>
+<ul>
+<li><code>colab/lawp_build_data.py</code> — the dictionary export and
+the frozen pool.</li>
+<li><code>colab/build_lawp_notebook.py</code> — builds the notebook,
+with the five modules and data shipped byte for byte.</li>
+</ul></li>
+<li><strong>Tests</strong>
+<ul>
+<li><code>colab/test_lawp_logic.py</code> — logic and entropy gates,
+42.</li>
+<li><code>colab/test_lawp_e2e.py</code> — CPU end-to-end with
+SmolLM2-135M in Qwen’s place: both modes, both arms, crash and resume,
+replay.</li>
+</ul></li>
+<li><strong>Drive</strong>
+<ul>
+<li><code>MyDrive/semcore/lawp/</code> — the scorer chunks; runs land
+under <code>runs/</code>.</li>
+</ul></li>
+</ul>
+</body>
+</html>

@@ -43,3 +43,9 @@ windows/results/**/shots/
 windows/results/w3_*/*.npz
 windows/results/w3_*/ckpt*
 windows/results/w3_*/samples_*.npy
+
+# Law P suite: third-party concreteness norms (URL + sha256 in colab/lawp_logic.py) and local test scratch
+colab/lawp_data/brysbaert2014_concreteness.tsv
+colab/lawp_data/lawp_e2e_*/
+colab/lawp_data/e2e_run.log
+colab/e2e_logs/

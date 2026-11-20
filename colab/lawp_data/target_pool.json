@@ -1,0 +1,697 @@
+{
+ "suite": "law-p-zero-bit",
+ "version": "1.0.0",
+ "M": 32,
+ "selection": "greedy max-min angular distance (farthest-point sampling) in the 14D content space (x y z e f g h fx fy fz fe ff fg fh; both w slots excluded), seeded with the most separated pair, over concepts whose name is a plain English word with Brysbaert et al. (2014) concreteness >= 4.5 and percent-known >= 0.95",
+ "concreteness_source": {
+  "url": "https://raw.githubusercontent.com/ArtsEngine/concreteness/master/Concreteness_ratings_Brysbaert_et_al_BRM.txt",
+  "sha256": "0b4082dbd38585b0ee1fd258145b7a50592f8d0d98e5fc6b6844ceef3cd8ecc8"
+ },
+ "n_dictionary": 3108,
+ "n_eligible": 448,
+ "stats_14d": {
+  "min_deg": 35.867,
+  "mean_deg": 63.471,
+  "max_deg": 109.31
+ },
+ "stats_7d_essence": {
+  "min_deg": 21.6,
+  "mean_deg": 61.874,
+  "max_deg": 110.997
+ },
+ "pool_sha256": "52cb10ce0569bc91b6721c0e6a65e928ce5d1ef47496c35d6ed737cc65eaa480",
+ "pool": [
+  {
+   "name": "DOORFRAME",
+   "desc": "Structural frame around door",
+   "vec14": [
+    0.35,
+    -0.58,
+    0.48,
+    0.95,
+    0.08,
+    0.2,
+    0.12,
+    0.3,
+    -0.52,
+    0.42,
+    0.9,
+    0.05,
+    0.15,
+    0.1
+   ],
+   "conc": 4.79
+  },
+  {
+   "name": "ABRASION",
+   "desc": "The process of scraping or wearing away by friction",
+   "vec14": [
+    -0.3036,
+    0.4907,
+    -0.2616,
+    0.05,
+    0.437,
+    0.261,
+    0.05,
+    -0.2429,
+    0.4688,
+    -0.0103,
+    0.04,
+    0.35,
+    0.209,
+    0.04
+   ],
+   "conc": 4.57
+  },
+  {
+   "name": "EARTH",
+   "desc": "Yin, stable, grounded",
+   "vec14": [
+    -0.7,
+    0.5,
+    0.35,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    -0.3,
+    -0.5,
+    -0.3,
+    -0.5,
+    -0.4,
+    0.3,
+    0.4
+   ],
+   "conc": 4.8
+  },
+  {
+   "name": "NECTAR",
+   "desc": "A sweet liquid secreted by flowers to attract pollinators",
+   "vec14": [
+    0.404,
+    0.2729,
+    0.0198,
+    0.112,
+    0.1,
+    0.539,
+    0.742,
+    0.3715,
+    0.2359,
+    0.0164,
+    0.09,
+    0.08,
+    0.432,
+    0.593
+   ],
+   "conc": 4.63
+  },
+  {
+   "name": "TAPESTRY",
+   "desc": "A heavy textile with woven pictorial designs",
+   "vec14": [
+    -0.6,
+    -0.55,
+    0.4,
+    0.088,
+    0.202,
+    0.634,
+    0.05,
+    -0.5,
+    -0.45,
+    0.35,
+    0.071,
+    0.162,
+    0.507,
+    0.04
+   ],
+   "conc": 4.52
+  },
+  {
+   "name": "PISTON",
+   "desc": "A component that moves up and down in a cylinder",
+   "vec14": [
+    0.2965,
+    0.0533,
+    0.5427,
+    0.371,
+    0.903,
+    0.123,
+    0.144,
+    0.0961,
+    0.0415,
+    -0.2657,
+    0.297,
+    0.723,
+    0.099,
+    0.115
+   ],
+   "conc": 4.81
+  },
+  {
+   "name": "RAVINE",
+   "desc": "Narrow steep-sided valley",
+   "vec14": [
+    -0.55,
+    -0.22,
+    -0.4,
+    0.92,
+    0.18,
+    0.22,
+    0.18,
+    -0.5,
+    -0.18,
+    -0.35,
+    0.88,
+    0.15,
+    0.2,
+    0.15
+   ],
+   "conc": 4.61
+  },
+  {
+   "name": "THORN",
+   "desc": "A sharp pointed growth on a plant stem",
+   "vec14": [
+    -0.3701,
+    0.3354,
+    0.4166,
+    0.463,
+    0.05,
+    0.163,
+    0.456,
+    -0.2961,
+    0.1148,
+    0.348,
+    0.37,
+    0.04,
+    0.131,
+    0.365
+   ],
+   "conc": 5.0
+  },
+  {
+   "name": "SCAFFOLDING",
+   "desc": "Temporary framework for supporting construction workers",
+   "vec14": [
+    0.3694,
+    0.7211,
+    0.3428,
+    0.656,
+    0.213,
+    0.052,
+    0.05,
+    0.289,
+    0.3394,
+    0.2277,
+    0.524,
+    0.17,
+    0.042,
+    0.04
+   ],
+   "conc": 4.83
+  },
+  {
+   "name": "SHADOW",
+   "desc": "The repressed and denied aspect of self; what is hidden from conscious awareness but active in the unconscious. Jungian: integration of the shadow is necessary for individuation",
+   "vec14": [
+    -0.5,
+    -0.35,
+    -0.3,
+    0.2,
+    0.4,
+    0.5,
+    0.85,
+    -0.35,
+    -0.4,
+    -0.25,
+    0.15,
+    0.35,
+    0.55,
+    0.75
+   ],
+   "conc": 4.54
+  },
+  {
+   "name": "SERPENT",
+   "desc": "A large snake, often symbolizing cunning or wisdom",
+   "vec14": [
+    0.1467,
+    -0.099,
+    0.1057,
+    0.305,
+    0.235,
+    0.556,
+    0.05,
+    0.0978,
+    -0.0254,
+    0.0756,
+    0.244,
+    0.188,
+    0.444,
+    0.04
+   ],
+   "conc": 4.97
+  },
+  {
+   "name": "GONDOLA",
+   "desc": "A narrow flat-bottomed boat used in Venetian canals",
+   "vec14": [
+    -0.564,
+    -0.338,
+    0.209,
+    0.198,
+    0.919,
+    0.05,
+    0.05,
+    -0.451,
+    -0.271,
+    0.167,
+    0.158,
+    0.735,
+    0.04,
+    0.04
+   ],
+   "conc": 4.92
+  },
+  {
+   "name": "BUOY",
+   "desc": "A floating marker anchored to indicate position",
+   "vec14": [
+    0.2967,
+    -0.5972,
+    0.3866,
+    0.05,
+    0.299,
+    0.445,
+    0.42,
+    0.2374,
+    -0.4777,
+    0.2209,
+    0.04,
+    0.239,
+    0.356,
+    0.336
+   ],
+   "conc": 4.57
+  },
+  {
+   "name": "FLOOD",
+   "desc": "Overwhelming water, KAN force",
+   "vec14": [
+    -0.58,
+    0.58,
+    0.42,
+    0.45,
+    0.55,
+    0.65,
+    0.38,
+    0.52,
+    0.68,
+    0.52,
+    0.43,
+    0.55,
+    0.62,
+    0.36
+   ],
+   "conc": 4.62
+  },
+  {
+   "name": "DRINK",
+   "desc": "To take liquid into the body through the mouth; to swallow water or other fluid",
+   "vec14": [
+    0.15,
+    0.131,
+    -0.209,
+    0.699,
+    0.412,
+    0.294,
+    0.37,
+    0.12,
+    0.094,
+    -0.168,
+    0.649,
+    0.359,
+    0.226,
+    0.336
+   ],
+   "conc": 4.76
+  },
+  {
+   "name": "STALLION",
+   "desc": "An adult male horse of breeding quality",
+   "vec14": [
+    0.2964,
+    0.1039,
+    0.756,
+    0.416,
+    0.371,
+    0.275,
+    0.345,
+    0.2551,
+    0.0832,
+    0.6839,
+    0.333,
+    0.297,
+    0.22,
+    0.276
+   ],
+   "conc": 4.72
+  },
+  {
+   "name": "CAULDRON",
+   "desc": "The vessel of transformation; what you cook matters more than the fire",
+   "vec14": [
+    0.4014,
+    0.1715,
+    0.1723,
+    0.5043,
+    0.6116,
+    0.224,
+    0.2443,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "conc": 4.61
+  },
+  {
+   "name": "PETAL",
+   "desc": "A segment of the corolla of a flower",
+   "vec14": [
+    0.6394,
+    0.5107,
+    0.3269,
+    0.076,
+    0.531,
+    0.091,
+    0.453,
+    0.5902,
+    0.4578,
+    0.2675,
+    0.061,
+    0.425,
+    0.073,
+    0.363
+   ],
+   "conc": 4.57
+  },
+  {
+   "name": "FIRE",
+   "desc": "Yang, transforming, ascending",
+   "vec14": [
+    0.7,
+    -0.5,
+    0.25,
+    0.5,
+    0.7,
+    0.3,
+    0.0,
+    0.6,
+    0.5,
+    0.4,
+    0.4,
+    0.7,
+    0.5,
+    0.3
+   ],
+   "conc": 4.68
+  },
+  {
+   "name": "CRADLE",
+   "desc": "A small bed for an infant that rocks",
+   "vec14": [
+    -0.6636,
+    0.1304,
+    0.1171,
+    0.201,
+    0.276,
+    0.389,
+    0.254,
+    -0.5074,
+    -0.0145,
+    -0.0702,
+    0.161,
+    0.221,
+    0.311,
+    0.203
+   ],
+   "conc": 4.93
+  },
+  {
+   "name": "MOUNTAIN",
+   "desc": "Immovable mass, archetypal stillness reaching skyward",
+   "vec14": [
+    -0.4,
+    -0.7,
+    0.5,
+    0.6,
+    0.2,
+    0.3,
+    0.8,
+    -0.35,
+    -0.6,
+    0.45,
+    0.5,
+    0.2,
+    0.3,
+    0.7
+   ],
+   "conc": 4.96
+  },
+  {
+   "name": "RUBBER",
+   "desc": "An elastic material derived from latex or synthetic sources",
+   "vec14": [
+    -0.1259,
+    0.0038,
+    0.5513,
+    0.075,
+    0.208,
+    0.154,
+    0.495,
+    -0.0252,
+    -0.0088,
+    0.1227,
+    0.06,
+    0.166,
+    0.123,
+    0.396
+   ],
+   "conc": 4.86
+  },
+  {
+   "name": "WATER",
+   "desc": "Yin, flowing, descending",
+   "vec14": [
+    -0.7,
+    -0.5,
+    0.35,
+    0.6,
+    0.5,
+    0.0,
+    0.3,
+    -0.5,
+    -0.4,
+    -0.3,
+    0.6,
+    0.4,
+    -0.3,
+    0.5
+   ],
+   "conc": 5.0
+  },
+  {
+   "name": "POLLEN",
+   "desc": "Fine powder from flowers enabling plant fertilization",
+   "vec14": [
+    -0.2017,
+    0.2066,
+    -0.043,
+    0.227,
+    0.856,
+    0.06,
+    0.488,
+    -0.1332,
+    0.1576,
+    -0.0293,
+    0.182,
+    0.685,
+    0.048,
+    0.39
+   ],
+   "conc": 4.86
+  },
+  {
+   "name": "REEF",
+   "desc": "An underwater ridge of rock or coral near the surface",
+   "vec14": [
+    -0.211,
+    0.0749,
+    0.4652,
+    0.845,
+    0.388,
+    0.426,
+    0.05,
+    -0.1688,
+    0.036,
+    0.4133,
+    0.676,
+    0.311,
+    0.341,
+    0.04
+   ],
+   "conc": 4.7
+  },
+  {
+   "name": "CANOE",
+   "desc": "A narrow lightweight boat propelled by paddles",
+   "vec14": [
+    -0.2002,
+    0.6331,
+    0.0041,
+    0.234,
+    0.33,
+    0.099,
+    0.506,
+    -0.1602,
+    0.4606,
+    -0.0241,
+    0.188,
+    0.264,
+    0.079,
+    0.405
+   ],
+   "conc": 4.86
+  },
+  {
+   "name": "THREAD",
+   "desc": "A long thin strand of cotton or other fiber",
+   "vec14": [
+    -0.3531,
+    0.3091,
+    -0.3298,
+    0.462,
+    0.47,
+    0.309,
+    0.076,
+    -0.2825,
+    0.0471,
+    0.0252,
+    0.369,
+    0.376,
+    0.247,
+    0.061
+   ],
+   "conc": 4.83
+  },
+  {
+   "name": "SCALPEL",
+   "desc": "A small sharp-bladed knife used for surgery",
+   "vec14": [
+    0.1344,
+    0.5889,
+    0.6114,
+    0.247,
+    0.566,
+    0.629,
+    0.05,
+    0.1792,
+    0.227,
+    0.0,
+    0.198,
+    0.453,
+    0.503,
+    0.04
+   ],
+   "conc": 4.86
+  },
+  {
+   "name": "MOTH",
+   "desc": "insect that slowly consumes fabric in dark neglected storage",
+   "vec14": [
+    -0.181,
+    0.464,
+    0.286,
+    0.61,
+    0.454,
+    0.37,
+    0.331,
+    -0.086,
+    0.031,
+    0.013,
+    0.166,
+    0.085,
+    0.309,
+    0.269
+   ],
+   "conc": 4.69
+  },
+  {
+   "name": "DRAWBRIDGE",
+   "desc": "A bridge that can be raised to prevent access",
+   "vec14": [
+    -0.4644,
+    0.4701,
+    0.7919,
+    0.05,
+    0.428,
+    0.606,
+    0.402,
+    -0.382,
+    0.4294,
+    0.6317,
+    0.04,
+    0.342,
+    0.485,
+    0.322
+   ],
+   "conc": 4.89
+  },
+  {
+   "name": "VINEYARD",
+   "desc": "A plantation of grapevines for winemaking",
+   "vec14": [
+    -0.5009,
+    -0.0714,
+    0.0433,
+    0.1,
+    0.519,
+    0.322,
+    0.135,
+    -0.1336,
+    0.2856,
+    0.0025,
+    0.08,
+    0.415,
+    0.257,
+    0.108
+   ],
+   "conc": 4.8
+  },
+  {
+   "name": "SPICE",
+   "desc": "An aromatic plant substance used to flavor food",
+   "vec14": [
+    0.465,
+    -0.249,
+    0.206,
+    0.413,
+    0.217,
+    0.337,
+    0.755,
+    0.372,
+    -0.199,
+    0.165,
+    0.33,
+    0.173,
+    0.269,
+    0.604
+   ],
+   "conc": 4.54
+  }
+ ]
+}
