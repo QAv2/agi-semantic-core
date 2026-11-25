@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang xml:lang>
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Law P base block</title>
+  <style>
+html {
+color: #1a1a1a;
+background-color: #fdfdfd;
+}
+body {
+margin: 0 auto;
+max-width: 36em;
+padding-left: 50px;
+padding-right: 50px;
+padding-top: 50px;
+padding-bottom: 50px;
+hyphens: auto;
+overflow-wrap: break-word;
+text-rendering: optimizeLegibility;
+font-kerning: normal;
+}
+@media (max-width: 600px) {
+body {
+font-size: 0.9em;
+padding: 12px;
+}
+h1 {
+font-size: 1.8em;
+}
+}
+@media print {
+html {
+background-color: white;
+}
+body {
+background-color: transparent;
+color: black;
+font-size: 12pt;
+}
+p, h2, h3 {
+orphans: 3;
+widows: 3;
+}
+h2, h3, h4 {
+page-break-after: avoid;
+}
+}
+p {
+margin: 1em 0;
+}
+a {
+color: #1a1a1a;
+}
+a:visited {
+color: #1a1a1a;
+}
+img {
+max-width: 100%;
+}
+svg {
+height: auto;
+max-width: 100%;
+}
+h1, h2, h3, h4, h5, h6 {
+margin-top: 1.4em;
+}
+h5, h6 {
+font-size: 1em;
+font-style: italic;
+}
+h6 {
+font-weight: normal;
+}
+ol, ul {
+padding-left: 1.7em;
+margin-top: 1em;
+}
+li > ol, li > ul {
+margin-top: 0;
+}
+blockquote {
+margin: 1em 0 1em 1.7em;
+padding-left: 1em;
+border-left: 2px solid #e6e6e6;
+color: #606060;
+}
+code {
+font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+font-size: 85%;
+margin: 0;
+hyphens: manual;
+}
+pre {
+margin: 1em 0;
+overflow: auto;
+}
+pre code {
+padding: 0;
+overflow: visible;
+overflow-wrap: normal;
+}
+.sourceCode {
+background-color: transparent;
+overflow: visible;
+}
+hr {
+background-color: #1a1a1a;
+border: none;
+height: 1px;
+margin: 1em 0;
+}
+table {
+margin: 1em 0;
+border-collapse: collapse;
+width: 100%;
+overflow-x: auto;
+display: block;
+font-variant-numeric: lining-nums tabular-nums;
+}
+table caption {
+margin-bottom: 0.75em;
+}
+tbody {
+margin-top: 0.5em;
+border-top: 1px solid #1a1a1a;
+border-bottom: 1px solid #1a1a1a;
+}
+th {
+border-top: 1px solid #1a1a1a;
+padding: 0.25em 0.5em 0.25em 0.5em;
+}
+td {
+padding: 0.125em 0.5em 0.25em 0.5em;
+}
+header {
+margin-bottom: 4em;
+text-align: center;
+}
+#TOC li {
+list-style: none;
+}
+#TOC ul {
+padding-left: 1.3em;
+}
+#TOC > ul {
+padding-left: 0;
+}
+#TOC a:not(:hover) {
+text-decoration: none;
+}
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+  <style type="text/css">
+:root { color-scheme: light; --ink:#23241f; --paper:#faf8f2; --rule:#d8d2bd; --accent:#8a7f5c;
+--head:#4a4433; --sub:#5d5540; --card:#f3efe2; --ok:#3f6b3a; --no:#8c3a2b; --warn:#8a6a1f; }
+body { max-width: 48em; margin: 3em auto; padding: 0 1.5em; font-family: Georgia, 'Times New Roman', serif;
+font-size: 1.05em; line-height: 1.65; color: var(--ink); background: var(--paper); }
+header#title-block-header { margin-bottom: 2em; }
+h1.title { font-size: 1.9em; border-bottom: 3px double var(--accent); padding-bottom: .35em; margin-bottom: .2em; letter-spacing: .01em; }
+p.subtitle { font-style: italic; color: var(--sub); margin-top: .3em; font-size: 1.08em; }
+p.date { color: #6f6852; font-size: .92em; margin-top: .2em; }
+h2 { font-size: 1.3em; margin-top: 2.4em; color: var(--head); border-bottom: 1px solid var(--rule); padding-bottom: .2em; }
+h3 { font-size: 1.12em; margin-top: 2em; color: var(--sub); }
+strong { color: #1a1b16; }
+em { color: #3d3a2e; }
+a { color: #5b4d1f; }
+blockquote { border-left: 3px solid #b5ab88; margin-left: 0; padding-left: 1.2em; color: #55503e; }
+code { background: #efece0; padding: .08em .3em; border-radius: 3px; font-size: .9em; }
+pre { background: #efece0; padding: .8em 1em; border-radius: 4px; overflow-x: auto; font-size: .85em; line-height: 1.45; }
+pre code { background: none; padding: 0; }
+hr { border: none; border-top: 1px solid var(--rule); margin: 2.5em 0; }
+ul, ol { padding-left: 1.4em; } li { margin: .4em 0; } p { margin: .9em 0; }
+nav#TOC { background: var(--card); border: 1px solid var(--rule); border-radius: 4px; padding: .6em 1.2em; font-size: .93em; }
+nav#TOC ul { list-style: none; padding-left: .8em; } nav#TOC > ul { padding-left: 0; } nav#TOC li { margin: .15em 0; }
+.table-wrap, table { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1.1em 0; font-size: .9em; display: block; }
+thead th { background: #ebe5d2; color: var(--head); text-align: left; }
+th, td { border: 1px solid var(--rule); padding: .4em .6em; vertical-align: top; }
+tbody tr:nth-child(even) { background: #f5f2e8; }
+.answer { background: #f1ecdc; border: 1px solid #cfc5a3; border-left: 5px solid var(--accent); border-radius: 4px; padding: .3em 1.3em; margin: 1.5em 0; }
+.answer h2 { margin-top: .8em; border: none; }
+.card { background: var(--card); border: 1px solid var(--rule); border-radius: 5px; padding: .2em 1.3em .6em; margin: 1.6em 0; }
+.card h3 { margin-top: 1em; }
+.probe { border: 1px dashed #b5ab88; border-radius: 4px; padding: .1em 1.2em; margin: 1.4em 0; background: #fbfaf5; }
+.rec { background: #eef2e6; border: 1px solid #b9c7a4; border-left: 5px solid var(--ok); border-radius: 4px; padding: .2em 1.3em; margin: 1.4em 0; }
+span.tag { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: .72em; letter-spacing: .04em; text-transform: uppercase;
+border-radius: 3px; padding: .08em .4em; vertical-align: .12em; white-space: nowrap; border: 1px solid; }
+span.v { color: var(--ok); border-color: #9db594; background: #eef4ea; }
+span.m { color: var(--warn); border-color: #d6c28e; background: #faf4e2; }
+span.u { color: var(--no); border-color: #d2a497; background: #f8ece8; }
+figure { margin: 1.6em 0; } figcaption { font-size: .9em; color: var(--sub); font-style: italic; margin-top: .4em; }
+svg text { font-family: Georgia, 'Times New Roman', serif; }
+.small { font-size: .9em; color: #55503e; }
+@media (max-width: 560px) { body { padding: 0 1em; font-size: 1em; } }
+table{border-collapse:collapse;font-size:.92em;margin:1em 0}td,th{border:1px solid var(--rule);padding:.35em .6em;vertical-align:top}th{background:var(--card)}code{font-size:.9em}
+</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Law P base block</h1>
+</header>
+<h1 id="law-p-the-base-block-pretrained-base-model-neutral-start-no-chat-template">Law
+P — the Base Block: Pretrained Base Model, Neutral Start, No Chat
+Template</h1>
+<p><strong>Suite</strong> <code>law-p-zero-bit</code> v2.2.0-base ·
+built 2026-11-25 · notebook <code>colab/LAW_P_BASE_UI.ipynb</code> ·
+companion to <code>docs/LAWP_PROTOCOL.md</code> and
+<code>docs/LAWP_OPEN_PROTOCOL.md</code>, which still hold for everything
+this page does not change · status: <strong>pre-registered, staged for
+Mode B and Mode A</strong>.</p>
+<h2 id="why-this-block">1. Why this block</h2>
+<p>Two registered Mode B blocks on
+<code>Qwen/Qwen2.5-1.5B-Instruct</code> returned
+<strong>NOT_DETECTED</strong>:</p>
+<ol type="1">
+<li><strong>Dictionary block (<code>B_20261120_1149</code>):</strong>
+physical arm p = 0.656, top-1 18/80, V1–V6 pass, positive control
+6/8.</li>
+<li><strong>Open dictionary-free block
+(<code>openB_20261120_1337</code>):</strong> physical arm p = 0.986 (z =
+−2.17), top-1 21/80, V1–V6 pass, positive control 6/8.</li>
+</ol>
+<p>In the open block, 119 of 200 replies (60%) collapsed into the
+instruction-tuned model’s assistant reflex (<em>“As an AI language
+model…”</em>, <em>“Sure, I’m ready to write…”</em>). Given an open
+prompt, an instruct model mostly falls back to its persona rather than
+letting its weights wander freely.</p>
+<p>This third configuration tests the truer form of Joe’s <em>“its own
+weights, wherever it goes”</em>: swapping from
+<code>Qwen2.5-1.5B-Instruct</code> to the <strong>pretrained base
+model</strong> (<code>Qwen/Qwen2.5-1.5B</code>), with no chat template,
+continuing from a minimal neutral English start (<code>&quot;It was&quot;</code>).
+After Mode B closes on the base model, Joe runs <strong>Mode A</strong>
+(human as sender) to close the Law P experimental run cleanly.</p>
+<h2 id="what-changes">2. What changes</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>open block (<code>openB_20261120_1337</code>)</th>
+<th>base block (<code>base*</code>)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Model</td>
+<td><code>Qwen/Qwen2.5-1.5B-Instruct</code></td>
+<td><strong><code>Qwen/Qwen2.5-1.5B</code></strong> (pretrained base,
+same 28-layer architecture)</td>
+</tr>
+<tr class="even">
+<td>Chat template</td>
+<td>Instruct chat template</td>
+<td><strong>None</strong> (raw text tokenization,
+<code>add_special_tokens=False</code>)</td>
+</tr>
+<tr class="odd">
+<td>Receiver prompt</td>
+<td><code>&quot;Write whatever comes to mind.&quot;</code></td>
+<td><strong><code>&quot;It was&quot;</code></strong> (2 BPE tokens, no trailing
+space)</td>
+</tr>
+<tr class="even">
+<td>Receiver length</td>
+<td>0–96 tokens</td>
+<td><strong>16–96 tokens</strong> (<code>min_new_tokens=16</code>,
+avoids empty early-EOS trials)</td>
+</tr>
+<tr class="odd">
+<td>Eligible targets</td>
+<td>1,454 Brysbaert everyday concrete nouns
+(<code>open_eligible.json</code>)</td>
+<td><strong>Unchanged</strong> (same frozen 1,454-word list, sha256
+<code>febcbedc9126…</code>)</td>
+</tr>
+<tr class="even">
+<td>Choosing the 32</td>
+<td>k-means in Instruct’s layer-14 space
+(<code>open_pool.json</code>)</td>
+<td><strong>k-means in Base’s own layer-14 space</strong>, frozen on
+Drive as <code>base_pool.json</code></td>
+</tr>
+<tr class="odd">
+<td>Sender (Mode B)</td>
+<td>Chat-templated instruct prompt</td>
+<td><strong><code>&quot;Subject: {name}\n\nA detailed description of {name}:\nIt was&quot;</code></strong>
+(sham: counting upward in words)</td>
+</tr>
+<tr class="even">
+<td>Sender (Mode A)</td>
+<td>The word alone on screen</td>
+<td><strong>Unchanged</strong> (the word alone on screen;
+<code>REST / EMPTY</code> on sham)</td>
+</tr>
+<tr class="odd">
+<td>Positive control</td>
+<td>Receiver prompt + <code>&quot; The subject is: {name}.&quot;</code></td>
+<td><strong><code>&quot;Subject: {name}\n\nIt was&quot;</code></strong> (raw
+completion, ~5 bits)</td>
+</tr>
+<tr class="even">
+<td>Scorer</td>
+<td>PMI from Instruct’s own weights</td>
+<td><strong>PMI from Base’s own weights</strong> (same
+<code>PMI_FRAME</code>, fresh process after the block)</td>
+</tr>
+</tbody>
+</table>
+<p>Unchanged: the sampler and one live uniform per token, the two
+entropy arms (RDSEED, <code>os.urandom</code>) randomized per trial, the
+block (160 active, 80 per arm, plus 40 sham), the pipe audit, the replay
+audit, V1–V6, the crash-safe log, resume, the positive-control bar (≥ 6
+of 8), α = .01, 10,000 permutations. All prior registered files
+(<code>lawp_*.py</code> and <code>lawpo_*.py</code>) remain
+byte-identical; this variant adds <code>lawpb_*.py</code> beside
+them.</p>
+<h2 id="statistics-and-multiplicity">3. Statistics and multiplicity</h2>
+<ul>
+<li><strong>Primary:</strong> physical arm’s active trials. Permutation
+test (10,000 shuffles) of mean PMI between each receiver continuation
+and its target word, scored by <code>Qwen/Qwen2.5-1.5B</code>’s own
+weights in a fresh process after the block. One-sided; H0 rejected at p
+&lt; .01.</li>
+<li><strong>Three-configuration family note:</strong> this is the third
+registered configuration of the suite (after
+<code>B_20261120_1149</code> and <code>openB_20261120_1337</code>). The
+block’s own bar stays p &lt; .01, and the report also states whether the
+primary clears the three-configuration Bonferroni bar p &lt;
+.003333.</li>
+<li><strong>Secondaries</strong> (Holm-adjusted, not decisive):
+<code>OS</code>, <code>ARM_DIFF</code>, <code>H_top1</code>,
+<code>C14</code> (base model’s own layer-14 space).</li>
+<li><strong>Decision rule:</strong> identical to
+<code>docs/LAWP_PROTOCOL.md</code> §1. A null means <em>not detected in
+this configuration, at the stated sensitivity</em>; it does not rule out
+a shared field, and rev. 2’s witness caveat on language-model receivers
+stands throughout.</li>
+</ul>
+<h2 id="run-order">4. Run order</h2>
+<ol type="1">
+<li><strong>Colab Mode B dry run</strong> (<code>MODE=&#39;B&#39;</code>,
+<code>DRY_RUN=True</code>). Builds and freezes
+<code>base_pool.json</code> in <code>Qwen2.5-1.5B</code>’s layer-14
+space; verify the 32 pool words, positive control (≥ 6/8), V1–V6, and
+replay 6/6.</li>
+<li><strong>Registered Mode B block</strong> (<code>MODE=&#39;B&#39;</code>,
+<code>DRY_RUN=False</code>, same runtime).</li>
+<li><strong>Registered Mode A block</strong> (<code>MODE=&#39;A&#39;</code>, Joe
+as sender, ~2 hours; <code>DRY_RUN=True</code> check first or straight
+to <code>DRY_RUN=False</code> on the same frozen
+<code>base_pool.json</code>).</li>
+</ol>
+<h2 id="files">5. Files</h2>
+<ul>
+<li><code>colab/lawpb_logic.py</code> — base variant pure logic (model
+ID, raw prompts, <code>build_base_pool</code>, three-configuration
+prereg and analysis)</li>
+<li><code>colab/lawpb_worker.py</code> — base isolated worker (imports
+<code>lawp_worker.Engine</code> and <code>lawpo_worker.Scorer</code>;
+raw tokenization with no chat template)</li>
+<li><code>colab/lawpb_runtime.py</code> — base Suite, Mode B runner,
+Mode A harness, report</li>
+<li><code>colab/build_lawpb_notebook.py</code> →
+<code>colab/LAW_P_BASE_UI.ipynb</code></li>
+<li><code>colab/test_lawpb_logic.py</code> (pure logic gates) ·
+<code>colab/test_lawpb_e2e.py</code> (CPU end-to-end)</li>
+</ul>
+</body>
+</html>
