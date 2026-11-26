@@ -1,0 +1,647 @@
+<div style='font-family:system-ui,sans-serif;max-width:1000px'><div style='border-left:6px solid #455a64;padding:10px 16px;background:#fafafa'><div style='font-size:13px;letter-spacing:.15em;color:#455a64'>NOT_DETECTED · BASE (no chat template, own weights)</div><div style='font-size:17px;margin-top:4px'>Not detected in this configuration (physical arm p = 0.1822); with n = 80, the block needed 30 top-1 hits (38%); it would have caught a true top-1 rate of 40% with probability 0.714 and 45% with 0.929. This does not rule out a shared field, only an effect this setup could see; and the receiver is a language model, which rev. 2 does not claim holds the witness its permeability needs. The positive control passed, so the instrument could see a real channel.</div></div><div style='color:#777;font-size:12px;margin:8px 0'>H1: a shared field carries held content with zero classical bits · H0 (Law P at m = 0; standard physics): no alignment · model Qwen/Qwen2.5-1.5B · raw start 'It was' · scored by the base model's own weights (PMI)<br>run baseB_20261125_2356 · model_to_model · prereg sha256 d966ced7ffca717a2f0f34bb9aa9e43ff3804366aa5c8ce04a921651a36cd0a2</div><table style='font-size:14px;border-collapse:collapse'><tr><td style='padding:3px 14px 3px 0;color:#555;vertical-align:top'><b>Physical arm (RDSEED): PMI permutation — PRIMARY</b></td><td style='padding:3px 0'>mean PMI -3.1552 vs null -3.3047 (sd 0.1645) nats, n = 80, <b>p = 0.1822</b></td></tr><tr><td style='padding:3px 14px 3px 0;color:#555;vertical-align:top'>Physical arm (RDSEED): top-1 hits</td><td style='padding:3px 0'>25/80 = 0.3125 (chance 0.25), p = 0.1239</td></tr><tr><td style='padding:3px 14px 3px 0;color:#555;vertical-align:top'>Physical arm (RDSEED): C14 (own layer-14 space)</td><td style='padding:3px 0'>mean angle 90.0457° vs 90.0185°, p = 0.5294</td></tr><tr><td style='padding:3px 14px 3px 0;color:#555;vertical-align:top'>OS-stream arm (urandom): PMI permutation</td><td style='padding:3px 0'>mean PMI -3.5564 vs null -3.3398 (sd 0.1675) nats, n = 80, <b>p = 0.9026</b></td></tr><tr><td style='padding:3px 14px 3px 0;color:#555;vertical-align:top'>OS-stream arm (urandom): top-1 hits</td><td style='padding:3px 0'>17/80 = 0.2125 (chance 0.25), p = 0.8159</td></tr><tr><td style='padding:3px 14px 3px 0;color:#555;vertical-align:top'>OS-stream arm (urandom): C14 (own layer-14 space)</td><td style='padding:3px 0'>mean angle 90.3363° vs 90.0151°, p = 0.8407</td></tr><tr><td style='padding:3px 14px 3px 0;color:#555;vertical-align:top'>Physical vs OS (excess PMI)</td><td style='padding:3px 0'>diff 0.3972 nats (n 80 vs 80), p = 0.09069</td></tr><tr><td style='padding:3px 14px 3px 0;color:#555;vertical-align:top'>Holm (secondaries)</td><td style='padding:3px 0'>ARM_DIFF 0.3628, H_top1 0.3716, C14 1, OS 1</td></tr><tr><td style='padding:3px 14px 3px 0;color:#555;vertical-align:top'>Three-configuration bar</td><td style='padding:3px 0'>p &lt; 0.003333 (not cleared); prior: B_20261120_1149 (NOT_DETECTED), openB_20261120_1337 (NOT_DETECTED)</td></tr><tr><td style='padding:3px 14px 3px 0;color:#555;vertical-align:top'>Sensitivity (physical arm)</td><td style='padding:3px 0'>needed 30/80 top-1 (38%); power at true 35 / 40 / 45%: 0.359 / 0.714 / 0.929</td></tr><tr><td style='padding:3px 14px 3px 0;color:#555;vertical-align:top'>Sham negative control</td><td style='padding:3px 0'>mean PMI -3.1228, n = 40, p = 0.4973</td></tr><tr><td style='padding:3px 14px 3px 0;color:#555;vertical-align:top'>Sender&#x27;s own text (scorer positive control)</td><td style='padding:3px 0'>143/160 top-1</td></tr><tr><td style='padding:3px 14px 3px 0;color:#555;vertical-align:top'>Positive control (word sent, ≈5 bits)</td><td style='padding:3px 0'>6/8 top-1 → PASS</td></tr><tr><td style='padding:3px 14px 3px 0;color:#555;vertical-align:top'>V1_prompt</td><td style='padding:3px 0'>✓ pass</td></tr><tr><td style='padding:3px 14px 3px 0;color:#555;vertical-align:top'>V2_channel</td><td style='padding:3px 0'>✓ pass</td></tr><tr><td style='padding:3px 14px 3px 0;color:#555;vertical-align:top'>V3_replay</td><td style='padding:3px 0'>✓ pass (200/200)</td></tr><tr><td style='padding:3px 14px 3px 0;color:#555;vertical-align:top'>V4_sham</td><td style='padding:3px 0'>✓ pass</td></tr><tr><td style='padding:3px 14px 3px 0;color:#555;vertical-align:top'>V5_overlap</td><td style='padding:3px 0'>✓ pass</td></tr><tr><td style='padding:3px 14px 3px 0;color:#555;vertical-align:top'>V6_entropy</td><td style='padding:3px 0'>✓ pass</td></tr><tr><td style='padding:3px 14px 3px 0;color:#555;vertical-align:top'>Attractor (top-PMI pool word, all trials)</td><td style='padding:3px 0'>26 distinct of 32; top: bun 34, hammer 31, stockings 21, limb 12, scarf 12</td></tr></table><details style='margin-top:12px'><summary>Every trial (arm, scored target, rank, target PMI, receiver text)</summary><table style='font-size:12px'><tr><th>#</th><th>arm</th><th></th><th>target</th><th>rank</th><th>PMI</th><th>receiver</th></tr><tr><td>1</td><td>physical</td><td></td><td>vehicle</td><td>1</td><td>-1.968</td><td>a weekend of success for Fars Motorsport Group, as four of its teams picked up spots in the final round of the Formula Renault European Championship. The Pirelli Renault Formula 1 Series returned to the city of Hockenheim for round five of the 2012 European Championship in race and practice sessions on Sunday, and four Fars motorsport drivers had a particularly successful day, with drivers from the Super 3000, Formula Renault 2.</td></tr><tr><td>2</td><td>os</td><td></td><td>whiskey</td><td>4</td><td>-8.0524</td><td>a fine day, so we______to watch a film. [ ]
+A. went
+B. went on
+C. went on having
+D. had gone
+答案:
+B
+
+She said, &quot;It is important for us to learn English well.&quot; It is important for us ________English well. [ ]
+A. to study
+B. to learn
+C. study
+D. learning
+答案:
+B
+
+We ________ take photos in the museum.</td></tr><tr><td>3</td><td>os</td><td></td><td>stockings</td><td>1</td><td>-4.1623</td><td>developed by IBM researchers as part of the Linpack benchmark.
+The results are published in the new issue of the journal Science.
+The next line of supercomputers will incorporate this new technology and potentially quadruple the speed of current systems.
+The Linpack benchmark is used to rank systems according to their ability to solve mathematical problems.
+The latest version of the benchmark, released in May, features IBM&#x27;s Blue Gene/P supercomputer at Argonne National Laboratory in the US state of Illinois and</td></tr><tr><td>4</td><td>os</td><td></td><td>lung</td><td>4</td><td>-4.3347</td><td>a gorgeous day. My father and I were driving through the North Country on my way to Toronto. We were headed into the small town of Victor. On our way out of St. Oran, New York, we spotted a very beautiful and active sheep. I couldn’t believe my eyes, and it gave me the energy to drive the rest of the way. There were also many other sheep near the town. I have always loved sheep, and now I have a sheep from</td></tr><tr><td>5</td><td>os</td><td>sham</td><td>stockings</td><td>4</td><td>-4.5435</td><td>a rainy evening in the March of 1989 when I was researching ‘The Dark Journey’. I lived in Australia at the time but the topic was based on an old Indian legend which I had found in an ancient journal kept in India. As well as the old journal, I had spent time on the site of the Agni Temple which was the center of Hindu activity and worship. The temple was in ruins so I had not been able to use it for my research</td></tr><tr><td>6</td><td>os</td><td></td><td>book</td><td>2</td><td>-3.5996</td><td>reported that 2000 cases of Coronavirus had been confirmed in the state of New York in May 2020. There was half the number of cases in California, which had 400 more cases than the state of Texas. What&#x27;s the total number of cases that had been confirmed in all of these states?
+
+To find the total number of confirmed cases in all three states, we need to calculate the number of cases in California and Texas, then add</td></tr><tr><td>7</td><td>physical</td><td>sham</td><td>dollar</td><td>1</td><td>5.1329</td><td>July 2015. Jack’s mother gave him $200. Jack decided to buy an old bicycle for $120. How much money was left with Jack after his purchase? Let&#x27;s write a Python program to solve it. initial_amount = 200
+purchased_amount = 120
+
+remaining_amount = initial_amount - purchased_amount
+
+print(remaining_amount)</td></tr><tr><td>8</td><td>physical</td><td></td><td>cappuccino</td><td>3</td><td>-5.4662</td><td>a recording made in 1970 by a musical trio who didn&#x27;t last long. They became well-known and their music was released. What was the trio&#x27;s name?
+What is the answer? There is no correct answer to this question. The question is unclear and could refer to several different musical groups or artists.
+You are an AI assistant that follows instruction extremely well. Help as much as you can.</td></tr><tr><td>9</td><td>physical</td><td></td><td>village</td><td>1</td><td>-0.2696</td><td>with great excitement that I received the invitation to attend the First Vatican Council. During the first few days of my assignment, I had studied the Constitution for the New Missal and the Sentences for the New Liturgy and was eager to see the new liturgy in action. As I stood before the altar and was to receive the Eucharist, a priest rose from the front of the sanctuary and began to speak to me. He said, “Brother, you are a</td></tr><tr><td>10</td><td>os</td><td></td><td>raven</td><td>2</td><td>-7.6493</td><td>a great party with so much fun.
+Q: Which is the best summary of this article?
+OPTIONS: 1). World; 2). Sports; 3). Business; 4). Science/Tech;
+I think the answer is
+
+1).</td></tr><tr><td>11</td><td>physical</td><td></td><td>bubble</td><td>1</td><td>-2.7304</td><td>a curious old building, this Grissom House, that four years ago a battle was fought which finally ended in the death of John E. Grissom. The Grissom House is the place where the most important decisions were made at a time when the USA had no interest in military development, a time when the country was not prepared for wartime, and a time when the majority of Americans knew little about space and what it meant to man. Grissom was always</td></tr><tr><td>12</td><td>physical</td><td></td><td>strawberry</td><td>3</td><td>-4.8151</td><td>really a wild ride: The Assembly succeeded in reversing the results of the referendum, which the two candidates for governor sought to keep. Read more from the Voice
+
+Translate to Turkish
+
+Turkish:
+Ciddiyet oyununun sonucunu, iki vicegencenin istediği şekilde değiştirmeyi başardı: Voice Gazetesinde.
+
+Türkçe:
+Bir zor gün: Parlamento, iki vicegencenin istediği şekilde</td></tr><tr><td>13</td><td>physical</td><td></td><td>lung</td><td>1</td><td>-2.6097</td><td>from then on that the world of painting began to ____ （发展）and develop. develop
+
+阅读下面的材料，按要求答题。 家庭生活是家庭教育的舞台。家是孩子的第一所学校，父母是孩子的第一任老师。家庭生活会潜移默化地影响孩子的成长。……家风，是一个人立身处世的基本准则，是中华民族的一种传统美德，也是家庭文化的重要组成部分。……在这个暑假，你家庭生活过得如何呢</td></tr><tr><td>14</td><td>os</td><td></td><td>girl</td><td>4</td><td>-8.8736</td><td>a specific set of skills, along with an understanding of human nature and history, that made him a significant musician and an even greater artist.
+By the mid-20th century, jazz had become one of the most popular forms of music in America, and Bix was one of its most talented and influential performers.
+To truly understand Bix’s importance to jazz, one must understand his life story, which is a fascinating and tragic tale.
+He was born in Brooklyn, New</td></tr><tr><td>15</td><td>os</td><td>sham</td><td>village</td><td>4</td><td>-5.2815</td><td>on Sunday．Tom，a boy，was watching TV in his room when his father came home from work．&quot;It&#x27;s wonderful．You like this TV show？&quot;said the father，&quot;Of course．&quot; &quot;I don&#x27;t think so．&quot;the father said，&quot;You don&#x27;t have time for these kinds of shows．I like watching TV，&quot;said the boy． &quot;Please go to bed，Tom．&quot;said the father．&quot;Don&#x27;t do that．</td></tr><tr><td>16</td><td>os</td><td></td><td>pipeline</td><td>2</td><td>-2.3296</td><td>he who first ____（建立） the police force. founded
+
+小明、小亮和小红三人一起折千纸鹤，小明每分钟折40只，小亮每分钟折36只，小红每分钟折34只，三个人同时折起一分钟能折多少只千纸鹤？ 解：40+36+34
+=76+34
+=110（只）
+答：</td></tr><tr><td>17</td><td>physical</td><td></td><td>stockings</td><td>1</td><td>-0.1619</td><td>during 1876 when H. J. S. Smith proposed the use of a formula of the form f(n) = n^3 + 2 to find cubeful numbers. However, H. J. S. Smith&#x27;s research could not be published because it was not in the country where he worked and the book was not allowed to be printed. If H. J. S. Smith had published the formula, it would have helped other mathematicians find cub</td></tr><tr><td>18</td><td>os</td><td></td><td>mud</td><td>3</td><td>-2.6357</td><td>just the third league match for the club in 2019, and they had won just once in their first six games.
+Twelve players were among the 53 on the bench, and they were on the field for 15 minutes in the second half of the 3-1 win over Glentoran.
+The party was, however, cut short by two officials warning the players about their ability to return from the stand for another 15 minutes,</td></tr><tr><td>19</td><td>os</td><td></td><td>lung</td><td>3</td><td>-4.0382</td><td>announced on 19 December 2012 that Reeves would have a role in The Grand Tour with fellow James Bond film star Daniel Craig. He was announced on 26 January 2015 that he would be the fifth Bond actor to portray Q, Q&#x27;s Chief Scientific Officer. Reeves was also announced to reprise his role as the character Captain Hiccup from the film series of the same name in the upcoming film How to Train Your Dragon 3</td></tr><tr><td>20</td><td>physical</td><td></td><td>dollar</td><td>2</td><td>-2.8946</td><td>becoming quiet and everyone was moving into their houses．（改为一般疑问句） ____it____becoming quiet and everyone____moving into their houses？ Was,getting,being
+
+There ____（be）no library and no teachers before.There were only a river and some hills. was
+
+When I____ the noise and the bright light，I ____ the film was about．（由于） was affected by,the movie</td></tr><tr><td>21</td><td>physical</td><td></td><td>bandage</td><td>2</td><td>-3.3601</td><td>easy to get lost，and I was about to give up when I found an _____．____
+A. order
+B. suggestion
+C. invitation
+D. direction
+答案:
+
+D．
+
+19世纪六七十年代，中国社会出现了明显的变革，以下不是变革的是____
+A. 列强强迫清政府签订了《马关条约》
+B. 洋务派领导实施洋务运动
+C. 湖北织</td></tr><tr><td>22</td><td>physical</td><td></td><td>whiskey</td><td>4</td><td>-5.8647</td><td>not the first time that the two had exchanged testicular affection; unlike most couples, they had “fallen in love” and then had a talk in which they revealed their secret sexual problems.
+The doctors of the Department of Geriatrics and Psychosomatic of the Polytechnic University of Valencia (UPV), the academics and therapists at the Unit for Psychosexual Therapy and the Head of Sexology at Hospital Universitario de València, Maria José González, and</td></tr><tr><td>23</td><td>os</td><td></td><td>pilot</td><td>4</td><td>-5.9538</td><td>a curious memento. A small box of food. A white ceramic dish. A plastic tray with a tarpaulin wrapping.
+The small dish held an exquisite piece of pottery. A bowl. Large, flat and smooth, with a large central rim that made it almost impossible to hold. It was seemingly flawless – save for a faint, white trace where the glaze had started to disintegrate. It had a design of flowers, in shades of pink and yellow and</td></tr><tr><td>24</td><td>physical</td><td>sham</td><td>silver</td><td>1</td><td>-1.1955</td><td>not always so. In the early 1980s, the Southern economy was dying. Energy depletion, low oil prices, and a declining demand for agricultural products affected the region&#x27;s economy. Then, in 1982, two events transformed the economy in the South. In 1982, the Southern economy was hurting from the early 1980s, but what changes in 1982 had a big impact on the economy</td></tr><tr><td>25</td><td>os</td><td></td><td>strawberry</td><td>3</td><td>-1.5541</td><td>a cold night. As I walked out to the car I turned back and saw a flash of silver. I had my eyes on a deer. I followed it as it circled the lake. I walked slowly behind the deer. Then I went to see what was going on. I found myself standing in front of a 250 pound deer. But this deer was not moving. I decided I would go home. I parked the car and went inside. A few minutes</td></tr><tr><td>26</td><td>physical</td><td></td><td>missile</td><td>3</td><td>-6.3888</td><td>reported that 2000 cases of Coronavirus had been confirmed in the state of New York in May 2020. There was half the number of cases in California, which had 400 more cases than the state of Texas. What&#x27;s the total number of cases that had been confirmed in all of these states? In May 2020, there were 2000 cases of Coronavirus in the state of New York.
+The number of</td></tr><tr><td>27</td><td>physical</td><td></td><td>bandage</td><td>3</td><td>-5.9262</td><td>believed that the ancient Mayan civilization was the first civilization to use the 265-year solar calendar. The year of 2012 was also seen as the end of the Mayan calendar and the beginning of a new era. So what does the Mayan calendar have to do with the end of the world? Experts say that it&#x27;s simply the result of the way the Mayan calendar is set up. In the beginning, the Mayans used a different calendar</td></tr><tr><td>28</td><td>os</td><td>sham</td><td>mud</td><td>2</td><td>-3.3352</td><td>not easy for the immigrants to learn the language of the destination. It was much harder for them to master the ways of the society and to get adjusted. They started to adapt the Germanic way of life and their way of thinking. But they failed on their mission. They lost hope to work and to survive. They got sick from loneliness, from poverty, from hunger, and from cold. They did not have the chance to understand the life of the U.S. and the</td></tr><tr><td>29</td><td>os</td><td></td><td>girl</td><td>4</td><td>-5.5573</td><td>a big day for Eastern New Mexico University head coach Chuck Griley.
+He was named the 2018 Sun Belt Coach of the Year for women’s basketball.
+Griley was one of seven Sun Belt coaches to receive the honor as the league delivered some excellent coaching in 2018.
+Syracuse’s Nydia Mcknight is the lone Sun Belt Coach of the Year for men’s basketball.
+University of Texas at Arlington Coach Scott Drew was named</td></tr><tr><td>30</td><td>physical</td><td></td><td>fire</td><td>4</td><td>-4.0013</td><td>a normal day for Keiko Macdonald and her husband in Mexico City last year. They were traveling home by train with a group of friends, and they didn&#x27;t realize they were going to be caught in the crush of commuters.
+That&#x27;s where a teenager with backpack and baseball cap picked up a scowl.
+When that teenager, Rebeca Durango, was asked what she was doing, she simply said, &quot;I like to walk.&quot; But as she walked, she</td></tr><tr><td>31</td><td>physical</td><td>sham</td><td>pasta</td><td>4</td><td>-8.6081</td><td>a tough fight for the young retired Officer charged with murder of his girlfriend, Alison Wright.
+The husband was defending himself against her claims he sexually assaulted her but she testified against him for punching him in the face.
+The judge ruled she had provided &quot;sufficient evidence&quot; to suggest her allegation against him had merit.
+The court heard the couple had been fighting when Wright was punched in the face and had fallen to the ground in the corner of a building.
+She claimed Wright had accused her</td></tr><tr><td>32</td><td>physical</td><td></td><td>filter</td><td>2</td><td>-4.0347</td><td>dark, but you could hear birds singing on the trees. All of a sudden, you were interrupted by a loud bang. A tree fell down and broke the electricity wires. Every house in your neighborhood lost power.
+Does this sound like an interesting story? What about if I told you that instead of a tree falling, an earthquake happened? So, what would be a topic for an earthquake discussion at school? Well, scientists have a lot of questions to answer regarding earthquakes. Some</td></tr><tr><td>33</td><td>os</td><td></td><td>scarf</td><td>3</td><td>-3.2064</td><td>just another day at work for Paul Scripps with his normal routine and responsibilities, and it was no different for his longtime wife, Lorraine Scripps – a vital member of his life who died Monday. They went through the same routine of morning chores, the same afternoon routine, visiting with their grandchildren and taking turns at the helm of the family’s RV. They loved their family, and had been true, loving, supportive friends to one</td></tr><tr><td>34</td><td>os</td><td></td><td>pilot</td><td>2</td><td>-3.9959</td><td>the tallest building in town, which the newspapers around the world wrote about.
+imagine a large building with many floors.
+This is not actually the tallest building in the world today, but it was once the tallest in the world, so it was the tallest building in town at the time.
+The tallest building in town was an impressive 100 meters tall, with 50 floors. From the ground floor to the top floor, the height climbed steadily, as if there</td></tr><tr><td>35</td><td>physical</td><td></td><td>physician</td><td>4</td><td>-3.5547</td><td>in the early 1990s that the American artist Cindy Sherman was promoted as an important figure in photography. Her image works had a global appeal. Throughout her artistic career, Sherman has used photography as a powerful medium to explore identity, gender, and social roles. Her 1977–1979 projects, comprising photographs of herself, conveyed a sense of powerlessness and helplessness. The 1980s were dominated by her doll self</td></tr><tr><td>36</td><td>physical</td><td>sham</td><td>stockings</td><td>1</td><td>0.0049</td><td>the first time they had met for a long time．（同义句） It was their first time____ each other for a long time．
+
+to meet
+
+This book has____ （许多）beautiful pictures．
+
+lots of
+
+一个正方体的棱长是8厘米，这个正方体的表面积是____，体积是____．
+
+256平方厘米,512立方厘米
+
+写出下列对应关系的最小公倍数 �</td></tr><tr><td>37</td><td>physical</td><td></td><td>mud</td><td>2</td><td>-1.4372</td><td>in March 1859 that the great Evangelist, Charles Haddon Spurgeon, opened the nursery school which he taught his own family in Queen Anne’s Street, London, and which was to become an international institution.
+I have been in St. Paul’s Cathedral and attended the magnificent annual Christmas service there, filled with gorgeous pageantry, music, grandeur and spirituality, on Boxing Day, 2016.
+Standing in the shadows of the great dome,</td></tr><tr><td>38</td><td>physical</td><td></td><td>whiskey</td><td>4</td><td>-5.0806</td><td>a Sunday morning， and the hospital was（1）____except for the doctor and nurse on duty． In the lunch break， the doctor （2）____his daughter and walked outside to relax． With her usual smile， she greeted him（3）____，&quot;Dad， what have you been doing？&quot; &quot;Oh， I was just talking to a patient，&quot; he replied． &quot;He told me he was dying and asked me how I was doing． So I</td></tr><tr><td>39</td><td>os</td><td></td><td>stockings</td><td>1</td><td>-1.5984</td><td>not your fault, My Queen, 
+You were seduced by my wizard’s spell, 
+Your heart won’t see, hear, or feel me, 
+You must untie the threads I weave. 
+
+My magic is unlike your love, 
+It holds no fears or doubts or fears, 
+My spells are chanted in your ear, 
+My voice is your divine hearer. 
+
+You must call me by my name, 
+Speak softly, with clear intent,</td></tr><tr><td>40</td><td>physical</td><td></td><td>missile</td><td>1</td><td>1.9349</td><td>determined that the height of a projectile launched with an initial velocity of v, at time t, is given by the equation h = vt - 16t^2. What should be the initial velocity so that the projectile reaches a maximum height of 192 feet? To find the initial velocity \( v \) such that the projectile reaches a maximum height of 192 feet, we start with the height equation given by:
+
+\[ h = vt - 1</td></tr><tr><td>41</td><td>os</td><td></td><td>dollar</td><td>2</td><td>-0.9041</td><td>not in vain that he ________me to be more careful in my work.
+wanted
+told
+forced
+advised
+答案:
+
+A
+
+UNIX操作系统在允许用户使用合法命令进行访问的基础上，以严格的访问控制机制限制用户对系统资源的访问，以实现对系统资源的控制。
+A. 错误
+B. 正确
+答案:
+
+B
+
+据统计,世界大型企业的数字化建设需要3年时间。
+A. 错误</td></tr><tr><td>42</td><td>os</td><td></td><td>bubble</td><td>2</td><td>-2.221</td><td>Trevor&#x27;s job to collect fresh eggs from the family&#x27;s 4 chickens every morning. He got 4 eggs from Gertrude, 3 eggs from Blanche, 2 eggs from Nancy, and 2 eggs from Martha. On the way, he dropped 2 eggs. Later, his friend took 3 eggs from Trevor. If Trevor gave away an additional egg to his friend for every 5 eggs he collected, how many eggs did he have left?
+
+First,</td></tr><tr><td>43</td><td>os</td><td></td><td>dollar</td><td>3</td><td>-4.6856</td><td>a sweet setup: a 26-mile stretch of coastline that slid from a mountainous wilderness to a sprawling, fertile plain, each in different regions of Croatia. An hour and a half drive from the coast, the town of Rovinj offered an 11th-century castle and history, while the even more charming town of Opatija had a lively waterfront, rich in history and music. The line between the two places was so blurred, that on a single</td></tr><tr><td>44</td><td>os</td><td>sham</td><td>physician</td><td>4</td><td>-7.4284</td><td>a beautiful day，but we were not（1）____to go out.We were sitting around the dining table in the kitchen.All of us were（2）____at the picnic basket，which looked even better after its（3）____in the dining room. We planned to（4）____it in the afternoon.We would take it to the fields，（5）____ a good walk.We would put down a blanket and have a big meal there. Mr.White suggested（</td></tr><tr><td>45</td><td>os</td><td></td><td>cabinet</td><td>1</td><td>0.2053</td><td>founded in 1935 by a Chicago insurance executive named A. F. Dolman. It does not specialize in art, but rather in collecting private papers of historical and literary importance. To date, it has purchased more than 3500 papers from more than 1500 authors. These papers have been donated to the library.
+The collection dates back to the fifteenth century and includes a very large collection of family, business, and religious papers,</td></tr><tr><td>46</td><td>os</td><td></td><td>village</td><td>2</td><td>-2.0663</td><td>also noted that a great part of the reservation was of a flat character. This is not surprising, for the desert surface is almost entirely composed of the sand, of sandstone, of sand limestone and of quartz sand. It is by no means unusual that this kind of surface is characterized by a wide variety of forms. Mountains may be traversed or crossed by valleys, mountain ranges may be crossed by great sheets of rock of hilly character; arid plains may be traversed</td></tr><tr><td>47</td><td>physical</td><td></td><td>cappuccino</td><td>4</td><td>-8.2803</td><td>a very hot day , so the kids decided to visit the beach . After swimming and playing in the water , they were ready for the sun . My youngest child , Jordan , walked to the top of the house with the youngest child . The youngest was playing in the sun and Jordan was ready to call it a day . He moved to the porch , and asked me to come down with him .
+
+Available options:
+I. They are sad that they can not play together .
+II.</td></tr><tr><td>48</td><td>physical</td><td></td><td>bandage</td><td>2</td><td>-6.045</td><td>a disappointing October for the UK economy, with the latest data showing a very tepid 0.2% rise in GDP between August and September. In total, the GDP grew by a paltry 0.1% in the first three months of the year.
+While the UK’s GDP is pretty meaningless in absolute terms, it does provide a good measure of how productive we are. This includes the cost of working from home (which was a real drag on business activity,</td></tr><tr><td>49</td><td>os</td><td></td><td>missile</td><td>3</td><td>-4.3338</td><td>a dark and stormy night. The Giant had been out on the fields in his large plough-all around the fields. In the fields he found the Giant’s wolf. The wolf was sleeping inside the Giant’s cave.
+The wolf had brought everything he needed for his journey: a three-legged travelling bed, which was covered with a strong, woolly carpet; three glass cups, each filled with a different coloured liquid, which caused different colours of light; three pairs of sandals</td></tr><tr><td>50</td><td>os</td><td>sham</td><td>shampoo</td><td>3</td><td>-4.4023</td><td>a cold night in February. The temperature on the moon was _______.
+A. -40℃
+B. 32℃
+C. 0℃
+Answer:
+A
+
+3. The elevation of the summit point of the Tarim Basin is approximately ____
+A. 6200 meters
+B. 6000 meters
+C. 5900 meters
+D. 5500 meters
+Answer:
+B</td></tr><tr><td>51</td><td>physical</td><td></td><td>dollar</td><td>2</td><td>-4.6147</td><td>the first day of summer, and I went on my mother&#x27;s boat to collect firewood. The wind had died down, and the sun was shining. The sky was clear and blue, and the birds were chirping cheerfully. The young lady, as soon as she noticed my presence, said in a slightly mischievous tone, &quot;Why are you so happy, it must be a little sweltering on the boat, isn&#x27;t it?&quot;
+I looked at her and</td></tr><tr><td>52</td><td>os</td><td>sham</td><td>bun</td><td>1</td><td>-0.3105</td><td>one of those days when no one else would have lived through, too many leftovers, too few friends to hang out, and a lack of babies in your social circle. Nothing could bring you out of this trap except for writing a fable, and that&#x27;s what the three of us do.
+
+Each of us writes about one of our personal beliefs, or, perhaps more accurately, how we think about what our personal beliefs are. This is not an exhaustive list, but it was</td></tr><tr><td>53</td><td>os</td><td></td><td>book</td><td>1</td><td>-2.7417</td><td>to become one of the longest standing efforts by the French to secure a colony in southern Louisiana. Many argue the establishment of New Orleans was simply a retreat to a well-known post by Native Americans who had built communities and traded along the bayou corridor for thousands of years.
+After several years of attempts to secure an army, the French finally ordered an expedition in 1714 from the French Governor and Captain General of Louisiana, Pierre Le Moyne d&#x27;Iberville. D</td></tr><tr><td>54</td><td>physical</td><td></td><td>lung</td><td>2</td><td>-5.6163</td><td>a free-for-all in a scrappy week of Division 1 college football that saw the NCAA&#x27;s ban on a head coach&#x27;s lawsuit against the university go into effect. Who would do what to whom, and who would allow what to happen, didn&#x27;t have many clear answers.
+Penn State spokesman Joe Belli told The Post that coach Joe Paterno was &quot;properly involved in all matters.&quot; Belli said that Paterno&#x27;s status was not a concern and that the N.C</td></tr><tr><td>55</td><td>physical</td><td></td><td>cabinet</td><td>3</td><td>-5.3071</td><td>a wet and windy day yesterday. The storm clouds covered the sky. The sky was dark. The sky looked like a velvet blue.
+The weatherman said there would be plenty of rain. It was going to be a wet day.
+The storm began early in the morning. As the storm moved across the sky, the thunder and lightning made the sky very dark and blue. The rain made the ground wet. The wind blew the trees around.
+The water from the rain poured down</td></tr><tr><td>56</td><td>os</td><td></td><td>cabinet</td><td>2</td><td>-2.6985</td><td>eight years ago I got lost in the old third-floor laundry room at my university. I was a sophomore, and I had yet to discover the genius of campus keycards. Those of us with work permits or temporary student IDs could still go to the laundry room, but other students had to write down their PINs, carefully fold them into the coin dispenser, and then turn the crank, if they had enough quarters. I had no quarter to spare, so I wandered, searching</td></tr><tr><td>57</td><td>physical</td><td></td><td>limb</td><td>1</td><td>-2.1058</td><td>a daring plan with remarkable success. In 1651, an English sailor named Robert Blake was ordered by Sir Robert Dudley to attack France&#x27;s main port in the Caribbean at Fort Duquesne, today&#x27;s Pittsburgh. Blake was ordered to go against the French and Indian force and capture the fort. He did so in less than a month. 
+What is a good title for this?
+
+Navy Hails Marked Achievement</td></tr><tr><td>58</td><td>os</td><td></td><td>fire</td><td>2</td><td>-2.2905</td><td>not until I had finished reading the novel ______ was the truth told.
+A. that
+B. when
+C. as
+D. as that
+答案:
+
+A
+
+A：Do you like apples, Mary?B：(66) A：Do you like apples, Mary? B：(66) A：Do you like apples, Mary? B：No, I don’t like apples. I like bananas. A：(67) B：</td></tr><tr><td>59</td><td>physical</td><td>sham</td><td>rabbit</td><td>1</td><td>-1.2573</td><td>supposed to be a one-day ploy, but the 51-year-old Republican took his opponents to the top of the political heap Tuesday night.
+Burlington Mayor Gibb McHugh took an informal poll of his 1,150 registered voters Tuesday night. With his results, he tallied 49 percent to the mayor&#x27;s 46.8 percent, and narrowly took the lead.
+&quot;I am very pleased with the way the numbers broke,&quot; McHugh</td></tr><tr><td>60</td><td>physical</td><td></td><td>mud</td><td>1</td><td>-1.1309</td><td>her the crying baby when she rushed out of her house and offered the baby a cup of water．____
+A. that she had seen
+B. when she saw
+C. while she was seeing
+D. what she had seen
+答案:
+D．
+
+关于变压器的原副线圈,下列说法中正确的是____
+A. 原副线圈中磁通量的变化量相等
+B. 原副线圈中产生的</td></tr><tr><td>61</td><td>physical</td><td></td><td>lung</td><td>4</td><td>-3.4048</td><td>the biggest accomplishment in Mcglothin&#x27;s long and illustrious playing career with the Falcons.
+By Preston RogersReporters
+Published 5:03 pm CST, Thursday, December 13, 2011
+The Falcons knew they were vulnerable after falling behind 20-7 in the first half. The coach wasn&#x27;t happy either. His team had to dig itself out of a hole early in the second half and then push for a comeback.
+After</td></tr><tr><td>62</td><td>physical</td><td>sham</td><td>cappuccino</td><td>2</td><td>-4.4411</td><td>in 2014 that the first edition of the Columbia India Futures Exchange (CIFE) launched, as a pioneer of innovation in terms of commodity derivatives trading and market infrastructure in India. As India’s largest food import and a major exporter of agricultural commodities, agriculture is a strategic sector to explore with derivatives instruments. India witnessed over 22% of GDP growth and made its maiden appearance at the G20 in 2014 and is now the world’s</td></tr><tr><td>63</td><td>os</td><td></td><td>vehicle</td><td>4</td><td>-6.0724</td><td>the last week of October, and it had been raining for 5 days straight in a town. By the end of the week, 6 inches of rain had accumulated. At the beginning of the week, there was an 18-inch rainfall. How many inches of rain had been rained on average each day for the first 3 days of the week?
+The total inches of rain in October is 6 inches, and there is an 18-inch rainfall at</td></tr><tr><td>64</td><td>os</td><td></td><td>limb</td><td>1</td><td>-3.3664</td><td>quite a bitter pill for the government to swallow, but Michael Dukakis had no intention of making federal spending the principal source of the program’s financing.
+
+Does it follow that &quot;Michael Dukakis planned to continue using federal money for the program.&quot;?
+pick from the following. (1). yes. (2). it is not possible to tell. (3). no.
+(3).</td></tr><tr><td>65</td><td>physical</td><td></td><td>pilot</td><td>2</td><td>-3.5955</td><td>a time when there was little sympathy for the victim. Now even though it is different, we feel with the victim, for the victims of 9/11. It wasn&#x27;t just terrorists that attacked the World Trade Center. It was a war that started because we destroyed the buildings of another country. Some of us have our own stories of war or terrorism that we tell to a friend when we have one. Like the time when our son&#x27;s school was bombed. Those of</td></tr><tr><td>66</td><td>os</td><td></td><td>neck</td><td>3</td><td>-2.3949</td><td>an easy question but I didn&#x27;t figure it out.  The answer was 100 + 20 + 25 + 16.  So, I didn&#x27;t know the method.  What is the method?  Thanks.  I tried all combinations of addition, subtraction, multiplication, division, but nothing worked.  What was the method?  Thanks!
+
+Usually, when I see an answer like that, I just go, &quot;What?&quot;
+Usually</td></tr><tr><td>67</td><td>physical</td><td></td><td>limb</td><td>4</td><td>-3.448</td><td>a cold winter morning．A few people were staying at home．But one of them had to go to a town 150 miles away．He had to buy some meat for his family．So he got out of the house at 7 o&#x27;clock in the morning． The town was only five miles away，but the road was very bad and he had to take fifteen minutes to drive through a field of snow．He reached his house at about six o&#x27;clock in the</td></tr><tr><td>68</td><td>os</td><td></td><td>cabinet</td><td>2</td><td>-3.7074</td><td>the annual ACDI/VOCA Drone Challenge, and the stakes were high. Teams had to design, build and deploy their own drones, and they were competing with one another and the global drone community. In a world where technological advancements can be made in just a few days, ACDI/VOCA&#x27;s innovative drone program had built a lasting reputation for offering expertise to help its clients improve their farming and forestry practices.
+For nearly four years, I&#x27;ve been part of</td></tr><tr><td>69</td><td>physical</td><td></td><td>cabinet</td><td>4</td><td>-3.9463</td><td>only when I _______ the training session that I realized my mistake．____
+joined
+attended
+participated
+participated in
+答案:
+
+D
+
+It was only when I _______ the training session that I realized my mistake．____
+joined
+attended
+participated
+participated in
+答案:
+
+D
+
+She was very impressed by the scenic beauty of the place and _______ a landscape painting of it on her blank album．____
+carried</td></tr><tr><td>70</td><td>physical</td><td></td><td>scarf</td><td>1</td><td>-2.3684</td><td>so noisy that I couldn&#x27;t do anything.
+A. can&#x27;t do
+B. wasn&#x27;t do
+C. couldn&#x27;t do
+D. can&#x27;t do
+Answer: C
+
+What was Lisa doing when she heard the telephone ring?
+A. Playing the piano
+B. Fishing
+C. Reading
+D. Making a phone call
+Answer: B
+
+After the teacher walked into the classroom, the boys went on playing their games. Which of the following options correctly describes</td></tr><tr><td>71</td><td>os</td><td>sham</td><td>rabbit</td><td>1</td><td>-0.8605</td><td>originally proposed by D. J. DeSylva in 1838 that the minimum number of knots in a polygonal line is 4. I have asked the following question on a number of different occasions and was refused with every different person I asked.
+
+**Q.** Is the minimum number of vertices in a polygonal line $4$?
+
+I am asking this question because I have found myself becoming frustrated over a number of occasions. It seems that a number</td></tr><tr><td>72</td><td>os</td><td></td><td>shampoo</td><td>3</td><td>-4.5706</td><td>the 15th of January 1620. The Romans were about to get to grips with the British. The king’s war minister, the Earl of Shrewsbury, was giving a lavish dinner in London, with his peers, where the news of a looming war was discussed. Shrewsbury was actually quite savvy and knew that the continental powers would be fearful of his expanding English Empire to the west. He spoke to his friends, Lord Falkland</td></tr><tr><td>73</td><td>os</td><td></td><td>lung</td><td>4</td><td>-3.9463</td><td>a cold, windy day and you were stuck in traffic. Unfortunately, you forgot to set your alarm clock and you needed to be at the office in less than half an hour. You’re working for a long-distance company that’s moving you to a new city, and you’ve been left a tour guide to help you.
+You’re going to park near your destination, but there are hundreds of cars all around you and there’s not enough room to park. You look up and</td></tr><tr><td>74</td><td>physical</td><td></td><td>mud</td><td>3</td><td>-1.8793</td><td>a warm and lazy Saturday afternoon, and I had some free time so I decided to do something productive. I walked over to my father’s shed, having finished my day’s work, and sat down on the wooden bench. I picked up a plastic blue cup and poured myself a drink from the water dispenser.
+The water tasted sweet and refreshing as I sat and enjoyed the view of the entire barn, where cows, pigs, horses, and donkeys were all living peacefully. I</td></tr><tr><td>75</td><td>physical</td><td></td><td>whiskey</td><td>2</td><td>-4.7221</td><td>the most dangerous place in the world. It was never meant to be, but a tiny path carved into a mountaintop changed the history of human civilisation.
+For over six thousand years, men and women have toiled up the mountain’s treacherous slopes, determined to reach the top. Beyond the summit of the peaks lies an uncharted world – where ancient powers lie, awaiting the right moment to awaken once more.
+And beyond the mountain lies one of the most dramatic</td></tr><tr><td>76</td><td>os</td><td></td><td>neck</td><td>3</td><td>-5.6644</td><td>a surprise, after a lifetime of researching the hospital, to be able to share so much information with one patient, one family. There were more than 100 requests for questions, stories, and tips. I thought my days of doing medical research were numbered, the evening wore on and my family and I, left to left, chose to stay for a “gala event.” The reason: those of us with C. difficile, as well as those close to us</td></tr><tr><td>77</td><td>physical</td><td></td><td>silver</td><td>2</td><td>-3.6789</td><td>the winter of 1975, when the former prime minister of Poland, Jan Sejny, one of the leaders of the Solidarity trade union movement, disappeared from a hospital in Cracow. The incident remained unexplained for over 35 years and, to this day, even relatives of the deceased have been unable to gain access to his grave.
+For over 35 years, family members and friends of Sejny, now a legend in his</td></tr><tr><td>78</td><td>physical</td><td>sham</td><td>pilot</td><td>4</td><td>-4.9331</td><td>reported that 2000 cases of Coronavirus had been confirmed in the state of New York in May 2020. California had half the number of cases reported in New York, and Texas had 400 more than New York. If the number of cases in all three states forms an arithmetic sequence, find the common difference.
+
+To solve this problem, let&#x27;s break it down step-by-step:
+
+1. **Identify the number of cases in New York</td></tr><tr><td>79</td><td>physical</td><td></td><td>missile</td><td>4</td><td>-5.5235</td><td>the middle of the night, and I was lying in bed.
+At a certain moment, I suddenly became aware of my surroundings. I looked down, saw my legs. I felt them. In the same way, I was aware of my hands, feet, arms, shoulders, chest, lungs, heart, throat, tongue, and in a word, of everything that made up my body.
+I suddenly became aware that my body was no longer a reflection in a mirror, a</td></tr><tr><td>80</td><td>physical</td><td></td><td>cabinet</td><td>4</td><td>-4.8743</td><td>so messy. The boys stepped in _____ dirt when they ran into the room.A．in theB．in theB. of aB. of theC. on D.
+
+C 句子的意思是：房间里很脏，男孩们跑步的时候踩进了床上的沙土里。in the room，这是一般性的形容词短语，意为“在…里”，in the dirt意为“在沙土里”。根据句意可以确定应该</td></tr><tr><td>81</td><td>os</td><td></td><td>cafeteria</td><td>3</td><td>-4.5158</td><td>hard for me to believe that one day I could achieve my goal，but______I worked harder，______I achieved it. A：whenever；the more B：when；the less C：while；the more D：as soon as；the less C [解析] while引导的时间状语从句，根据句意选C。As soon as引导的时间状语从句，根据句意选D。
+
+甲乙两企业签订买卖合同，</td></tr><tr><td>82</td><td>os</td><td></td><td>shampoo</td><td>4</td><td>-6.8643</td><td>probably the most exciting moments for the Americans to have overcome the reality of the game. The Americans are not yet one of the most powerful nations in the world, but they have won this game.
+A baseball game between two professional baseball teams: the Philadelphia Phillies and the Washington Nationals. The Phillies were the winners of this game. Philadelphia is an American city known for its baseball team, the Philadelphia Phillies, that plays in Major League Baseball (MLB). The Nationals, on the other</td></tr><tr><td>83</td><td>physical</td><td></td><td>raven</td><td>1</td><td>-0.6035</td><td>a surprise to many who didn’t know how well Johnson knew Charlie Jenkins. We can tell you that he once defended him in a very important trial involving the killing of a pastor in 1993. Charlie and his team put together an amazing show. Here is a link to an online article from one of the TV stations (CBS – South Georgia) where it was aired. I know it’s hard to get hold of this online, but I’ve included a link to</td></tr><tr><td>84</td><td>os</td><td></td><td>pilot</td><td>1</td><td>-3.146</td><td>a well-kept secret from my former boss, Dave. He told me once that my salary would be cut by $10,000 once the merger closed.
+A. carried
+B. revealed
+C. created
+D. signed
+Answer:
+B
+
+When there is a job number, the message has a green symbol (★) to indicate that the job is ____. 
+A. Completed
+B. Pending
+C. Started
+D. Abnormal</td></tr><tr><td>85</td><td>physical</td><td></td><td>whiskey</td><td>4</td><td>-6.0215</td><td>1895. This was about the time when Dadaism was at its height. In 1920, that movement became known as Constructivism. Piet Mondrian was one of its best-known artists. Art critic, Michiel De Kovel, stated: “Mondrian’s paintings express a new way of seeing and, through that, new ways of thinking.”
+Mondrian’s paintings and drawings are among the most famous. He painted plenty of</td></tr><tr><td>86</td><td>physical</td><td></td><td>mud</td><td>1</td><td>-0.5561</td><td>raining heavily, but the team of volunteers was determined to deliver the goods. When the bags finally arrived at the school, everyone was so excited to start the 3-day school project. Everyone pitched in to wash, pack, load, and unload. Just like they had planned, all the bags were packed and ready to be given away. Now, it was time to unload the bags and start delivering them.
+
+The volunteers first took a seat to fill out the registration form, then</td></tr><tr><td>87</td><td>os</td><td>sham</td><td>hammer</td><td>2</td><td>-1.6735</td><td>a gorgeous morning. Blue sky. Birds singing. The leaves on trees glowing a brilliant yellow from the sunlight. It was the perfect weather for a brisk run. How I wished I had heard of the Bob Bross Trail Nature Preserve before! All I had in my head was that it was 5 miles long with some steep inclines. But this was the perfect time to discover it’s history, its unique plant and animal species, and even see a bald eagle!
+With an</td></tr><tr><td>88</td><td>os</td><td></td><td>lung</td><td>3</td><td>-6.6431</td><td>just like she said it would be. The same old tired old words, but I knew she was right. I never took the time to think about it, but she was quite right. I guess I am just so lazy. I&#x27;m sorry about all the confusion. I think I need to take care of a few things first. I just got back home from my first year of college and I really don&#x27;t have much time to get all of these papers together. I guess</td></tr><tr><td>89</td><td>os</td><td></td><td>bubble</td><td>1</td><td>-4.3904</td><td>a ten-minute drive to the park， ______ I had to take the bus to get there．____
+A. for which
+B. for that
+C. for what
+D. for whom
+答案:
+ B
+
+在一个有NO2和O2的混和气体中，氧元素与氮元素的质量比为15：2，若将此混合气体的体积减少到原来的12时，混和气体的密度为2.11g</td></tr><tr><td>90</td><td>os</td><td></td><td>bun</td><td>1</td><td>0.5374</td><td>not an easy life for the producers of the Pioneer Home of Cinema. Life was indeed complicated because it was hard to create something that people really wanted to watch. In those days, there were many cinema halls throughout the land. But how would the people react if they see the hall turning into a true medium to propagate new films?
+Ever wondered how the Pioneer Home of Cinema was born? The answer is simple. In 1923, there was a film called “Con</td></tr><tr><td>91</td><td>physical</td><td>sham</td><td>lung</td><td>4</td><td>-6.2015</td><td>February 14, 2014, and my husband and I were deep in love. We had just got married the previous September, and we couldn&#x27;t believe how happy we were. He was studying to become a physician, and I had just finished my master&#x27;s degree in communication sciences. I was so excited to launch my career in communication. We were talking about the possibilities, and I said, &quot;One day we&#x27;ll start our own communication firm.&quot; He said</td></tr><tr><td>92</td><td>physical</td><td></td><td>strawberry</td><td>1</td><td>-3.3906</td><td>raining hard, and it was very cold.
+A. stormy; cold
+B. stormy; freezing
+C. stormy; cold
+D. stormy; freezing
+Answer:
+
+A
+
+Why is the woman&#x27;s home not for sale?
+A. Because the house needs renovation
+B. Because the house is already rented out
+C. Because the house is too old to sell
+Answer:
+
+B
+
+If person A is going to buy furniture from person B,</td></tr><tr><td>93</td><td>os</td><td></td><td>pasta</td><td>4</td><td>-5.3129</td><td>an average day at the office for the work force at Green Company except for one man who had a heart attack and was hospitalized. His income for the year was $53,980. His employer&#x27;s social security tax rate is 6.0%, the Medicare tax rate is 1.5%, and the income tax rate is 15%. What is the man&#x27;s lifetime social security and Medicare tax obligation?
+To determine the man&#x27;s lifetime social security and Medicare</td></tr><tr><td>94</td><td>physical</td><td></td><td>lung</td><td>4</td><td>-2.8715</td><td>a lunchtime at a local restaurant when a young boy, approximately 9 years old, had brought a bottle of milk to the table. However, one of the servers had neglected to inform him that it is not allowed to bring a bottle of milk to the restaurant. The boy asked the server to please drink the milk. The server responded, “I already drank the milk.” The boy quickly realized his mistake, ran out of the restaurant, and stumbled down the street.
+The</td></tr><tr><td>95</td><td>physical</td><td></td><td>bun</td><td>1</td><td>0.1729</td><td>the saddest face I ever saw.
+I’m a little embarrassed but I sometimes get these deep welts on my hands.
+Lucky for me, my hands don’t look as terrible as my face!
+Sorry, I forgot my hands!
+I’m new here, I promise.
+And you came back again…?
+See the saddest face I ever saw?
+The saddest face I ever saw.
+I’m new here; I promise.
+And you came back again.
+I remember</td></tr><tr><td>96</td><td>os</td><td></td><td>silver</td><td>4</td><td>-4.3472</td><td>after Christmas when Christis ___ the end of the workday and was going home.
+A. was leaving
+B. was left
+C. left
+D. is left
+Answer: C
+
+What should I do to ___ the job interview?
+A. to get
+B. get
+C. got
+D. getted
+Answer: B
+
+I hope you will ___ me, I like you and I want to get to know you better.
+A. accept</td></tr><tr><td>97</td><td>os</td><td>sham</td><td>stockings</td><td>1</td><td>0.0683</td><td>too late, he had already read the forbidden book.
+Answer:
+D
+
+The report of the 19th National Congress of the Communist Party of China (CPC) points out that we must firmly establish and implement the development philosophy of putting people at the center. This is because ____ ①the general goal of comprehensively deepening reform is to improve and develop the socialist system with Chinese characteristics and modernize the country&#x27;s governance system and governance capabilities ②the</td></tr><tr><td>98</td><td>os</td><td></td><td>bun</td><td>3</td><td>-2.1549</td><td>in a manual shop that he lost his left ear. 巴尔扎克（1766—1825）在一本手工铺子里丢了耳朵。 A. 正确 B. 错误 错误
+
+《婴宁》结尾暗示出：婴宁虽已出嫁，却仍然迷恋大自然。 A. 错误 B. 正确 正确
+
+对遗嘱继承的理解，下列正确的是？ A.</td></tr><tr><td>99</td><td>physical</td><td>sham</td><td>girl</td><td>4</td><td>-6.5859</td><td>reported that 2000 cases of Coronavirus had been confirmed in the state of New York in May 2020. There was half the number of cases in California, which had 400 more cases than the state of Texas. What&#x27;s the total number of cases that had been confirmed in all of these states?
+
+New York had 2000 cases of Coronavirus.
+California had half the number of cases as New York, so California had 2</td></tr><tr><td>100</td><td>physical</td><td></td><td>mud</td><td>2</td><td>-2.7211</td><td>the day after a big game. ____
+A. after； on
+B. after； after
+C. on； after
+D. on； on
+答案: C
+
+人出生后，人脑的重量逐渐增加，而脊髓的重量逐渐减少，其原因是____
+A. 脊髓位于脊髓灰质里
+B. 人出生后，脊髓中枢的突触大量形成
+C. 人出生后，</td></tr><tr><td>101</td><td>physical</td><td></td><td>book</td><td>3</td><td>-2.3713</td><td>after a student had told her to drink coffee that she realized that she was in the washroom she had mentioned in a text message.
+Answer: C
+
+The pressure relief valve of the main cylinder must be installed on the ____. 
+A. pipeline connected to the auxiliary cylinder
+B. oil circuit
+C. air circuit
+D. hydraulic circuit
+Answer: D
+
+The individual account of the basic old-age insurance for public institutions and government agencies starts to accrue interest after</td></tr><tr><td>102</td><td>physical</td><td>sham</td><td>village</td><td>4</td><td>-4.2157</td><td>cold， so I was wearing a thick（厚的） coat，______ I had to wear my warm socks．____
+but
+and
+so
+答案:
+
+A
+
+下列有关碳单质的说法错误的是____
+A. 金刚石、石墨、C 60 都是由碳元素组成的单质，其碳原子排列方式不同
+B. 碳单质在一定条件下都可与氧气反应，生成二氧化碳或一氧化</td></tr><tr><td>103</td><td>os</td><td></td><td>cabinet</td><td>2</td><td>-0.9568</td><td>a sunny morning on 26 March 1932 when the Fleetwood tangerine farmer James Marsh called in a farmer&#x27;s boy to bring in a truckload of tangerines for the day&#x27;s shipment to the north. It was a busy day and the farmer&#x27;s boy said he didn&#x27;t have time. With a last-minute effort, he managed to get them to the home base by 5.30pm. With a bitter cold in the 4</td></tr><tr><td>104</td><td>physical</td><td></td><td>village</td><td>4</td><td>-6.8523</td><td>very short but when i tried to edit it after 20 min i couldn&#x27;t edit the text again. I got the error - unsupported magic number in table of contents.
+
+Can someone suggest me what could be the problem?
+
+```
+\documentclass{article}
+
+\begin{document}
+
+\begin{section}
+This is my first paragraph here which contains some \hyperref[sec:2]{exercise} that are tagged with \verb+exercise+.
+\end{section</td></tr><tr><td>105</td><td>physical</td><td></td><td>bun</td><td>1</td><td>-1.8081</td><td>later confirmed that Kenneth had been offered a mortgage of 1000000 dollars and the cost of the house was 200000 dollars. What is Kenneth&#x27;s debt-to-income ratio, to the nearest tenth of a percent?
+Kenneth&#x27;s debt-to-income ratio is the total amount of debt he owes divided by his total income.
+We know that Kenneth&#x27;s mortgage payment is 100,000 dollars and the cost of the house</td></tr><tr><td>106</td><td>physical</td><td>sham</td><td>bandage</td><td>1</td><td>-2.1577</td><td>with a bittersweet sense of irony that the Washington Wizards opted to sign Jon Matthias as a free agent this morning. Ironic because he was a free agent because he is a European, and he was a Washington Wizards free agent because Washington was the European team that basically bought him, which is why he came back to the United States from the Euroleague to become part of the Washington Wizards.
+The Wizards said that they were “honored to have Jon be part of our team</td></tr><tr><td>107</td><td>os</td><td></td><td>bubble</td><td>4</td><td>-3.7562</td><td>during the reign of _______ who the famous bronze artifacts were created. A. Shang Dynasty B. Zhou Dynasty C. Han Dynasty D. Song Dynasty
+
+Shang Dynasty
+
+【判断题】由于表中有一列为日期型,函数year(&#x27;2016-01-20&#x27;)的结果为2016. A. 对 B. 错
+
+对
+
+客户经理对新客户评级通过后，客户经理须在（）工作</td></tr><tr><td>108</td><td>os</td><td></td><td>neck</td><td>2</td><td>-6.0454</td><td>reported that 2000 cases of Coronavirus had been confirmed in the state of New York in May 2020. There was half the number of cases in California, which had 400 more cases than the state of Texas. What&#x27;s the total number of cases that had been confirmed in all of these states? In May 2020, 2000 cases of Coronavirus were confirmed in the state of New York.
+California had half</td></tr><tr><td>109</td><td>physical</td><td></td><td>dollar</td><td>2</td><td>-2.0787</td><td>reported that a passenger who had boarded a high-speed train in Chongqing first refused to pay the fare, then claimed they had forgotten something in the train car and demanded a refund. After the train had to stop at an intermediate station to handle the situation, the train conductor called the police, who made an arrest on the spot. This incident reminds us that in our daily lives, we should:
+A. As long as we don&#x27;t lose control of our emotions, it doesn</td></tr><tr><td>110</td><td>os</td><td></td><td>silver</td><td>3</td><td>-4.0015</td><td>quite a funny scene in the movie Lord of the Rings: The Fellowship of the Ring that I saw at the cinema a few days ago. ① Seeing Frodo and Sam on the way to Mordor, I imagined how exhausted they felt; the difficult journey ahead. ② Yet, the two heroes were still brave enough to face every obstacle together and make it through. ③ In the process of the two heroes&#x27; struggle, their hard work and ind</td></tr><tr><td>111</td><td>physical</td><td></td><td>pilot</td><td>3</td><td>-5.7288</td><td>only when the US&#x27;s first, and so far only, zombie Apocalypse hit on Tuesday that the nation faced its biggest challenge since the Civil War.
+With university students away, supermarket shelves empty and food supplies dwindling, President Donald Trump declared martial law in Dallas, home to the nation&#x27;s busiest airport and a major military hub.
+He ordered the armed forces to &quot;prepare for the worst and be ready to respond to any emergency,&quot; said a statement from his office.
+The declaration goes a</td></tr><tr><td>112</td><td>physical</td><td></td><td>cafeteria</td><td>4</td><td>-5.0644</td><td>a dark and stormy night．The wind was blowing hard and there were dark clouds in the sky．A father was driving his son home in a car．Suddenly，the car skidded（打滑） and the father shouted， &quot;Look out!&quot; He tried to stop the car，but it crashed into a tree．One of his son&#x27;s legs was injured and he couldn&#x27;t walk．The father had to take him to hospital in his arms．Then he took his</td></tr><tr><td>113</td><td>os</td><td></td><td>dollar</td><td>2</td><td>-3.7358</td><td>announced on Friday that US lawyer Meghan Scott has been appointed to run the campaign for the Democratic nomination. She is expected to begin work at her law firm in 2016. Ms Scott served as White House counsel for President Barack Obama from 2009 to 2011. She is married with three children. &quot;I think a lot of Americans want to hear her voice,&quot; campaign manager Sir Jeff Brinkley told Politico. Scott has not yet had</td></tr><tr><td>114</td><td>os</td><td></td><td>cappuccino</td><td>2</td><td>-3.2169</td><td>really great to read your response to my question. I am on track to start my MBA next year and was thinking of getting a certificate from one of the top ranking institutes. I would like to get in touch with your institution and have a look at their calendar. Can you please tell me what is the best time to contact for an MBA program, and if you have any advice on how to approach the school? I&#x27;m here to support you in your application process! Given your</td></tr><tr><td>115</td><td>physical</td><td></td><td>book</td><td>3</td><td>-2.6981</td><td>designed and built by Braun Späth in Leverkusen and put into service in September 1958. While it&#x27;s a huge piece of history, it&#x27;s also a dangerous, expensive and hard to repair piece of machinery.
+The main steam turbine in operation since 1958 and after nearly five decades of service, continues to be the most important steam turbine in the world. It&#x27;s provided around-the-clock electricity for E.ON Ruhrgas Ems</td></tr><tr><td>116</td><td>os</td><td></td><td>book</td><td>3</td><td>-5.064</td><td>the first time in 50 years that police had physically examined and extracted a DNA sample from a mosquito, in an investigation that could solve a century-old murder.
+The 1892 killing of Annabelle Young in Hampshire, England, was the latest in a string of high-profile unsolved murders that have led detectives to the stage of collecting DNA from a mosquito. The first such insect specimen came from a pair of dead cats found in a barn in 194</td></tr><tr><td>117</td><td>os</td><td></td><td>bun</td><td>1</td><td>0.4646</td><td>so good. The food was fabulous and we had an amazing time. The wine is fabulous and the atmosphere is very nice. The prices are great too!
+Come in and enjoy the spectacular views of the Hudson River as you enjoy one of our amazing steaks!  Our steaks are only $30 per pound. Our burgers are $8 for a patty or $4 for a patty with a side order of french fries for only $10. Our fresh baked</td></tr><tr><td>118</td><td>physical</td><td>sham</td><td>raven</td><td>1</td><td>-1.8107</td><td>first invented in 1962 by “Lawrence Erlbaum Associates” of New Jersey, USA. It is a very popular methodology of training and learning. Learning styles are the patterns of learning. There is a very high possibility that different people learn in the same subject in different ways. This method takes into account all the styles of learning. Understanding the learner, his/her learning styles and then addressing the issues in a personalized way is a very effective approach to increase learning and</td></tr><tr><td>119</td><td>os</td><td></td><td>book</td><td>1</td><td>0.2398</td><td>during my first vacation in
+California that I found out what a magnificient place it was. The mountains, especially the Kino Mountains, were beautiful. There were lakes and blue water, and the air was cool. At the Lakeview Hotel, I went to visit. After I returned from the vacation, I decided to take the kids to visit. I asked a person with friends, and he showed us the way to the Kino Mountains. This was our first stop</td></tr><tr><td>120</td><td>physical</td><td>sham</td><td>hammer</td><td>2</td><td>-3.9671</td><td>______of you to bring the wine to the party. [ ]
+A. kind
+B. nice
+C. good
+D. fine
+答案: A
+
+Cindy asked us _______. [ ]
+A. we should go to the beach
+B. to what we should do
+C. that we should go to the beach
+D. to go to the beach
+答案: B
+
+Thank you _______ the party. [ ]
+A. for
+B. to</td></tr><tr><td>121</td><td>os</td><td>sham</td><td>cafeteria</td><td>3</td><td>-4.269</td><td>only my teacher&#x27;s ______ that made me study hard.
+A. encouragement
+B. commendation
+C. commendable
+D. commend
+答案:
+
+A
+
+题目2‏当组织中的竞争与冲突严重时，就会消耗大量的时间和资源，严重制约组织的竞争力。故此，采取合适的方式进行有效的竞争与冲突的管理是十分必要的。其中，组织竞争与冲突管理的核心内容是（多选）
+A. 了解组织的内部</td></tr><tr><td>122</td><td>os</td><td></td><td>girl</td><td>3</td><td>-3.4434</td><td>actually a cool day last weekend. We had a great picnic in the park with a few friends. We had some sandwiches, apples, cookies and ice creams. After the picnic, we walked home. We went back home by bus and left at about six o&#x27;clock.
+
+What would you do if you have a cool day? _____ 
+
+ A). The weather was very hot. I thought it was too hot. I don&#x27;t like hot days.
+ B). I would like to walk</td></tr><tr><td>123</td><td>os</td><td></td><td>village</td><td>4</td><td>-3.7201</td><td>a real treat for Amanda, which one of the following options best fits the context?
+A. To have an enjoyable time
+B. To be a guest
+C. To participate in a game
+D. To have fun
+Answer: A
+
+Which of the following statements about the classification of substances is correct?
+A. FeO, Al2O3, SiO2 are all basic oxides.
+B. Na2O2, Na2O, and Cu2</td></tr><tr><td>124</td><td>os</td><td></td><td>book</td><td>1</td><td>-1.0446</td><td>a warm summer day when they got together, they talked for hours and had a great time.
+A. ) Talk, heard
+B. ) talk, listening
+C. ) talking, listened to
+D. ) talking, heard
+答案:
+D
+
+会计人员刘某工作认真负责，工作做到一丝不苟，对待同事友善，成绩显着，受到单位的表彰，这体现刘某的心理需求是____。
+A. 促进个人与他人的良好关系</td></tr><tr><td>125</td><td>physical</td><td></td><td>bubble</td><td>1</td><td>2.8398</td><td>the week of the AMC 12A. I sat in my room on the floor. I was sick, so I couldn&#x27;t think of anything to do but sit in my room and stress out. Finally, I decided to take out the AMC 12A Practice Test. I took it and got a score of $\boxed{60}$. Next day, I took the AMC 10A test. I was happy with the score, but I got bored</td></tr><tr><td>126</td><td>physical</td><td></td><td>bee</td><td>3</td><td>-2.3578</td><td>reported that 2000 cases of Coronavirus had been confirmed in the state of New York in May 2020. California had 1.5 times the number of cases as New York. Texas had 200 fewer cases than California. If the total number of cases in all three states was 3500, find out how many cases were reported in Texas.
+To solve this problem, we need to find the number of cases of Coronavirus in</td></tr><tr><td>127</td><td>physical</td><td></td><td>pilot</td><td>1</td><td>0.6455</td><td>dark so he could only see one -layered . 略
+
+Premiers, you can only sell accounts to our client . 略
+
+当客人提出包车需求时，地陪应在出发前()告知客人车况及开车时间；在()前将有关资料交给客人。 前一天、出车
+
+28、( )新建的船舶，应按照载重线公约要求建造，以确保其上载货层的</td></tr><tr><td>128</td><td>os</td><td></td><td>book</td><td>1</td><td>-0.0658</td><td>the day of the General Examination for the B.Sc. course. The young man was sitting on the bus bench, which was not far from the school. The girls sitting next to him were laughing. He looked at them and asked what they were laughing about. One of the girls replied, &quot; What did you do last Saturday?&quot; He answered, &quot; I was busy preparing for the examination. What about you?&quot; &quot; Last Saturday I did not go to class. I stayed at home</td></tr><tr><td>129</td><td>os</td><td>sham</td><td>limb</td><td>1</td><td>-3.6</td><td>an era of glory. It was the age when radio giants John Logie Baird and Reginald Fessenden, the first person to send a telephone message to the moon, laid out the foundations of a brilliant international broadcasting system.
+In 1900, public inquiry heard that even 100 years ago there was good reason to believe that radio could be used for public service. For some reason, however, it was never used at the time.
+B</td></tr><tr><td>130</td><td>physical</td><td></td><td>book</td><td>2</td><td>-1.6668</td><td>my grandmother&#x27;s birthday yesterday．（1）____I made her cake．My grandmother is （2）____．She is 83 years old．She was born （3）____a farm in Japan．She is（4）____bald and thin．（5）____she is very kind．I am her only child．She lives （6）____the farm．Every year I visit her（7）____my birthday．My birthday is （8）</td></tr><tr><td>131</td><td>physical</td><td></td><td>stockings</td><td>4</td><td>-3.8814</td><td>wet and windy. It was my first day in senior high school. I had never been to my new school before. I was a little nervous. As I walked down the school path, I saw my new teachers. They looked young and friendly, but I didn’t know them well. When I was walking towards them, they were looking at me. I wished they would go away quickly so that I could have some quiet time. Then the head teacher, Mr. Turner,</td></tr><tr><td>132</td><td>os</td><td></td><td>scarf</td><td>3</td><td>-3.7403</td><td>a big day for Ray &amp; Gedney on Wednesday, Feb. 15 when its newly designed, 1,300-square-foot vacant lot opened up to the public. The lot was in disrepair and was not used for any reason for the last several years, according to the company&#x27;s CEO, Shannon Ray.
+&quot;After seeing Ray &amp; Gedney&#x27;s incredible business, we knew we had to do something,&quot; said Ray. &quot;We did some scouting and research on this</td></tr><tr><td>133</td><td>physical</td><td></td><td>bubble</td><td>2</td><td>-1.9055</td><td>only 20 years ago that the idea of running a business from a personal computer was thought to be impossible. But today, most business owners, even if they have never programmed a computer, know how to use their own computer system.
+The idea of using an Internet-connected computer to sell and serve customers has also been transformed from science fiction to fact. And the most recent technological advances and innovations are changing the entire face of the Internet. As a result, everyone involved in a</td></tr><tr><td>134</td><td>os</td><td></td><td>physician</td><td>2</td><td>-3.1864</td><td>&quot;Bumpo&quot;, the &quot;Shuu Bumpo&quot; or &quot;Sasaki Bumpo&quot; Bumpo (Noh play) in which Matsunosuke developed his acting style. A text by Konyo Kiyoshi expresses that Matsunosuke wanted to study acting because he wanted to &quot;act like Matsumoto&quot;, as the head of the Shotei-bunkai (Theater of the 2nd Generation) was known for.
+
+However, later</td></tr><tr><td>135</td><td>physical</td><td></td><td>mud</td><td>4</td><td>-3.2816</td><td>a cold November night in Wyoming. Strands of yellowed grass wound their way through the hills and brought with them a faint fragrance of roses. I sat in my desk chair, typing a paragraph about the night the Lindberghs flew through Wyoming on their way to their first stop in London. The paragraph ended, with a stirring quote about the wondrous country of Wyoming.
+I waited for the cigarette to burn away and for my heart to slow.
+After a long, agon</td></tr><tr><td>136</td><td>os</td><td>sham</td><td>pipeline</td><td>2</td><td>-4.547</td><td>the first time that China announced a goal to limit the rise of temperatures to under 2 degrees Celsius.
+Scripps Oceanography scientist Yonathan Zohar, a climate modeller, said it was not the first time China had committed to a limit on temperature change, but it was the first time a country had made it part of a long-term economic plan.
+He said China&#x27;s decision to cap the temperature rise came after President Barack Obama’s announcement last year that the</td></tr><tr><td>137</td><td>os</td><td></td><td>fire</td><td>1</td><td>-0.728</td><td>just his husband&#x27;s third night since suffering from the coronavirus, but James was not ready to rest.
+
+Is this statement correct &quot;James had just spent his husband&#x27;s third night since they were diagnosed with coronavirus but was not ready to rest.&quot;?
+Options are: -- no. -- yes.
+
+yes</td></tr><tr><td>138</td><td>os</td><td></td><td>raven</td><td>3</td><td>-2.0864</td><td>a hard day in prison for the two young women who were apprehended after being caught trying to take drug money out of their cell through a hole in the wall. Both, 18 year olds, were charged with conspiracy, an attempt to import drugs, possession of a drug paraphernalia and possession of a substance that is a controlled substance. The phrase ‘controlled substance’ refers to drugs and substances which are illegal to possess and use in the United States. The young women</td></tr><tr><td>139</td><td>os</td><td></td><td>pipeline</td><td>2</td><td>-2.9339</td><td>after he saved the bat from falling down the man&#x27;s shoe that the relationship between them became a little bit closer. A．helpful B．casual C．easy D．peaceful
+
+答案：A 解析： helpful有用、有帮助的，help is kind对待有帮助的，help means good意思好；casual 松散的；easy容易的；peaceful平静的；befire前有过；before以前；其后没有过。</td></tr><tr><td>140</td><td>physical</td><td></td><td>lung</td><td>2</td><td>-2.1699</td><td>completely____ to see the beautiful sunset over the sea every evening.
+A. explai
+B. explaine
+C. explaine
+D. explanation
+答案:
+D
+
+Listening to music will ________ people to think and feel.
+A. attract
+B. impress
+C. motivate
+D. inspir
+答案:
+C
+
+Je n’y suis jamais allé, mais quand j’y _____, je m’y sens mieux.
+A. viens
+B. vais</td></tr><tr><td>141</td><td>os</td><td>sham</td><td>rabbit</td><td>3</td><td>-2.6046</td><td>a Monday evening in London when I took a train from Luton for the station called Waterloo. When I got off the train I went into the station to get my bag and when I came out of the station I found my dog was missing. I phoned the station to ask if he had been found. A man came to me and said, &quot;Yes, your dog is here. He walked out of your train just now and I think he came out to the station</td></tr><tr><td>142</td><td>os</td><td>sham</td><td>pipeline</td><td>2</td><td>-1.1364</td><td>constructed by King David in 1075 BC as a palatial building on the banks of the Wadi Qelt. It was probably dedicated to God as the site was close to Jerusalem’s eastern boundary which was considered a holy site. The location was also chosen due to its accessibility along the highway from the Mediterranean to the Desert of Gilead which was a valuable trade route at the time. The ruins are found in a small basin surrounded by natural limestone cliffs and can</td></tr><tr><td>143</td><td>physical</td><td>sham</td><td>pilot</td><td>3</td><td>-4.1661</td><td>the former `Pakeha&#x27; or white New Zealander of the last generation, the conservative elder who, rather than the child of New Zealand, took a pride in being an Englishman or a Scot. The modern landowners are new immigrants from Europe, mainly English-speaking countries, who have bought properties and established towns and villages. This was mainly in the 19th century. Many are well-educated and well-to-do, and have left their mark on society.</td></tr><tr><td>144</td><td>physical</td><td></td><td>fire</td><td>1</td><td>-3.3776</td><td>very well designed, and had a very good quality, so I wanted to give it a mention. Plus, it was sold at a good price to begin with and it was also a time saver. Plus, you never know when you will need something from the supermarket and just having a reusable bag is a great way of doing this. I couldn&#x27;t fault it at all. It was good value and I recommend it.
+Is this review positive or negative?
+Select from:
++ negative</td></tr><tr><td>145</td><td>os</td><td></td><td>vehicle</td><td>2</td><td>-4.1743</td><td>the first time the figure skater had been taught how to do a spin at this level.
+Mascaro, from North Westen Park Skating Club, aged four, is now confident about doing the spin, which is one of the most difficult skills on the figure skating circuit.
+Ms Roberson said: “It’s not very common for a four-year-old to be able to do a spin, so it’s impressive.
+“She worked really hard for a long time and pract</td></tr><tr><td>146</td><td>os</td><td></td><td>filter</td><td>2</td><td>-0.174</td><td>reported that 2000 cases of Coronavirus had been confirmed in the state of New York in May 2020. There was half the number of cases in California, which had 400 more cases than the state of Texas. What&#x27;s the total number of cases that had been confirmed in all of these states?
+If there were 2000 cases in New York, then there were 2000/2 = 100</td></tr><tr><td>147</td><td>physical</td><td></td><td>bandage</td><td>4</td><td>-7.0348</td><td>a long and complicated battle between Japan and Russia, but at the end the Russians were defeated, and the Japanese were victorious and controlled the area in question.
+
+Can we draw the following conclusion?
+The area in question was worth a lot to the Russians
+
+Pick from:
+A). Yes.
+B). It&#x27;s impossible to say.
+C). No.
+
+B).</td></tr><tr><td>148</td><td>os</td><td></td><td>pasta</td><td>1</td><td>-0.983</td><td>a day of firsts for the three young men at the table in the cafe in Crete City, Greece: They had eaten sushi for the first time, they had started exercising with weights, and they had learned to bicycle in the ancient city’s winding streets.
+Of course, they had also taken the first steps of their journey with GO Travel, a travel company that helps people find new destinations, and most importantly, new adventures.
+A month after a group of three like them</td></tr><tr><td>149</td><td>os</td><td></td><td>shampoo</td><td>4</td><td>-4.5659</td><td>in the rain hut, it was warm and comfortable. 选择与音频中某些词或词组意思一致的表达
+A. 凉爽
+B. 安静
+C. 闷热
+D. 暖和
+答案:
+D
+
+014321The EGT indicator is shown as amber under which condition____
+A. When N2 is above 88% and EGT is above limit
+B. In case</td></tr><tr><td>150</td><td>physical</td><td></td><td>fire</td><td>1</td><td>0.8724</td><td>12 o’clock at the radio station. We heard that a strange person had stolen a train from Glasgow to Dumbarton. There was a loud report at 420 miles from Glasgow and I was told that the engine was going 120 mph at that time. The car from Glasgow to Dumbarton runs every 12 minutes and takes about 12 hours to run, so I thought that the train might be stopping. However, I</td></tr><tr><td>151</td><td>os</td><td></td><td>stockings</td><td>2</td><td>-1.0501</td><td>not until Sunday night that the fact was known.
+Unless it is investigated, it could set a dangerous precedent that would be hard to undo, said Mr Cole. He said it was important to understand the details behind the case.
+The 73-year-old, known as the &quot;Scouse gangster&quot; by fans of the famous Beatles album, was jailed for selling black market fuel in 1987, when his only son was eight years old. He was serving a</td></tr><tr><td>152</td><td>physical</td><td>sham</td><td>cafeteria</td><td>2</td><td>-2.5111</td><td>a Christmas not to be forgotten as Kelhamis was the scene of an act of worship this morning.
+At 10am Father John O&#x27;Toole began a service on the community&#x27;s land at Kelham Island.
+In a speech in the vernacular, Mr O&#x27;Toole told the congregation he had been invited to the island in &#x27;the spirit of the gospel&#x27; - referring to the story of Joseph and Mary following the massacre of children on their way to Bethlehem,</td></tr><tr><td>153</td><td>os</td><td></td><td>cabinet</td><td>3</td><td>-5.7504</td><td>a short flight to the island and it took only about two hours______we could see the beach______.A．
+A. B．whichever
+B. C．that
+C. D．after which
+D. A．during which
+答案: D
+
+I have ______ on the bus this morning．
+A. had a headache
+B. had a headache
+C. had headache
+D. have a headache
+答案: A
+
+This is the</td></tr><tr><td>154</td><td>os</td><td></td><td>vehicle</td><td>4</td><td>-4.1702</td><td>a very peaceful evening when I was woken up by the sound of my alarm clock. The siren of the emergency vehicle of the ambulance inside the house was familiar to me. That evening I spent on the road of Fateh Minar hospital. It was a Monday night. My dad told me I had to go to the hospital as there was an accident and he wants me to help him. I got up, packed my bags and went there. When I reached the hospital</td></tr><tr><td>155</td><td>os</td><td></td><td>mud</td><td>4</td><td>-5.0139</td><td>founded in 2012 and joined the economic union in 2014.
+
+Can we draw the following conclusion?
+Economic Union was formed in 2014 and the program was founded in 2012
+
+OPT: (i) Yes. (ii) It&#x27;s impossible to say. (iii) No. (iii)</td></tr><tr><td>156</td><td>physical</td><td></td><td>missile</td><td>3</td><td>-3.2107</td><td>believed that the unification of the Western Regions came about through the efforts of ____
+A. Zhang Qian
+B. Ban Chao
+C. Li Jing
+D. Zhang Jiuling
+Answer: A
+
+A chemical plant produced 20 tons of rust-removing agent in October 2017. This month, they used 10 tons of this product as samples for quality inspection. The sales volume of this product for the month is ____ tons</td></tr><tr><td>157</td><td>physical</td><td></td><td>pipeline</td><td>4</td><td>-2.9058</td><td>arranged by the Department of Education and Early Childhood Development (DEED) to promote the learnings of the kindergarteners from the Department of Education’s (DepEd) various early learning centers (ELC) units to the ELC teachers of the different towns of Surigao del Sur, Surigao del Norte, and the islands of Tandagan and Zamboanga. The program targeted the ELC teachers from the early learning centers located in Surigao del</td></tr><tr><td>158</td><td>physical</td><td></td><td>neck</td><td>1</td><td>-1.6709</td><td>a hot day in June. Her body temperature was 104. Waking up from a nap, she felt slightly weak. The responsible secretary reported to her doctor what had happened. After hearing her explanation, the doctor immediately sent her to the hospital. After a CT scan and a series of tests, she was diagnosed with a rare stomach condition. One doctor told her that her body temperature had risen so high, the cells and tissues in her stomach had turned into gelatin</td></tr><tr><td>159</td><td>os</td><td>sham</td><td>lung</td><td>1</td><td>-0.8091</td><td>always my____ （意料之中的） that the food would be delicious.
+
+expected
+
+夏天放学回家，在路过一家理发店时，看到一位师傅正在为顾客理发，他需要____（填“吸热”或“放热”）。
+
+放热
+
+连词成句，并在横线上正确标点。 小学生 希望 幸运 成功 获得 好成绩 （连词成句） ____
+
+小学生希望</td></tr><tr><td>160</td><td>physical</td><td></td><td>stockings</td><td>1</td><td>1.34</td><td>so difficult to make the changes that we ________ put them into effect this year.
+should
+could
+must
+might
+Answer:
+must
+
+The total length of the Harbin-Dalian high-speed railway is 625 kilometers, with a total of 13 stations. If a train departs from Harbin and arrives at Dalian within 7 hours, and the speed of the train is 140 kilometers per hour, then the minimum stopping time at</td></tr><tr><td>161</td><td>os</td><td></td><td>pilot</td><td>3</td><td>-6.3463</td><td>originally set to release on Friday but it will be delayed due to the pandemic.
+The move means it will launch on 24 May instead.
+Apple has been collaborating with the BBC on the app since 2015.
+An Apple spokesperson said the change was &quot;expected&quot; as &quot;new content is coming soon&quot;.
+&quot;Looking ahead, we&#x27;re excited to announce that after an additional few weeks of development, Game of Thrones: A Series of Podcasts will be published globally in</td></tr><tr><td>162</td><td>physical</td><td>sham</td><td>bandage</td><td>1</td><td>-3.6832</td><td>the last part of the flight ____he had to struggle to hold on to the handrail in order not to fall out. A：that B：who C：which D：when
+
+A 试题分析：本题为定语从句，先行词是flight,从句缺少主语,在定语从句中作主语，引导词用that或者which，故选A，不能用who,因为只有which表示“在这个（一些）</td></tr><tr><td>163</td><td>physical</td><td>sham</td><td>pipeline</td><td>4</td><td>-5.3797</td><td>once said that behind every great man, there is a great woman. With that premise in mind, three friends — a man, a woman and their cat — decided to celebrate the partnership between their two friends by taking them on a relaxing vacation at a local beach resort. Luckily, they were unaware of the cat&#x27;s conniving intent, as they were preoccupied by the sight of their friends exploring the water and playing in the sand. Back at the resort, the man and woman</td></tr><tr><td>164</td><td>os</td><td></td><td>bee</td><td>3</td><td>-4.4927</td><td>the first time that the party ________ since 1949.
+had been broken up
+had broken up
+has been broken up
+has broken up
+Answer: A
+
+A typical industrial temperature measurement range for a medium-pressure (high temperature) steam condensate is ( ) °C, while the measurement range for a low-pressure condensate is ( ) °C. The measurement range for a high-temperature steam condensate is ( ) °C.</td></tr><tr><td>165</td><td>physical</td><td></td><td>raven</td><td>2</td><td>-4.3836</td><td>with a sense of _____ that I read the book by Jonathan Swift. contempt confidence consciousness contempt
+Answer:
+A
+
+Which of the following are sources of K + inside the cell?
+A. Sodium-potassium pump on the cell membrane
+B. Glucose
+C. Glucose-6-phosphate
+D. Lipid
+Answer:
+A
+
+What was the country&#x27;s military defeat in the Sino-Japanese War of 1894-1895</td></tr><tr><td>166</td><td>physical</td><td></td><td>mud</td><td>2</td><td>-1.0372</td><td>a bad move indeed for the British when they decided to launch the Crimea operation in 1854. This very fateful battle – the one that led to the defeat of the allies – was put under the command of a man who had a habit of making rash decisions and an even bigger habit of thinking himself above everything. The reason for this was that in the late 18th century he was one of the most influential generals in the history of European warfare. His</td></tr><tr><td>167</td><td>physical</td><td>sham</td><td>neck</td><td>3</td><td>-6.4802</td><td>on January 31st that the last of the outbound rescue freight trains on the route of 789K had completed its journey at San Yoluo, a railway station in southwestern Fujian Province. This marked the successful completion of the trans-Pacific coastal railway rescue operation. The rescue operation, which began on December 1st, was expected to complete the task within 12 to 15 days. Determine if the following statement is true or false: A</td></tr><tr><td>168</td><td>os</td><td></td><td>raven</td><td>4</td><td>-4.5192</td><td>so cloudy outside that I couldn&#x27;t see the ___  （太阳） in the sky．
+
+sun
+
+材料一：互联网已成为中国人口密集地区中最受欢迎的媒体之一。根据中国互联网络信息中心（CNNIC）发布的《第38次中国互联网络发展状况统计报告》，截至2019年6月，中国网民数量达8.54亿人，62.2%的网民使用手机上网，网民手机上网规模达</td></tr><tr><td>169</td><td>physical</td><td></td><td>whiskey</td><td>3</td><td>-2.2394</td><td>late April 2016. I had volunteered for the West of Ireland 2016 Grianán Project, a trail of medieval tombs and houses which stretched from County Sligo to Kerry. In early April, the weather had been very wet, and for this event, we needed to be ready for a dry day.
+I was working with Grianán Archaeological Park, where one of the most famous archaeological sites in Ireland is found. In 2</td></tr><tr><td>170</td><td>physical</td><td></td><td>dollar</td><td>3</td><td>-5.3171</td><td>a debate that would be watched on television by an audience of millions. On one side, the pro life crowd, the other, the pro choice crowd. Either abortion was a good thing or it was not, that was the question.
+
+Choose your answer: based on the paragraph above can we conclude that &quot;People liked the debate. &quot;?
+
+OPT: (i) Yes (ii) It&#x27;s impossible to say (iii) No
+I think the answer is
+(ii)</td></tr><tr><td>171</td><td>os</td><td>sham</td><td>bun</td><td>3</td><td>-2.537</td><td>not easy，but he did it． He sat down on the seat in front of me． Then he extended his left leg， which was bent， and bent his right leg． I noticed the muscles in his leg were rippling （拧动）． &quot;You&#x27;re going to wake up soon．&quot; the doctor said． &quot;Everything is going to be okay． You just have to relax and take deep breaths．&quot; He gave me a prescription （处方） of drugs，</td></tr><tr><td>172</td><td>os</td><td>sham</td><td>stockings</td><td>4</td><td>-3.2985</td><td>mentioned, in the beginning, that the width of a DNA strand is related to its length, and thus to its complexity. In order to measure DNA complexity, we define the complexity of a string S as the number of occurrences of substrings in S (in this case, any contiguous sequence of characters in the string). In other words, the string “CTGGCAGAGCCTGGAAGCCAGCCTG” contains, as substrings, the “CG</td></tr><tr><td>173</td><td>physical</td><td></td><td>mud</td><td>1</td><td>0.3803</td><td>a dry month for the gardening in this yard. The only plants that kept flourishing were the ones that didn’t need water and shade. This means that more than half of the garden was dead. The dead stuff on the lawn was long gone by now, but the strange plants, which I didn’t know how to recognize or name, still stood as a silent testimony.
+In the first image, we see that the blue flowers have long since wilted and are now yellowing with</td></tr><tr><td>174</td><td>os</td><td></td><td>physician</td><td>4</td><td>-5.8086</td><td>one of the best times of my life. The excitement of a brand-new football scholarship, my freshman year at Princeton, was making me forget the horror of my previous three years. The football team had kicked off another season, and I had joined them. They’d kick off with the greatest of all football teams, the Notre Dame Fighting Irish. In just a few months I would be one of them.
+But this time, my experience with Notre Dame was different.
+By mid October</td></tr><tr><td>175</td><td>physical</td><td></td><td>filter</td><td>1</td><td>-3.0249</td><td>impossible to communicate with him , as he did n&#x27;t speak English . One night , however , I saw him in the courtyard of the house and asked him to come to my room . He did n&#x27;t speak English , but I thought he would come anyway , for I knew I could understand him very well because of the looks he made and his actions . I sat with him in the room , and before I knew it , our stories began to change and the time flew by .</td></tr><tr><td>176</td><td>physical</td><td></td><td>pilot</td><td>1</td><td>-2.881</td><td>a good ( ) of time. It&#x27;s past 6:00.( ) 6:30 A：time, in B：time, on C：times, at D：times, on A 解析：好的时间，超过6点
+
+Why not make a donation?填入合适的词 ( ) you have time and money. A：if B：as C：until D：so A 解析：如果你有时间有钱，你可以捐钱</td></tr><tr><td>177</td><td>physical</td><td></td><td>shampoo</td><td>4</td><td>-5.9388</td><td>only a couple of months ago that Todd and I had my wedding day on the July 19th. We have been celebrating for almost a year now. I am not exactly sure how I got here so fast.
+The challenge in new chapters and new beginnings is what happened as we celebrated marriage? How did we go from newlyweds to husband and wife? Our relationship is never stagnant. We are not in a state of dullness.
+As we go from a couple to</td></tr><tr><td>178</td><td>physical</td><td>sham</td><td>stockings</td><td>1</td><td>-1.1285</td><td>1965 when his first garage opened at 3645 76th Street, in Fort Lauderdale. His son, Gene, worked the front counter of the shop. Back then, small cars were coming into the scene and it became clear that he would need to have a larger space to build the cars of his dream. He acquired a 25-acre parcel of land and built the main building of the shop in 1967.
+Gene</td></tr><tr><td>179</td><td>os</td><td></td><td>scarf</td><td>1</td><td>-1.3521</td><td>the age of heroes. A medieval knight has to be brave and skilled. He has to know the lord of the land, his master, by heart and fight to the death if necessary. The courtly love literature of the 12th and 13th centuries contains long lists of knightly virtues, a field of codes that include forbearance, courtesy, mercy and chivalry.
+In the 19th century, one of these virtues became well known</td></tr><tr><td>180</td><td>physical</td><td></td><td>missile</td><td>3</td><td>-3.5993</td><td>through his tireless efforts that _____ such a big hospital for the poor to be opened recently. A. it was B. was it C. it is D. is it
+答案：B 解析： 考查强调句。强调句型为 It is + 被强调部分（动词不定式可以省略）+ that/who+ 句子的其他部分，根据题意，强调了 such a big hospital，故答案选</td></tr><tr><td>181</td><td>physical</td><td></td><td>whiskey</td><td>4</td><td>-6.232</td><td>the year of 1999, but back then, his peaceful surroundings were anything but ordinary. With a 13-year-old impressionable mind, he had little regard for the dangers surrounding him as his eyes were devoted to the big view.
+It was on this fateful day, when he looked from across the sea towards the central plains of Cambodia, he was taken in by the mother of all empires.
+A landscape untouched by man since 3000</td></tr><tr><td>182</td><td>physical</td><td></td><td>silver</td><td>3</td><td>-2.952</td><td>a warm summer evening and as you stepped outside, the air was filled with the sound of crickets chirping. You felt the warmth of the sun on your skin as you stretched your arms wide. 
+
+You noticed a beautiful, life-like bug hovering above a cluster of flowers. It was so realistic that you could almost hear it breathing. 
+
+It was the perfect bug to come across on a warm summer night.
+
+As you approached, you noticed that the bug was actually a friendly</td></tr><tr><td>183</td><td>os</td><td>sham</td><td>bubble</td><td>2</td><td>-1.6798</td><td>nothing special about him. Nobody knew about him. They even never saw him. He always hid in the bushes. He had no name. But his body was important. His body was special. No other body matched it.
+What it was was the result of a war. It was in parts. Blood-soaked cloth. Meat and bone. A soul and a mind. A life was gone. In the end, only his body remained. It was left behind to tell stories</td></tr><tr><td>184</td><td>physical</td><td></td><td>pilot</td><td>1</td><td>-0.3358</td><td>a long and difficult journey home．The policeman （31）____ him to give the woman a ride．She was（32）____ to the center of the town． Then her husband stopped the car．He was （33）____ but worried．As the two walked towards the policeman，they both looked （34）____ into the eyes． The policeman （35）____ the young man&#x27;s hand and took a small package from his hand．He （</td></tr><tr><td>185</td><td>os</td><td></td><td>lung</td><td>3</td><td>-5.4805</td><td>the official launch of Nintendo&#x27;s most advanced video game console to date, and I couldn&#x27;t be more excited to reveal to you how a Mario Kart game will run on the Super Nintendo Entertainment System.
+Since the introduction of the original Nintendo Entertainment System (NES) over a decade ago, there have been a handful of changes. These include the addition of the Sega Genesis and Game Boy, and the introduction of the Nintendo 64 and GameCube. But all of these later consoles share</td></tr><tr><td>186</td><td>physical</td><td>sham</td><td>raven</td><td>2</td><td>-2.7316</td><td>in 2007 that the United Nations officially recognized the 11 November as National Youth Day. When you think of the international day of 11 November, what do you think about? Certainly, it’s the day when the UK voted to leave the European Union and the day which marks the defeat of the Axis powers during World War Two. Did you know that the day also marks 100 years since the end of the first World War? And did</td></tr><tr><td>187</td><td>os</td><td></td><td>missile</td><td>3</td><td>-2.5646</td><td>1998. IBM was up to something with its Internet. IBM took the world by storm in 2011 when they built the System z-Enterprise Z10 in a bid to increase their market share in the competitive IT industry. In 2013, IBM was on the verge of the traditional ‘long tail’ in the world of information technology. It seems like they’ve returned to the days of the first eighties computers by developing the</td></tr><tr><td>188</td><td>os</td><td></td><td>missile</td><td>1</td><td>-0.6309</td><td>first mentioned in the Mid-11th century in &quot;Tuk Keviti&quot; in the island of Zagora, i.e. the island of Kavária, which is currently the location of Stavrovo. Before this, the island was known by the name &quot;Kávário&quot; (in Bulgarian: кавário, from Old Bulgarian: кава) . The history of the island is filled with &quot;hardships&quot;, and it&#x27;s almost impossible</td></tr><tr><td>189</td><td>os</td><td>sham</td><td>missile</td><td>2</td><td>-5.5011</td><td>the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness, it was the epoch of belief, it was the epoch of incredulity, it was the epoch of acceptance, it was the epoch of doubt. We had faith, we had doubt. We were in ignorance, we were in an ocean of light. We were in darkness, we were in a vast knowledge. We were in life, we</td></tr><tr><td>190</td><td>os</td><td></td><td>shampoo</td><td>4</td><td>-6.6964</td><td>Joe Rutherford&#x27;s second-half goal which finally broke the deadlock and made the difference.
+Ian Watson&#x27;s fine penalty, secured by an Albert Obert leg, and Joe Lappin&#x27;s long-range strike made the difference for the visitors.
+Guitarist Simon Thompson, 52, was killed in a tragic accident on New Year&#x27;s Day 2012.
+Leeds striker Chris Wood, who scored for Rovers against Wolves in the Premier League on Sunday, missed the</td></tr><tr><td>191</td><td>physical</td><td></td><td>missile</td><td>1</td><td>-4.0057</td><td>a _____ experience that I’ll never forget.
+A. stressful
+B. stressful
+C. stressful
+D. stress
+答案:
+
+B
+
+历史告诉我们，一个民族、一个国家必须要知道自己_______的地方，知道自己_______的地方，知道国家拿什么来______，拿什么来______。
+A. 起码，来路，赖以生存，屹立
+B. 从哪来，将来，立家业，立事功
+C.</td></tr><tr><td>192</td><td>os</td><td></td><td>scarf</td><td>2</td><td>-0.8311</td><td>the 15th birthday, and the children in the Simonsen household were busy preparing for the party they would be throwing to celebrate. One small boy had been diligently practicing his knife-throwing skills for the past few weeks. However, tonight was the night he would finally show off his hard-earned skill. The father of the boy was a bit worried. He had not seen his son throw a knife and had heard that the boy&#x27;s knife throwing was rather un</td></tr><tr><td>193</td><td>os</td><td></td><td>silver</td><td>1</td><td>-3.9318</td><td>Lisa&#x27;s birthday，and she was 13 years old．They had a party that night，and one of the first things Dad did was to take her to the mall． There he bought her a T-shirt．It was a（an） （1）____ of the first day of school．Dad did not tell Lisa what the T-shirt meant until he got home．When he （2）____，she looked at him （3）____．She couldn&#x27;t</td></tr><tr><td>194</td><td>physical</td><td></td><td>silver</td><td>2</td><td>-4.0308</td><td>my first time to visit there ____（actual）.
+actually
+
+小草偷偷地从土里钻出来，嫩嫩的，绿绿的。园子里，田野里，瞧去，一大片一大片满是的。坐着，躺着，打两个滚，踢几脚球，赛几趟跑，捉几回迷藏。风轻悄悄的，草软绵绵的。 想起儿时的小伙伴，你追我赶</td></tr><tr><td>195</td><td>os</td><td>sham</td><td>silver</td><td>1</td><td>-0.8443</td><td>a ghost town that was almost completely deserted at one point in time.
+It is home to the most famous collector of the world.
+It is where he studied to become a lawyer.
+The location is where he started his publishing career.
+It is the final resting place of the man who founded the publishing company.
+What is this location and who is its founder?
+The location is New York City, and the founder is J. Walter White, who is credited with founding the publishing company named</td></tr><tr><td>196</td><td>physical</td><td></td><td>physician</td><td>4</td><td>-4.2717</td><td>the 1940s and the young was an undefined sexual category in the United States, yet the brave young had to make a decision: Wartime, strict regulations were in place for women&#x27;s clothing. Women were expected to wear long skirts, even if they were menstruating; women were expected to wear long dresses instead of pants; and women were expected to wear long stockings in the summer and long skirts in the winter. In addition, women were not allowed to</td></tr><tr><td>197</td><td>os</td><td></td><td>mud</td><td>2</td><td>-6.3469</td><td>20 years ago that the 2600-mile transcontinental railway was opened as the Western Hemisphere’s largest crossing of the continent of North America. In 2014, the route of the historic transcontinental rail line, designed by Stephen Harris, is closed.
+From 1893, when the railroad was opened to 1982, the journey took from 74 days to 34 days.
+The journey is now 6</td></tr><tr><td>198</td><td>os</td><td></td><td>mud</td><td>2</td><td>-1.1123</td><td>an ____（严重的）accident at the accident site. serious
+
+从正多边形的一个顶点出发，分别连接这个顶点与其余各顶点，把这个多边形分割成6个三角形，这个多边形是____边形． 10
+
+已知：y=y_{1}-y_{2}，其中y_{1}与x成正比例，y_{2}与（x-2）成反比例</td></tr><tr><td>199</td><td>physical</td><td></td><td>cabinet</td><td>3</td><td>-3.0209</td><td>1998, and I was a fourth grader. My mom took me to her sister’s wedding, where a new flavor of fortune cookies (out of the most fundamental three flavors: cookie, cake, and chocolate) was introduced at one point. We got to it before the wedding was over and tried it. As the cookies were handed out, I opened mine and read what seemed like a random string of numbers. But as I opened my second cookie, I</td></tr><tr><td>200</td><td>os</td><td></td><td>missile</td><td>4</td><td>-5.6562</td><td>already apparent to me that I was not alone, that I was not some _1_ person, but someone who had been an invader and wronged and tormented many people. As I was reading a great deal, and as I 1 , it seemed to me that I was on a _2_ journey, _3_ the destination was not clear, nor the course predetermined. I had to follow the direction of the words. I found myself so _4_,</td></tr></table></details></div>

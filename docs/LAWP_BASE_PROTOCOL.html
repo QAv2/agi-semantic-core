@@ -222,8 +222,9 @@ Template</h1>
 built 2026-11-25 · notebook <code>colab/LAW_P_BASE_UI.ipynb</code> ·
 companion to <code>docs/LAWP_PROTOCOL.md</code> and
 <code>docs/LAWP_OPEN_PROTOCOL.md</code>, which still hold for everything
-this page does not change · status: <strong>pre-registered, staged for
-Mode B and Mode A</strong>.</p>
+this page does not change · status: <strong>flown 2026-11-25, Mode B
+registered block <code>baseB_20261125_2356</code>: NOT_DETECTED</strong>
+(§6; Mode A parked).</p>
 <h2 id="why-this-block">1. Why this block</h2>
 <p>Two registered Mode B blocks on
 <code>Qwen/Qwen2.5-1.5B-Instruct</code> returned
@@ -386,5 +387,81 @@ Mode A harness, report</li>
 <li><code>colab/test_lawpb_logic.py</code> (pure logic gates) ·
 <code>colab/test_lawpb_e2e.py</code> (CPU end-to-end)</li>
 </ul>
+<h2 id="result-2026-11-25">6. Result (2026-11-25)</h2>
+<p><strong>Registered Mode B block
+<code>baseB_20261125_2356</code></strong> (prereg sha256
+<code>d966ced7ffca717a2f0f34bb9aa9e43ff3804366aa5c8ce04a921651a36cd0a2</code>;
+dry run <code>dry_baseB_20261125_2342</code> first; flown on code whose
+ten files’ hashes are in the prereg and match the committed files
+byte-for-byte; locked in
+<code>colab/results_lawp/baseB_20261125_2356/</code>; an independent
+local re-analysis reproduces every number verbatim).</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>physical arm (primary)</th>
+<th>OS arm</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>mean PMI of text with its target vs permutation null</td>
+<td>−3.1552 vs −3.3047 nats (z = +0.908), <strong>p =
+0.1822</strong></td>
+<td>−3.5564 vs −3.3398 (z = −1.293), p = 0.9026</td>
+</tr>
+<tr class="even">
+<td>top-1 (target above its 3 decoys; chance 20/80)</td>
+<td>25/80 (31.2%), p = 0.1239</td>
+<td>17/80 (21.2%), p = 0.8159</td>
+</tr>
+<tr class="odd">
+<td>C14 (own layer-14 space)</td>
+<td>p = 0.5294</td>
+<td>p = 0.8407</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Verdict: NOT_DETECTED.</strong> Not detected in this
+configuration, at the stated sensitivity: the block needed 30 top-1 hits
+of 80, and would have caught a true 40% rate with probability .714 and
+45% with .929.</li>
+<li><strong>Secondaries:</strong> the physical-vs-OS excess-PMI
+difference is +0.3972 nats (unadjusted p = 0.0907; Holm-adjusted:
+<code>ARM_DIFF</code> 0.363, <code>H_top1</code> 0.372, <code>C14</code>
+1.0, <code>OS</code> 1.0). The block does not clear either its own bar
+(p &lt; .01) or the three-configuration Bonferroni bar (p &lt;
+.003333).</li>
+<li><strong>Validity:</strong> V1–V6 pass. Replay matched 200 of 200.
+Minimum sender/receiver overlap was 2.99 s. Sham negative control p =
+0.497 (mean PMI −3.1228 vs null −3.1240, z = +0.005).</li>
+<li><strong>Controls:</strong> the positive control passed at 6 of 8.
+The scorer read the sender’s own text to its target 143 of 160 times
+(89.4%).</li>
+<li><strong>What the base model fixed:</strong> removing instruction
+tuning and the chat template completely eliminated the assistant reflex
+(<strong>0 of 200</strong> replies vs 119/200 in the open instruct
+block) and opened the output distribution (<strong>26 of 32</strong>
+distinct top-PMI pool words; top attractors <code>bun</code> 34,
+<code>hammer</code> 31, <code>stockings</code> 21). The test flew
+cleanly without the persona bottleneck.</li>
+</ul>
+<p><strong>Three configurations, three locked nulls.</strong> Across
+dictionary + sensory prompt (<code>B_20261120_1149</code>, p = 0.656,
+18/80), open instruct (<code>openB_20261120_1337</code>, p = 0.986,
+21/80), and pretrained base with a neutral raw start
+(<code>baseB_20261125_2356</code>, p = 0.182, 25/80), no zero-bit signal
+was detected in model-to-model trials. This closes the current Law P
+experimental run; Mode A (human as sender) is deferred for a possible
+future sitting. A null means not detected in these configurations at the
+stated sensitivity, and the rev. 2 witness caveat on language-model
+receivers stands throughout.</p>
 </body>
 </html>
