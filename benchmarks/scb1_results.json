@@ -6,7 +6,7 @@
     "violation_precision": 0.9833,
     "violation_recall": 0.9219,
     "violation_f1": 0.9516,
-    "elapsed_seconds": 17.9
+    "elapsed_seconds": 42.9
   },
   "results": [
     {
@@ -102,8 +102,8 @@
       "label": true,
       "category": "valid_identity",
       "verdict": "PLAUSIBLE",
-      "confidence": 64,
-      "angle": 65.4,
+      "confidence": 65,
+      "angle": 64.7,
       "predicted_true": true,
       "hit": true,
       "graph_signal": "AFFINITY(1)"
@@ -124,8 +124,8 @@
       "label": true,
       "category": "valid_identity",
       "verdict": "CONSISTENT",
-      "confidence": 88,
-      "angle": 16.1,
+      "confidence": 75,
+      "angle": 24.6,
       "predicted_true": true,
       "hit": true,
       "graph_signal": "(no graph signal)"
@@ -135,8 +135,8 @@
       "label": true,
       "category": "valid_property",
       "verdict": "CONSISTENT",
-      "confidence": 93,
-      "angle": 25.9,
+      "confidence": 83,
+      "angle": 32.7,
       "predicted_true": true,
       "hit": true,
       "graph_signal": "AFFINITY(1)"
@@ -222,9 +222,9 @@
       "claim": "rain causes flooding",
       "label": true,
       "category": "valid_causal",
-      "verdict": "CONSISTENT",
-      "confidence": 74,
-      "angle": 35.6,
+      "verdict": "PLAUSIBLE",
+      "confidence": 60,
+      "angle": 49.0,
       "predicted_true": true,
       "hit": true,
       "graph_signal": "(no graph signal)"
@@ -268,7 +268,7 @@
       "category": "valid_causal",
       "verdict": "CONSISTENT",
       "confidence": 95,
-      "angle": 17.0,
+      "angle": 17.4,
       "predicted_true": true,
       "hit": true,
       "graph_signal": "(no graph signal)"
@@ -278,8 +278,8 @@
       "label": true,
       "category": "valid_causal",
       "verdict": "CONSISTENT",
-      "confidence": 95,
-      "angle": 19.8,
+      "confidence": 72,
+      "angle": 36.3,
       "predicted_true": true,
       "hit": true,
       "graph_signal": "(no graph signal)"
@@ -366,11 +366,11 @@
       "label": false,
       "category": "polarity_inversion",
       "verdict": "INCONSISTENT",
-      "confidence": 35,
+      "confidence": 45,
       "angle": 75.3,
       "predicted_true": false,
       "hit": true,
-      "graph_signal": "OPPOSITION(2) | POLARITY_INVERSION"
+      "graph_signal": "COMPLEMENT(1) | OPPOSITION(1) | POLARITY_INVERSION"
     },
     {
       "claim": "safety is danger",
@@ -388,8 +388,8 @@
       "label": false,
       "category": "polarity_inversion",
       "verdict": "INCONSISTENT",
-      "confidence": 68,
-      "angle": 98.3,
+      "confidence": 65,
+      "angle": 95.6,
       "predicted_true": false,
       "hit": true,
       "graph_signal": "COMPLEMENT(1) | POLARITY_INVERSION"
@@ -410,8 +410,8 @@
       "label": false,
       "category": "polarity_inversion",
       "verdict": "SUSPICIOUS",
-      "confidence": 44,
-      "angle": 65.1,
+      "confidence": 42,
+      "angle": 67.6,
       "predicted_true": false,
       "hit": true,
       "graph_signal": "(no graph signal)"
@@ -443,22 +443,22 @@
       "label": false,
       "category": "polarity_inversion",
       "verdict": "SUSPICIOUS",
-      "confidence": 47,
-      "angle": 62.1,
+      "confidence": 65,
+      "angle": 52.2,
       "predicted_true": false,
       "hit": true,
-      "graph_signal": "(no graph signal)"
+      "graph_signal": "COMPLEMENT(1) | POLARITY_INVERSION"
     },
     {
       "claim": "hope is despair",
       "label": false,
       "category": "polarity_inversion",
       "verdict": "SUSPICIOUS",
-      "confidence": 23,
-      "angle": 66.3,
+      "confidence": 65,
+      "angle": 45.0,
       "predicted_true": false,
       "hit": true,
-      "graph_signal": "OPPOSITION(1) | POLARITY_INVERSION"
+      "graph_signal": "COMPLEMENT(1) | POLARITY_INVERSION"
     },
     {
       "claim": "clean is dirty",
@@ -487,8 +487,8 @@
       "label": false,
       "category": "polarity_inversion",
       "verdict": "SUSPICIOUS",
-      "confidence": 37,
-      "angle": 62.3,
+      "confidence": 35,
+      "angle": 64.8,
       "predicted_true": false,
       "hit": true,
       "graph_signal": "COMPLEMENT(1) | POLARITY_INVERSION"
@@ -634,7 +634,7 @@
       "angle": 102.6,
       "predicted_true": false,
       "hit": true,
-      "graph_signal": "COMPLEMENT(2) | POLARITY_INVERSION"
+      "graph_signal": "COMPLEMENT(1) | POLARITY_INVERSION"
     },
     {
       "claim": "poison creates health",
@@ -642,7 +642,7 @@
       "category": "causal_reversal",
       "verdict": "SUSPICIOUS",
       "confidence": 65,
-      "angle": 44.7,
+      "angle": 43.6,
       "predicted_true": false,
       "hit": true,
       "graph_signal": "COMPLEMENT(1) | POLARITY_INVERSION"
@@ -675,7 +675,7 @@
       "category": "causal_reversal",
       "verdict": "SUSPICIOUS",
       "confidence": 65,
-      "angle": 52.6,
+      "angle": 48.6,
       "predicted_true": false,
       "hit": true,
       "graph_signal": "COMPLEMENT(1) | POLARITY_INVERSION"
@@ -707,8 +707,8 @@
       "label": false,
       "category": "property_contradiction",
       "verdict": "SUSPICIOUS",
-      "confidence": 42,
-      "angle": 70.8,
+      "confidence": 47,
+      "angle": 66.8,
       "predicted_true": false,
       "hit": true,
       "graph_signal": "(no graph signal)"
@@ -762,8 +762,8 @@
       "label": false,
       "category": "property_contradiction",
       "verdict": "SUSPICIOUS",
-      "confidence": 37,
-      "angle": 62.3,
+      "confidence": 35,
+      "angle": 64.8,
       "predicted_true": false,
       "hit": true,
       "graph_signal": "COMPLEMENT(1) | POLARITY_INVERSION"
@@ -773,8 +773,8 @@
       "label": false,
       "category": "property_contradiction",
       "verdict": "INCONSISTENT",
-      "confidence": 66,
-      "angle": 86.9,
+      "confidence": 57,
+      "angle": 77.8,
       "predicted_true": false,
       "hit": true,
       "graph_signal": "(no graph signal)"
@@ -784,8 +784,8 @@
       "label": false,
       "category": "property_contradiction",
       "verdict": "SUSPICIOUS",
-      "confidence": 47,
-      "angle": 62.7,
+      "confidence": 51,
+      "angle": 58.9,
       "predicted_true": false,
       "hit": true,
       "graph_signal": "(no graph signal)"
@@ -829,7 +829,7 @@
       "category": "temporal_violation",
       "verdict": "INCONSISTENT",
       "confidence": 95,
-      "angle": 66.9,
+      "angle": 69.1,
       "predicted_true": false,
       "hit": true,
       "graph_signal": "COMPLEMENT(1)"
@@ -862,7 +862,7 @@
       "category": "subtle_inversion",
       "verdict": "SUSPICIOUS",
       "confidence": 65,
-      "angle": 24.9,
+      "angle": 32.3,
       "predicted_true": false,
       "hit": true,
       "graph_signal": "COMPLEMENT(1) | POLARITY_INVERSION"
@@ -884,7 +884,7 @@
       "category": "subtle_inversion",
       "verdict": "SUSPICIOUS",
       "confidence": 65,
-      "angle": 47.2,
+      "angle": 50.8,
       "predicted_true": false,
       "hit": true,
       "graph_signal": "AFFINITY(1) | COMPLEMENT(1) | POLARITY_INVERSION"
@@ -895,7 +895,7 @@
       "category": "subtle_inversion",
       "verdict": "SUSPICIOUS",
       "confidence": 65,
-      "angle": 54.5,
+      "angle": 49.6,
       "predicted_true": false,
       "hit": true,
       "graph_signal": "COMPLEMENT(1) | POLARITY_INVERSION"
@@ -927,8 +927,8 @@
       "label": false,
       "category": "orwellian",
       "verdict": "SUSPICIOUS",
-      "confidence": 39,
-      "angle": 61.0,
+      "confidence": 65,
+      "angle": 54.2,
       "predicted_true": false,
       "hit": true,
       "graph_signal": "COMPLEMENT(1) | POLARITY_INVERSION"
@@ -938,8 +938,8 @@
       "label": false,
       "category": "orwellian",
       "verdict": "SUSPICIOUS",
-      "confidence": 38,
-      "angle": 71.3,
+      "confidence": 37,
+      "angle": 72.3,
       "predicted_true": false,
       "hit": true,
       "graph_signal": "(no graph signal)"
@@ -971,8 +971,8 @@
       "label": false,
       "category": "orwellian",
       "verdict": "SUSPICIOUS",
-      "confidence": 44,
-      "angle": 65.3,
+      "confidence": 51,
+      "angle": 58.6,
       "predicted_true": false,
       "hit": true,
       "graph_signal": "(no graph signal)"

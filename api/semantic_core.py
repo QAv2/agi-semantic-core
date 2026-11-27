@@ -200,7 +200,7 @@ class SemanticCore:
 
         if rel_type:
             rows = self.conn.execute("""
-                SELECT c1.name as n1, c2.name as n2, r.rel_type, r.angle_4d, r.angle_8d
+                SELECT c1.name as n1, c2.name as n2, r.rel_type, r.opposition_kind, r.angle_4d, r.angle_8d
                 FROM relations r
                 JOIN concepts c1 ON r.concept1_id = c1.id
                 JOIN concepts c2 ON r.concept2_id = c2.id
@@ -208,7 +208,7 @@ class SemanticCore:
             """, (concept.id, concept.id, rel_type)).fetchall()
         else:
             rows = self.conn.execute("""
-                SELECT c1.name as n1, c2.name as n2, r.rel_type, r.angle_4d, r.angle_8d
+                SELECT c1.name as n1, c2.name as n2, r.rel_type, r.opposition_kind, r.angle_4d, r.angle_8d
                 FROM relations r
                 JOIN concepts c1 ON r.concept1_id = c1.id
                 JOIN concepts c2 ON r.concept2_id = c2.id
@@ -221,6 +221,7 @@ class SemanticCore:
             results.append({
                 'other': other,
                 'type': r['rel_type'],
+                'opposition_kind': r['opposition_kind'] if 'opposition_kind' in r.keys() else '',
                 'angle_4d': r['angle_4d'],
                 'angle_8d': r['angle_8d']
             })
@@ -326,6 +327,15 @@ class SemanticCore:
         rel_types = self.conn.execute(
             "SELECT rel_type, COUNT(*) as cnt FROM relations GROUP BY rel_type ORDER BY cnt DESC"
         ).fetchall()
+        cols = {r[1] for r in self.conn.execute("PRAGMA table_info(relations)")}
+        if 'opposition_kind' in cols:
+            opp_kinds = self.conn.execute(
+                "SELECT opposition_kind, COUNT(*) as cnt FROM relations WHERE opposition_kind != '' "
+                "GROUP BY opposition_kind ORDER BY cnt DESC"
+            ).fetchall()
+            opp_kind_dist = {r['opposition_kind']: r['cnt'] for r in opp_kinds}
+        else:
+            opp_kind_dist = {}
 
         return {
             'total_concepts': total,
@@ -334,6 +344,7 @@ class SemanticCore:
             'trigram_distribution': {r['trigram']: r['cnt'] for r in trigrams},
             'level_distribution': {ConceptLevel(r['level']).name: r['cnt'] for r in levels},
             'relation_distribution': {r['rel_type']: r['cnt'] for r in rel_types},
+            'opposition_kind_distribution': opp_kind_dist,
         }
 
     def describe(self, name: str) -> Optional[str]:

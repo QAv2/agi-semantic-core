@@ -255,7 +255,7 @@ class ConceptBuilder:
         )
 
     def add_relation(self, name1: str, name2: str, rel_type: RelationType,
-                     session: int = 0) -> Tuple[bool, str]:
+                     session: int = 0, opposition_kind: str = "") -> Tuple[bool, str]:
         """Add a relation between two existing concepts."""
         row1 = self.conn.execute(
             "SELECT id, x, y, z, e, f, g, h FROM concepts WHERE name=? COLLATE NOCASE",
@@ -292,9 +292,9 @@ class ConceptBuilder:
 
         try:
             self.conn.execute("""
-                INSERT OR REPLACE INTO relations (concept1_id, concept2_id, rel_type, angle_4d, angle_8d, session)
-                VALUES (?, ?, ?, ?, ?, ?)
-            """, (row1['id'], row2['id'], rel_type.value, angle_4d, angle_8d, session))
+                INSERT OR REPLACE INTO relations (concept1_id, concept2_id, rel_type, opposition_kind, angle_4d, angle_8d, session)
+                VALUES (?, ?, ?, ?, ?, ?, ?)
+            """, (row1['id'], row2['id'], rel_type.value, opposition_kind, angle_4d, angle_8d, session))
             self.conn.commit()
             return True, f"Relation: {name1} <-> {name2} ({rel_type.value}) {angle_4d:.1f}°"
         except sqlite3.IntegrityError as e:

@@ -68,6 +68,7 @@ CREATE TABLE IF NOT EXISTS relations (
     concept1_id INTEGER NOT NULL REFERENCES concepts(id) ON DELETE CASCADE,
     concept2_id INTEGER NOT NULL REFERENCES concepts(id) ON DELETE CASCADE,
     rel_type    TEXT    NOT NULL,                -- synonym/affinity/adjacent/complement/opposition
+    opposition_kind TEXT NOT NULL DEFAULT '',    -- contrary/directional/either_or/converse/orthogonal/cohort
     angle_4d    REAL    NOT NULL DEFAULT 0.0,    -- Computed angle between 3D cores
     angle_8d    REAL    NOT NULL DEFAULT 0.0,    -- Computed angle in 7D space
     session     INTEGER NOT NULL DEFAULT 0,      -- Session that established this relation
@@ -80,6 +81,7 @@ CREATE TABLE IF NOT EXISTS relations (
 CREATE INDEX IF NOT EXISTS idx_relations_c1 ON relations(concept1_id);
 CREATE INDEX IF NOT EXISTS idx_relations_c2 ON relations(concept2_id);
 CREATE INDEX IF NOT EXISTS idx_relations_type ON relations(rel_type);
+CREATE INDEX IF NOT EXISTS idx_relations_kind ON relations(opposition_kind);
 
 -- =============================================================================
 -- VALIDATION_LOG — Audit trail for validation runs
@@ -133,6 +135,7 @@ SELECT
     c1.name AS concept1,
     c2.name AS concept2,
     r.rel_type,
+    r.opposition_kind,
     r.angle_4d,
     r.angle_8d,
     r.session

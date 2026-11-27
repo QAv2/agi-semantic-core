@@ -28,6 +28,17 @@ class RelationType(Enum):
     ISOMORPHIC = "isomorphic"     # Same principle, different domain (e.g. THREE↔TRIANGLE↔TRIAD)
 
 
+class OppositionKind(Enum):
+    """Lyons (1977) / Cruse (1986) opposition taxonomy + structural tags (Session 140)."""
+    NONE = ""                     # Non-opposition / non-complement relations
+    CONTRARY = "contrary"         # Gradable contraries on one scale (~90° complement)
+    DIRECTIONAL = "directional"   # Directional reversals / reversives (~170-180° opposition)
+    EITHER_OR = "either_or"       # Binary complementaries / contradictories (~90° complement)
+    CONVERSE = "converse"         # Relational converses (~90° complement)
+    ORTHOGONAL = "orthogonal"     # Non-opposite thematic/structural complements (~90° complement)
+    COHORT = "cohort"             # Session-125 machine-wing v1 cohort-measured relations (frozen)
+
+
 @dataclass
 class Concept:
     """A concept with full 4D/8D/16D encoding."""

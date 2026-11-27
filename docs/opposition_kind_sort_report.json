@@ -1,0 +1,90 @@
+{
+  "concepts_before": 3108,
+  "concepts_after": 3130,
+  "new_concepts": [
+    "ALIVE",
+    "DEAD",
+    "FALSE",
+    "AWAKE",
+    "ASLEEP",
+    "BUY",
+    "SELL",
+    "LEND",
+    "RICH",
+    "POOR",
+    "ENTER",
+    "EXIT",
+    "ASCEND",
+    "DESCEND",
+    "ARRIVE",
+    "DEPART",
+    "NORTH",
+    "SOUTH",
+    "EAST",
+    "WEST",
+    "SHRINK",
+    "DISCONNECT"
+  ],
+  "updated_existing_concepts": 283,
+  "pruned_count": 636,
+  "promoted_from_adjacent": 53,
+  "newly_linked_existing": 14,
+  "newly_linked_new": 13,
+  "refreshed_stale_angles": 1335,
+  "kind_counts": {
+    "cohort": 38,
+    "contrary": 270,
+    "converse": 37,
+    "directional": 85,
+    "either_or": 112,
+    "orthogonal": 37
+  },
+  "dir_bad": [],
+  "dir_low_dsim": [],
+  "comp_bad": [],
+  "syn_bad": [],
+  "tri_shifts": [
+    [
+      "DIFFUSE",
+      "XUN",
+      "ZHEN",
+      15.910902555100431
+    ],
+    [
+      "FRAGMENTATION",
+      "KUN",
+      "QIAN",
+      40.36681775146821
+    ],
+    [
+      "OUTER",
+      "KUN",
+      "QIAN",
+      7.6414299042003835
+    ],
+    [
+      "PERSIST",
+      "GEN",
+      "DUI",
+      163.75215294436433
+    ],
+    [
+      "PRESERVE",
+      "GEN",
+      "DUI",
+      82.55860089906625
+    ],
+    [
+      "SEEP",
+      "XUN",
+      "ZHEN",
+      20.774249213580966
+    ],
+    [
+      "VANISH",
+      "XUN",
+      "ZHEN",
+      18.87341072005208
+    ]
+  ]
+}

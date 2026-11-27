@@ -120,15 +120,16 @@ def validate_complements(sc: SemanticCore, verbose: bool = True):
 
 def validate_opposition(sc: SemanticCore, verbose: bool = True):
     """Validate all opposition pairs.
-    Opposition is a LABEL (reversal semantics), not a geometric target. Two valid
-    regimes (session 125 label-over-band contract, per the standing encoding law):
-      - antiparallel: core angle > 120° (session 107 — true opposites, same domain)
-      - complement-band: 60-120° (machine wing v1 — reversals whose geometry sits in
-        the complement band; cores are never rotated to chase the label)
-    Only the kinship zone (< 60°) or a foreign domain (sim <= 0.5) is invalid.
+    Session 140 (Lyons 1977 / Cruse 1986 kind sort) + Session 125 cohort contract:
+      - directional reversals (opposition_kind='directional'): core angle >= 135°, domain_sim > 0.5
+      - machine-wing cohort oppositions (opposition_kind='cohort'): core angle >= 60°, domain_sim > 0.5
+        (label-over-band contract: cohort-measured angles are frozen; cores never chase a label)
     """
-    rows = sc.conn.execute("""
-        SELECT c1.name, c2.name, r.angle_4d, r.angle_8d
+    cols = {r[1] for r in sc.conn.execute("PRAGMA table_info(relations)")}
+    has_kind = 'opposition_kind' in cols
+    kind_sel = ", r.opposition_kind" if has_kind else ""
+    rows = sc.conn.execute(f"""
+        SELECT c1.name, c2.name, r.angle_4d, r.angle_8d{kind_sel}
         FROM relations r
         JOIN concepts c1 ON r.concept1_id = c1.id
         JOIN concepts c2 ON r.concept2_id = c2.id
@@ -142,9 +143,12 @@ def validate_opposition(sc: SemanticCore, verbose: bool = True):
     for r in rows:
         n1, n2 = r['name'], r[1]
         angle_4d = r['angle_4d']
+        kind = r['opposition_kind'] if has_kind else ''
         dsim = _domain_sim(sc, n1, n2)
 
-        if angle_4d < 60:
+        if kind == 'directional' and angle_4d < 135:
+            issues.append(f"OPP DIRECTIONAL ANGLE: {n1} <-> {n2}: {angle_4d:.1f}° (expected >=135)")
+        elif angle_4d < 60:
             issues.append(f"OPP ANGLE: {n1} <-> {n2}: {angle_4d:.1f}° (expected >=60; kinship zone)")
         elif dsim < 0.5:
             issues.append(f"OPP DOMAIN: {n1} <-> {n2}: domain_sim={dsim:.2f} (expected >0.5)")
@@ -161,6 +165,53 @@ def validate_opposition(sc: SemanticCore, verbose: bool = True):
                 print(f"  {issue}")
             if len(issues) > 20:
                 print(f"  ... and {len(issues) - 20} more")
+
+    return valid, total, issues
+
+
+def validate_opposition_kinds(sc: SemanticCore, verbose: bool = True):
+    """Validate Lyons (1977) / Cruse (1986) opposition_kind tagging across complement & opposition."""
+    cols = {r[1] for r in sc.conn.execute("PRAGMA table_info(relations)")}
+    if 'opposition_kind' not in cols:
+        if verbose:
+            print("Opposition Kind Validation: skipped (no opposition_kind column)")
+        return 0, 0, []
+
+    valid_comp_kinds = {'contrary', 'either_or', 'converse', 'orthogonal', 'cohort'}
+    valid_opp_kinds = {'directional', 'cohort'}
+    rows = sc.conn.execute("""
+        SELECT c1.name, c2.name, r.rel_type, r.opposition_kind, r.angle_4d
+        FROM relations r
+        JOIN concepts c1 ON r.concept1_id = c1.id
+        JOIN concepts c2 ON r.concept2_id = c2.id
+        WHERE r.rel_type IN ('complement', 'opposition')
+    """).fetchall()
+
+    total = len(rows)
+    valid = 0
+    issues = []
+    by_kind = {}
+    for r in rows:
+        rt, kind, a4 = r['rel_type'], r['opposition_kind'], r['angle_4d']
+        if rt == 'complement' and kind not in valid_comp_kinds:
+            issues.append(f"KIND MISMATCH: {r['name']} <-> {r[1]} (complement has kind={kind!r})")
+        elif rt == 'opposition' and kind not in valid_opp_kinds:
+            issues.append(f"KIND MISMATCH: {r['name']} <-> {r[1]} (opposition has kind={kind!r})")
+        else:
+            valid += 1
+            by_kind.setdefault(kind, []).append(a4)
+
+    if verbose:
+        print(f"Opposition Kind Validation: {valid}/{total} valid ({100*valid/total:.1f}%)")
+        for kind in ('contrary', 'either_or', 'converse', 'orthogonal', 'directional', 'cohort'):
+            vals = by_kind.get(kind, [])
+            if vals:
+                arr = np.array(vals)
+                print(f"  {kind:12s} n={len(arr):3d}  mean={np.mean(arr):5.1f}°  med={np.median(arr):5.1f}°  range=[{np.min(arr):.1f}°, {np.max(arr):.1f}°]")
+        if issues:
+            print(f"\nIssues ({len(issues)}):")
+            for issue in issues[:20]:
+                print(f"  {issue}")
 
     return valid, total, issues
 
@@ -471,6 +522,11 @@ def run_full_validation(sc: SemanticCore):
     all_issues.extend(o_issues)
     print()
 
+    # Opposition kinds (Lyons 1977 / Cruse 1986)
+    k_valid, k_total, k_issues = validate_opposition_kinds(sc)
+    all_issues.extend(k_issues)
+    print()
+
     # Synonyms
     s_valid, s_total, s_issues = validate_synonyms(sc)
     all_issues.extend(s_issues)
@@ -539,6 +595,8 @@ def main():
                 validate_complements(sc)
             elif cmd == "opposition":
                 validate_opposition(sc)
+            elif cmd == "kinds":
+                validate_opposition_kinds(sc)
             elif cmd == "synonyms":
                 validate_synonyms(sc)
             elif cmd == "trigrams":
